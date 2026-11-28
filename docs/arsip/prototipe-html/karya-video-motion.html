@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video &amp; Motion — Salma Az Zahra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="karya.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#hero" class="brand" aria-label="Salma Az Zahra Portofolio Home">
+        <span class="brand-monogram">SA</span>
+        <span class="brand-name">Salma Az Zahra</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+            <li><a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a></li>
+            <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-controls">
+          <div class="lang-pill" role="group" aria-label="Pemilihan Bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+          </button>
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      <a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a>
+      <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-head">
+          <a href="index.html#works" class="back-pill">
+            <span class="back-arrow" aria-hidden="true">←</span>
+            <span data-i18n="page.back">Kembali</span>
+          </a>
+          <div class="page-head-titles">
+            <span class="page-kicker"><span class="dot-kicker" aria-hidden="true"></span><span data-i18n="works.kicker">KARYA</span></span>
+            <h1 class="page-title" data-i18n="page.title">Video &amp; Motion</h1>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="container video-portfolio-wrap">
+      <!-- Category Filter Pills -->
+      <div class="video-filter-bar reveal" role="group" aria-label="Filter kategori video">
+        <button type="button" class="video-filter-btn active" data-video-filter="all" aria-pressed="true" data-i18n="filter.all">Semua</button>
+        <button type="button" class="video-filter-btn" data-video-filter="music-video" aria-pressed="false" data-i18n="filter.mv">Music Video</button>
+        <button type="button" class="video-filter-btn" data-video-filter="promo" aria-pressed="false" data-i18n="filter.promo">Video Promosi</button>
+        <button type="button" class="video-filter-btn" data-video-filter="reels" aria-pressed="false" data-i18n="filter.reels">Reels</button>
+        <button type="button" class="video-filter-btn" data-video-filter="other" aria-pressed="false" data-i18n="filter.other">Lainnya</button>
+      </div>
+
+      <!-- =================================================================
+           1. MUSIC VIDEO
+           ================================================================= -->
+      <section class="video-category-section reveal" data-video-section="music-video">
+        <div class="video-section-head">
+          <div class="video-section-title-row">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <h2 class="video-section-title" data-i18n="sec.mv.title">Music Video</h2>
+            <span class="video-count-pill" data-i18n="sec.mv.count">3 Video</span>
+          </div>
+          <p class="video-section-desc" data-i18n="sec.mv.desc">Proyek video musik freelance dengan penyuntingan ritmis selaras tempo lagu.</p>
+        </div>
+
+        <div class="video-grid">
+          <!-- Music Video Card 1 (Live YouTube Embed) -->
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed="https://www.youtube.com/embed/5gMwPD_Ih_4?si=n3hvERFr8JMAbStG"
+            data-youtube-url="https://www.youtube.com/watch?v=5gMwPD_Ih_4"
+            data-cat-key="filter.mv"
+            data-title-key="v.mv1.title"
+            data-desc-key="v.mv1.desc"
+            data-tools="Videografi,Video Editing,Color Grading"
+          >
+            <div class="video-thumb">
+              <img
+                src="https://img.youtube.com/vi/5gMwPD_Ih_4/maxresdefault.jpg"
+                onerror="this.onerror=null;this.src='https://img.youtube.com/vi/5gMwPD_Ih_4/hqdefault.jpg';"
+                alt="Freelance Music Video"
+              />
+              <span class="video-badge video-badge--yt">✓ YouTube</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.mv1.title">Music Video — Freelance Project</h3>
+              <span class="video-card-sub" data-i18n="v.mv1.sub">YouTube · Beat-Synced Cut</span>
+            </div>
+          </button>
+
+          <!-- Music Video Card 2 (Ready to add embed URL via data-video-embed) -->
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.mv"
+            data-title-key="v.mv2.title"
+            data-desc-key="v.mv2.desc"
+            data-tools="Adobe After Effects,Lyric Motion,Visual FX"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#281A18" />
+                <circle cx="386" cy="52" r="88" fill="#A8554A" fill-opacity="0.32" />
+                <rect x="44" y="102" width="16" height="66" rx="8" fill="#C19E71" />
+                <rect x="76" y="72" width="16" height="126" rx="8" fill="#F2C09D" />
+                <rect x="108" y="88" width="16" height="94" rx="8" fill="#FCF6D4" />
+                <rect x="140" y="54" width="16" height="162" rx="8" fill="#D5806F" />
+                <rect x="172" y="82" width="16" height="106" rx="8" fill="#FCF6D4" />
+                <text x="330" y="132" text-anchor="middle" fill="#FCF6D4" font-family="Montserrat, sans-serif" font-size="24" font-weight="900">LYRIC MV</text>
+                <text x="330" y="158" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="2">AFTER EFFECTS</text>
+              </svg>
+              <span class="video-badge" data-i18n="badge.freelance">Freelance</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.mv2.title">Official Lyric Music Video</h3>
+              <span class="video-card-sub" data-i18n="v.mv2.sub">After Effects · Kinetic Lyrics</span>
+            </div>
+          </button>
+
+          <!-- Music Video Card 3 -->
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.mv"
+            data-title-key="v.mv3.title"
+            data-desc-key="v.mv3.desc"
+            data-tools="Videografi,Color Grading,Narrative Edit"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#562B21" />
+                <rect y="0" width="480" height="28" fill="#141416" />
+                <rect y="242" width="480" height="28" fill="#141416" />
+                <circle cx="170" cy="135" r="56" fill="#F2C09D" fill-opacity="0.85" />
+                <circle cx="300" cy="135" r="56" fill="#A8554A" />
+                <text x="240" y="210" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800" letter-spacing="2">CINEMATIC PERFORMANCE CUT</text>
+              </svg>
+              <span class="video-badge" data-i18n="badge.freelance">Freelance</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.mv3.title">Acoustic Live Session &amp; MV</h3>
+              <span class="video-card-sub" data-i18n="v.mv3.sub">Videografi · Color Grading</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <div class="section-divider video-section-divider" aria-hidden="true"></div>
+
+      <!-- =================================================================
+           2. VIDEO PROMOSI
+           ================================================================= -->
+      <section class="video-category-section reveal" data-video-section="promo">
+        <div class="video-section-head">
+          <div class="video-section-title-row">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <h2 class="video-section-title" data-i18n="sec.promo.title">Video Promosi</h2>
+            <span class="video-count-pill" data-i18n="sec.promo.count">3 Video</span>
+          </div>
+          <p class="video-section-desc" data-i18n="sec.promo.desc">Konten promosi acara, teaser kampanye digital, dan video komersial merek.</p>
+        </div>
+
+        <div class="video-grid">
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.promo"
+            data-title-key="v.pr1.title"
+            data-desc-key="v.pr1.desc"
+            data-tools="Sparkle Motion,After Effects,Motion Promo"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#FCF6D4" />
+                <circle cx="110" cy="135" r="76" fill="#F2C09D" />
+                <circle cx="110" cy="135" r="42" fill="#A8554A" />
+                <rect x="214" y="84" width="212" height="26" rx="13" fill="#281A18" />
+                <rect x="214" y="124" width="166" height="18" rx="9" fill="#C19E71" />
+                <rect x="214" y="156" width="124" height="18" rx="9" fill="#A8554A" fill-opacity="0.7" />
+              </svg>
+              <span class="video-badge">Sparkle Motion</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.pr1.title">Video Promosi Digital — Sparkle Motion</h3>
+              <span class="video-card-sub" data-i18n="v.pr1.sub">After Effects · Brand Promo</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.promo"
+            data-title-key="v.pr2.title"
+            data-desc-key="v.pr2.desc"
+            data-tools="After Effects,Sound Design,Event Teaser"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#2E2D2A" />
+                <rect x="34" y="34" width="412" height="202" rx="16" fill="#281A18" stroke="#C19E71" stroke-width="2" />
+                <text x="240" y="128" text-anchor="middle" fill="#FCF6D4" font-family="Montserrat, sans-serif" font-size="30" font-weight="900">EVENT TEASER</text>
+                <text x="240" y="160" text-anchor="middle" fill="#D5806F" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800" letter-spacing="3">HMTIF UNPAS · KOMINFO</text>
+              </svg>
+              <span class="video-badge">Kominfo</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.pr2.title">Teaser Kampanye &amp; Acara Kampus</h3>
+              <span class="video-card-sub" data-i18n="v.pr2.sub">Motion Trailer · Kominfo</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.promo"
+            data-title-key="v.pr3.title"
+            data-desc-key="v.pr3.desc"
+            data-tools="CapCut,Video Editing,Product Highlight"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#A8554A" />
+                <circle cx="240" cy="135" r="84" fill="#FCF6D4" />
+                <rect x="190" y="92" width="100" height="86" rx="14" fill="#281A18" />
+                <circle cx="240" cy="135" r="22" fill="#F2C09D" />
+              </svg>
+              <span class="video-badge" data-i18n="badge.freelance">Freelance</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.pr3.title">Commercial Product Highlight</h3>
+              <span class="video-card-sub" data-i18n="v.pr3.sub">CapCut · Commercial Cut</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <div class="section-divider video-section-divider" aria-hidden="true"></div>
+
+      <!-- =================================================================
+           3. REELS
+           ================================================================= -->
+      <section class="video-category-section reveal" data-video-section="reels">
+        <div class="video-section-head">
+          <div class="video-section-title-row">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <h2 class="video-section-title" data-i18n="sec.reels.title">Reels</h2>
+            <span class="video-count-pill" data-i18n="sec.reels.count">3 Video</span>
+          </div>
+          <p class="video-section-desc" data-i18n="sec.reels.desc">Video vertikal format pendek (9:16) dengan transisi cepat dan hook visual.</p>
+        </div>
+
+        <div class="video-grid">
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.reels"
+            data-title-key="v.rl1.title"
+            data-desc-key="v.rl1.desc"
+            data-tools="CapCut,9:16 Vertical,Beat Transitions"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#141416" />
+                <rect x="176" y="18" width="128" height="234" rx="18" fill="#562B21" stroke="#F2C09D" stroke-width="2" />
+                <circle cx="240" cy="112" r="28" fill="#A8554A" />
+                <rect x="200" y="162" width="80" height="12" rx="6" fill="#FCF6D4" />
+                <rect x="212" y="184" width="56" height="10" rx="5" fill="#C19E71" />
+              </svg>
+              <span class="video-badge">CapCut</span>
+              <span class="video-format-pill">9:16</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.rl1.title">Dynamic Reels Edit — CapCut</h3>
+              <span class="video-card-sub" data-i18n="v.rl1.sub">Instagram Reels · TikTok</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.reels"
+            data-title-key="v.rl2.title"
+            data-desc-key="v.rl2.desc"
+            data-tools="CapCut,Speed Ramp,Audio Sync"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#281A18" />
+                <rect x="114" y="24" width="110" height="222" rx="16" fill="#A8554A" stroke="#FCF6D4" stroke-opacity="0.4" />
+                <rect x="256" y="24" width="110" height="222" rx="16" fill="#C19E71" stroke="#FCF6D4" stroke-opacity="0.4" />
+                <text x="169" y="142" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">CLIP A</text>
+                <text x="311" y="142" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">CLIP B</text>
+              </svg>
+              <span class="video-badge">CapCut</span>
+              <span class="video-format-pill">9:16</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.rl2.title">Creative Transition Short-Form</h3>
+              <span class="video-card-sub" data-i18n="v.rl2.sub">Speed Ramp · Transitions</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.reels"
+            data-title-key="v.rl3.title"
+            data-desc-key="v.rl3.desc"
+            data-tools="Videografi,Event Recap,Reels"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#F2C09D" />
+                <rect x="176" y="18" width="128" height="234" rx="18" fill="#281A18" />
+                <rect x="192" y="38" width="96" height="122" rx="10" fill="#D5806F" />
+                <text x="240" y="196" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">AFTERMOVIE</text>
+                <text x="240" y="216" text-anchor="middle" fill="#C19E71" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">VERTICAL RECAP</text>
+              </svg>
+              <span class="video-badge">Recap</span>
+              <span class="video-format-pill">9:16</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.rl3.title">Event Recap Vertical Reels</h3>
+              <span class="video-card-sub" data-i18n="v.rl3.sub">Aftermovie · Dokumentasi</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <div class="section-divider video-section-divider" aria-hidden="true"></div>
+
+      <!-- =================================================================
+           4. LAINNYA
+           ================================================================= -->
+      <section class="video-category-section reveal" data-video-section="other">
+        <div class="video-section-head">
+          <div class="video-section-title-row">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <h2 class="video-section-title" data-i18n="sec.other.title">Lainnya</h2>
+            <span class="video-count-pill" data-i18n="sec.other.count">3 Video</span>
+          </div>
+          <p class="video-section-desc" data-i18n="sec.other.desc">Eksplorasi motion graphics, kinetic typography, bumper logo, dan animasi visual lainnya.</p>
+        </div>
+
+        <div class="video-grid">
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.other"
+            data-title-key="v.ot1.title"
+            data-desc-key="v.ot1.desc"
+            data-tools="Adobe After Effects,Kinetic Typography"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#562B21" />
+                <text x="240" y="132" text-anchor="middle" fill="#FCF6D4" font-family="Montserrat, sans-serif" font-size="40" font-weight="900">KINETIC</text>
+                <text x="240" y="166" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="4">TYPOGRAPHY STUDY</text>
+              </svg>
+              <span class="video-badge">After Effects</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.ot1.title">Kinetic Typography — After Effects</h3>
+              <span class="video-card-sub" data-i18n="v.ot1.sub">Motion Study · Easing</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.other"
+            data-title-key="v.ot2.title"
+            data-desc-key="v.ot2.desc"
+            data-tools="Sparkle Motion,After Effects,Logo Animation"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#281A18" />
+                <circle cx="240" cy="135" r="68" fill="#A8554A" />
+                <circle cx="240" cy="135" r="40" fill="#FCF6D4" />
+                <text x="240" y="142" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="900">LOGO</text>
+              </svg>
+              <span class="video-badge">Sparkle Motion</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.ot2.title">Logo Sting &amp; Bumper Animation</h3>
+              <span class="video-card-sub" data-i18n="v.ot2.sub">Brand Identity · Intro</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="video-card"
+            data-video-card
+            data-video-embed=""
+            data-cat-key="filter.other"
+            data-title-key="v.ot3.title"
+            data-desc-key="v.ot3.desc"
+            data-tools="After Effects,Visual FX,Compositing"
+          >
+            <div class="video-thumb">
+              <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="270" fill="#141416" />
+                <rect x="52" y="42" width="376" height="186" rx="16" fill="#2E2D2A" stroke="#D5806F" stroke-width="2" />
+                <line x1="78" y1="186" x2="402" y2="186" stroke="#6C503A" stroke-width="2" />
+                <rect x="136" y="178" width="16" height="16" transform="rotate(45 144 186)" fill="#FCF6D4" />
+                <rect x="232" y="178" width="16" height="16" transform="rotate(45 240 186)" fill="#D5806F" />
+                <rect x="328" y="178" width="16" height="16" transform="rotate(45 336 186)" fill="#C19E71" />
+                <text x="240" y="124" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">EXPERIMENTAL MOTION</text>
+              </svg>
+              <span class="video-badge">Motion FX</span>
+              <span class="video-format-pill">16:9</span>
+              <span class="video-play-btn" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19" /></svg>
+              </span>
+            </div>
+            <div class="video-card-meta">
+              <h3 class="video-card-title" data-i18n="v.ot3.title">Experimental Motion &amp; Visual FX</h3>
+              <span class="video-card-sub" data-i18n="v.ot3.sub">Keyframes · Compositing</span>
+            </div>
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Salma Az Zahra · Portofolio</p>
+    </div>
+  </footer>
+
+  <!-- Video Player Modal -->
+  <div class="video-modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" aria-hidden="true">
+    <div class="video-modal-dialog">
+      <button type="button" class="lightbox-close" id="videoModalClose" aria-label="Tutup">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" /></svg>
+      </button>
+      <div class="video-modal-player" id="videoModalPlayer"></div>
+      <div class="video-modal-body">
+        <div class="video-modal-head">
+          <span class="video-modal-cat" id="videoModalCat"></span>
+        </div>
+        <h3 class="video-modal-title" id="videoModalTitle"></h3>
+        <p class="video-modal-desc" id="videoModalDesc"></p>
+        <div class="video-modal-foot">
+          <div class="video-modal-tools" id="videoModalTools"></div>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="video-yt-link is-hidden" id="videoModalYoutube" data-i18n="video.watchYt">Tonton di YouTube ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      id: {
+        "page.docTitle": "Video & Motion — Salma Az Zahra",
+        "page.title": "Video & Motion",
+        "filter.all": "Semua",
+        "filter.mv": "Music Video",
+        "filter.promo": "Video Promosi",
+        "filter.reels": "Reels",
+        "filter.other": "Lainnya",
+        "badge.freelance": "Freelance",
+        "sec.mv.title": "Music Video",
+        "sec.mv.count": "3 Video",
+        "sec.mv.desc": "Proyek video musik freelance dengan penyuntingan ritmis selaras tempo lagu.",
+        "sec.promo.title": "Video Promosi",
+        "sec.promo.count": "3 Video",
+        "sec.promo.desc": "Konten promosi acara, teaser kampanye digital, dan video komersial merek.",
+        "sec.reels.title": "Reels",
+        "sec.reels.count": "3 Video",
+        "sec.reels.desc": "Video vertikal format pendek (9:16) dengan transisi cepat dan hook visual.",
+        "sec.other.title": "Lainnya",
+        "sec.other.count": "3 Video",
+        "sec.other.desc": "Eksplorasi motion graphics, kinetic typography, bumper logo, dan animasi visual lainnya.",
+        "v.mv1.title": "Music Video — Freelance Project",
+        "v.mv1.sub": "YouTube · Beat-Synced Cut",
+        "v.mv1.desc": "Produksi dan penyuntingan video musik dengan pemotongan adegan yang selaras dengan ketukan ritme musik serta penyesuaian tone warna.",
+        "v.mv2.title": "Official Lyric Music Video",
+        "v.mv2.sub": "After Effects · Kinetic Lyrics",
+        "v.mv2.desc": "Video musik lirik berbasis tipografi bergerak yang dibuat dengan Adobe After Effects.",
+        "v.mv3.title": "Acoustic Live Session & MV",
+        "v.mv3.sub": "Videografi · Color Grading",
+        "v.mv3.desc": "Dokumentasi penampilan musik akustik beserta penyuntingan naratif dan color grading hangat.",
+        "v.pr1.title": "Video Promosi Digital — Sparkle Motion",
+        "v.pr1.sub": "After Effects · Brand Promo",
+        "v.pr1.desc": "Video promosi merek dengan animasi grafis berlapis dan pacing ringkas untuk media sosial.",
+        "v.pr2.title": "Teaser Kampanye & Acara Kampus",
+        "v.pr2.sub": "Motion Trailer · Kominfo",
+        "v.pr2.desc": "Teaser visual untuk membangun antusiasme sebelum peluncuran acara dan publikasi Kominfo.",
+        "v.pr3.title": "Commercial Product Highlight",
+        "v.pr3.sub": "CapCut · Commercial Cut",
+        "v.pr3.desc": "Video highlight produk yang menonjolkan detail visual dan transisi dinamis.",
+        "v.rl1.title": "Dynamic Reels Edit — CapCut",
+        "v.rl1.sub": "Instagram Reels · TikTok",
+        "v.rl1.desc": "Konten vertikal 9:16 berdurasi singkat dengan ritme potongan cepat agar menarik perhatian di detik pertama.",
+        "v.rl2.title": "Creative Transition Short-Form",
+        "v.rl2.sub": "Speed Ramp · Transitions",
+        "v.rl2.desc": "Eksplorasi teknik speed ramp dan sinkronisasi audio populer untuk konten Reels.",
+        "v.rl3.title": "Event Recap Vertical Reels",
+        "v.rl3.sub": "Aftermovie · Dokumentasi",
+        "v.rl3.desc": "Rangkuman momen terbaik kegiatan dan kepanitiaan dalam format vertikal siap unggah.",
+        "v.ot1.title": "Kinetic Typography — After Effects",
+        "v.ot1.sub": "Motion Study · Easing",
+        "v.ot1.desc": "Karya tipografi bergerak dengan pengaturan keyframe dan kurva kecepatan di Adobe After Effects.",
+        "v.ot2.title": "Logo Sting & Bumper Animation",
+        "v.ot2.sub": "Brand Identity · Intro",
+        "v.ot2.desc": "Animasi logo pembuka dan penutup berdurasi singkat untuk memperkuat identitas merek.",
+        "v.ot3.title": "Experimental Motion & Visual FX",
+        "v.ot3.sub": "Keyframes · Compositing",
+        "v.ot3.desc": "Eksperimen visual motion, efek compositing, dan animasi antarmuka."
+      },
+      en: {
+        "page.docTitle": "Video & Motion — Salma Az Zahra",
+        "page.title": "Video & Motion",
+        "filter.all": "All",
+        "filter.mv": "Music Video",
+        "filter.promo": "Promotional Video",
+        "filter.reels": "Reels",
+        "filter.other": "Others",
+        "badge.freelance": "Freelance",
+        "sec.mv.title": "Music Video",
+        "sec.mv.count": "3 Videos",
+        "sec.mv.desc": "Freelance music video productions with beat-synced editorial pacing.",
+        "sec.promo.title": "Promotional Video",
+        "sec.promo.count": "3 Videos",
+        "sec.promo.desc": "Event teasers, digital campaign promos, and brand highlight videos.",
+        "sec.reels.title": "Reels",
+        "sec.reels.count": "3 Videos",
+        "sec.reels.desc": "Short-form 9:16 vertical edits built for strong opening hooks.",
+        "sec.other.title": "Others",
+        "sec.other.count": "3 Videos",
+        "sec.other.desc": "Motion graphics, kinetic typography, logo bumpers, and visual FX experiments.",
+        "v.mv1.title": "Music Video — Freelance Project",
+        "v.mv1.sub": "YouTube · Beat-Synced Cut",
+        "v.mv1.desc": "Music video production and beat-synced editing tailored to musical rhythm and warm color tone.",
+        "v.mv2.title": "Official Lyric Music Video",
+        "v.mv2.sub": "After Effects · Kinetic Lyrics",
+        "v.mv2.desc": "Kinetic typography lyric music video animated in Adobe After Effects.",
+        "v.mv3.title": "Acoustic Live Session & MV",
+        "v.mv3.sub": "Videography · Color Grading",
+        "v.mv3.desc": "Live acoustic performance shoot paired with warm narrative color grading.",
+        "v.pr1.title": "Digital Promo Video — Sparkle Motion",
+        "v.pr1.sub": "After Effects · Brand Promo",
+        "v.pr1.desc": "Layered promotional motion graphics paced for social media campaigns.",
+        "v.pr2.title": "Campaign & Campus Event Teaser",
+        "v.pr2.sub": "Motion Trailer · Kominfo",
+        "v.pr2.desc": "Launch teaser designed to build hype ahead of campus and Kominfo events.",
+        "v.pr3.title": "Commercial Product Highlight",
+        "v.pr3.sub": "CapCut · Commercial Cut",
+        "v.pr3.desc": "Product showcase highlight featuring crisp details and smooth cuts.",
+        "v.rl1.title": "Dynamic Reels Edit — CapCut",
+        "v.rl1.sub": "Instagram Reels · TikTok",
+        "v.rl1.desc": "Short-form 9:16 vertical edit crafted for high early-second retention.",
+        "v.rl2.title": "Creative Transition Short-Form",
+        "v.rl2.sub": "Speed Ramp · Transitions",
+        "v.rl2.desc": "Speed ramp transitions matched to trending audio beats.",
+        "v.rl3.title": "Event Recap Vertical Reels",
+        "v.rl3.sub": "Aftermovie · Coverage",
+        "v.rl3.desc": "Fast-paced vertical aftermovie capturing event highlights.",
+        "v.ot1.title": "Kinetic Typography — After Effects",
+        "v.ot1.sub": "Motion Study · Easing",
+        "v.ot1.desc": "Expressive kinetic typography utilizing custom easing curves in After Effects.",
+        "v.ot2.title": "Logo Sting & Bumper Animation",
+        "v.ot2.sub": "Brand Identity · Intro",
+        "v.ot2.desc": "Short animated intro/outro logo bumpers reinforcing brand recognition.",
+        "v.ot3.title": "Experimental Motion & Visual FX",
+        "v.ot3.sub": "Keyframes · Compositing",
+        "v.ot3.desc": "Motion graphics, compositing tests, and visual FX explorations."
+      }
+    };
+  </script>
+  <script src="karya.js"></script>
+</body>
+</html>

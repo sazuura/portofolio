@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web &amp; UI/UX — Salma Az Zahra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="karya.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#hero" class="brand" aria-label="Salma Az Zahra Portofolio Home">
+        <span class="brand-monogram">SA</span>
+        <span class="brand-name">Salma Az Zahra</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+            <li><a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a></li>
+            <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-controls">
+          <div class="lang-pill" role="group" aria-label="Pemilihan Bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+          </button>
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      <a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a>
+      <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-head">
+          <a href="index.html#works" class="back-pill">
+            <span class="back-arrow" aria-hidden="true">←</span>
+            <span data-i18n="page.back">Kembali</span>
+          </a>
+          <div class="page-head-titles">
+            <span class="page-kicker"><span class="dot-kicker" aria-hidden="true"></span><span data-i18n="works.kicker">KARYA</span></span>
+            <h1 class="page-title" data-i18n="page.title">Web &amp; UI/UX</h1>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="container projects-wrap">
+      <!-- Project 1: Aplikasi Penjadwalan Rapat (Dual-Panel Showcase Ref Gambar 2) -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo">
+            <img src="img/images.jpeg" alt="Logo Laravel" />
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p1.org">Aplikasi Penjadwalan Rapat</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p1.role">Full-Stack Web Developer &amp; UI/UX · Universitas Pasundan</span>
+          <strong>2025</strong>
+          <span class="meta-tag" data-i18n="p1.tag">Web App · Laravel &amp; MySQL</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p1.sub">Sistem Manajemen Agenda &amp; Ruangan Rapat</span></h3>
+          <p class="subproject-desc" data-i18n="p1.desc">Aplikasi penjadwalan rapat berbasis web menggunakan Laravel, basis data MySQL, serta integrasi API untuk pengelolaan jadwal, peserta, dan notifikasi agenda.</p>
+        </div>
+
+        <div class="dual-showcase">
+          <!-- Panel Left: FRONTEND & UI -->
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.leftLabel">FRONTEND &amp; UI</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.l1.cap" data-desc-key="p1.l1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#FCF6D4" />
+                    <rect x="24" y="22" width="432" height="256" rx="14" fill="#FDFBF1" stroke="#C19E71" stroke-opacity="0.45" />
+                    <rect x="24" y="22" width="96" height="256" rx="14" fill="#281A18" />
+                    <circle cx="52" cy="52" r="9" fill="#D5806F" />
+                    <rect x="42" y="78" width="58" height="9" rx="4.5" fill="#FCF6D4" fill-opacity="0.8" />
+                    <rect x="42" y="100" width="48" height="8" rx="4" fill="#FCF6D4" fill-opacity="0.4" />
+                    <rect x="42" y="120" width="54" height="8" rx="4" fill="#FCF6D4" fill-opacity="0.4" />
+                    <rect x="142" y="42" width="160" height="14" rx="7" fill="#281A18" />
+                    <rect x="142" y="70" width="290" height="72" rx="10" fill="#F2C09D" fill-opacity="0.38" />
+                    <rect x="158" y="88" width="110" height="11" rx="5.5" fill="#A8554A" />
+                    <rect x="158" y="110" width="180" height="9" rx="4.5" fill="#6C503A" fill-opacity="0.55" />
+                    <rect x="142" y="158" width="138" height="96" rx="10" fill="#A8554A" />
+                    <rect x="294" y="158" width="138" height="96" rx="10" fill="#C19E71" />
+                    <text x="211" y="212" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">12 Rapat Aktif</text>
+                    <text x="363" y="212" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">4 Ruangan</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l2.cap" data-desc-key="p1.l2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#F2C09D" fill-opacity="0.32" />
+                    <rect x="48" y="26" width="384" height="248" rx="16" fill="#FDFBF1" stroke="#C19E71" stroke-opacity="0.5" />
+                    <rect x="74" y="48" width="150" height="13" rx="6.5" fill="#281A18" />
+                    <rect x="74" y="80" width="332" height="34" rx="8" fill="#FCF6D4" stroke="#C19E71" stroke-opacity="0.5" />
+                    <rect x="74" y="128" width="158" height="34" rx="8" fill="#FCF6D4" stroke="#C19E71" stroke-opacity="0.5" />
+                    <rect x="248" y="128" width="158" height="34" rx="8" fill="#FCF6D4" stroke="#C19E71" stroke-opacity="0.5" />
+                    <rect x="74" y="176" width="332" height="44" rx="8" fill="#F2C09D" fill-opacity="0.28" />
+                    <rect x="74" y="232" width="136" height="28" rx="14" fill="#A8554A" />
+                    <text x="142" y="250" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">SIMPAN JADWAL</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l3.cap" data-desc-key="p1.l3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#FCF6D4" />
+                    <rect x="38" y="28" width="404" height="244" rx="16" fill="#FDFBF1" stroke="#C19E71" stroke-opacity="0.45" />
+                    <rect x="62" y="50" width="356" height="48" rx="10" fill="#281A18" />
+                    <circle cx="90" cy="74" r="11" fill="#D5806F" />
+                    <rect x="112" y="69" width="144" height="10" rx="5" fill="#FCF6D4" />
+                    <rect x="62" y="114" width="356" height="48" rx="10" fill="#F2C09D" fill-opacity="0.38" />
+                    <circle cx="90" cy="138" r="11" fill="#A8554A" />
+                    <rect x="112" y="133" width="176" height="10" rx="5" fill="#281A18" />
+                    <rect x="62" y="178" width="356" height="48" rx="10" fill="#C19E71" fill-opacity="0.3" />
+                    <circle cx="90" cy="202" r="11" fill="#562B21" />
+                    <rect x="112" y="197" width="154" height="10" rx="5" fill="#281A18" />
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Dashboard Jadwal Rapat</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel Right: BACKEND & API -->
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.rightLabel">BACKEND &amp; API</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.r1.cap" data-desc-key="p1.r1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#281A18" />
+                    <rect x="34" y="48" width="124" height="122" rx="10" fill="#562B21" stroke="#C19E71" stroke-width="1.5" />
+                    <rect x="178" y="48" width="124" height="122" rx="10" fill="#A8554A" stroke="#FCF6D4" stroke-width="1.5" />
+                    <rect x="322" y="48" width="124" height="122" rx="10" fill="#6C503A" stroke="#F2C09D" stroke-width="1.5" />
+                    <line x1="158" y1="108" x2="178" y2="108" stroke="#FCF6D4" stroke-width="2.5" />
+                    <line x1="302" y1="108" x2="322" y2="108" stroke="#FCF6D4" stroke-width="2.5" />
+                    <text x="96" y="76" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">users</text>
+                    <text x="240" y="76" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">meetings</text>
+                    <text x="384" y="76" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">rooms</text>
+                    <rect x="34" y="198" width="412" height="54" rx="10" fill="#141416" />
+                    <text x="240" y="230" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">MySQL Relational Schema · Foreign Key Integrity</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r2.cap" data-desc-key="p1.r2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#141416" />
+                    <rect x="36" y="34" width="408" height="232" rx="14" fill="#2E2D2A" stroke="#C19E71" stroke-opacity="0.4" />
+                    <rect x="58" y="58" width="96" height="26" rx="6" fill="#A8554A" />
+                    <text x="106" y="75" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800">GET /api/schedule</text>
+                    <rect x="58" y="100" width="364" height="14" rx="4" fill="#FCF6D4" fill-opacity="0.16" />
+                    <rect x="58" y="124" width="290" height="14" rx="4" fill="#F2C09D" fill-opacity="0.25" />
+                    <rect x="58" y="156" width="96" height="26" rx="6" fill="#C19E71" />
+                    <text x="106" y="173" text-anchor="middle" fill="#141416" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800">POST /api/book</text>
+                    <rect x="58" y="198" width="320" height="14" rx="4" fill="#FCF6D4" fill-opacity="0.16" />
+                    <rect x="58" y="222" width="240" height="14" rx="4" fill="#D5806F" fill-opacity="0.35" />
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r3.cap" data-desc-key="p1.r3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#562B21" />
+                    <rect x="44" y="38" width="392" height="224" rx="14" fill="#FCF6D4" />
+                    <rect x="74" y="160" width="44" height="72" rx="6" fill="#C19E71" />
+                    <rect x="144" y="120" width="44" height="112" rx="6" fill="#A8554A" />
+                    <rect x="214" y="96" width="44" height="136" rx="6" fill="#281A18" />
+                    <rect x="284" y="138" width="44" height="94" rx="6" fill="#D5806F" />
+                    <rect x="354" y="80" width="44" height="152" rx="6" fill="#562B21" />
+                    <text x="74" y="72" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">Rekap Agenda &amp; Okupansi</text>
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Skema Basis Data MySQL</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- Project 2: Eksplorasi Web & UI/UX Design (Horizontal Strip Showcase Ref Gambar 4) -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" fill="#281A18" />
+              <text x="30" y="37" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800">SA</text>
+            </svg>
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p2.org">Eksplorasi Web &amp; UI/UX Design</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p2.role">UI/UX Designer &amp; Front-End · Proyek Pribadi</span>
+          <strong>2026</strong>
+          <span class="meta-tag" data-i18n="p2.tag">UI/UX Design</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p2.sub">Design System &amp; Antarmuka Web Interaktif</span></h3>
+          <p class="subproject-desc" data-i18n="p2.desc">Rangkaian eksplorasi antarmuka modern, tata letak responsif, sistem warna hangat, serta pengalaman dwibahasa dan tema gelap-terang.</p>
+        </div>
+
+        <div class="strip-carousel" data-strip-carousel>
+          <div class="strip-track">
+            <button type="button" class="strip-card" data-cap-key="p2.s1.cap" data-desc-key="p2.s1.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#FAF9F6" />
+                  <rect x="22" y="26" width="216" height="52" rx="12" fill="#281A18" />
+                  <rect x="22" y="88" width="102" height="52" rx="12" fill="#A8554A" />
+                  <rect x="136" y="88" width="102" height="52" rx="12" fill="#C19E71" />
+                  <rect x="22" y="150" width="102" height="52" rx="12" fill="#F2C09D" />
+                  <rect x="136" y="150" width="102" height="52" rx="12" fill="#FCF6D4" stroke="#C19E71" />
+                  <rect x="22" y="216" width="216" height="42" rx="12" fill="#562B21" />
+                  <text x="130" y="242" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Design Tokens</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s1.cap">Design System &amp; Palet</span>
+                <span class="strip-cap-sub">Figma · CSS Tokens</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s2.cap" data-desc-key="p2.s2.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#FCF6D4" />
+                  <circle cx="205" cy="54" r="74" fill="#F2C09D" fill-opacity="0.7" />
+                  <rect x="24" y="44" width="60" height="20" rx="10" fill="#A8554A" />
+                  <text x="24" y="128" fill="#281A18" font-family="Montserrat, sans-serif" font-size="28" font-weight="900">EDITORIAL</text>
+                  <rect x="24" y="154" width="212" height="10" rx="5" fill="#6C503A" fill-opacity="0.5" />
+                  <rect x="24" y="174" width="164" height="10" rx="5" fill="#6C503A" fill-opacity="0.35" />
+                  <rect x="24" y="206" width="120" height="36" rx="18" fill="#281A18" />
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s2.cap">Landing Page Editorial</span>
+                <span class="strip-cap-sub">Typography · Grid</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s3.cap" data-desc-key="p2.s3.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#F2C09D" fill-opacity="0.35" />
+                  <rect x="66" y="24" width="128" height="238" rx="22" fill="#281A18" />
+                  <rect x="76" y="40" width="108" height="206" rx="14" fill="#FAF9F6" />
+                  <rect x="88" y="58" width="84" height="44" rx="8" fill="#A8554A" />
+                  <rect x="88" y="112" width="84" height="58" rx="8" fill="#FCF6D4" stroke="#C19E71" />
+                  <rect x="88" y="180" width="84" height="44" rx="8" fill="#562B21" />
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s3.cap">Responsive Mobile UI</span>
+                <span class="strip-cap-sub">Adaptive Layout</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s4.cap" data-desc-key="p2.s4.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#281A18" />
+                  <rect x="28" y="54" width="204" height="56" rx="14" fill="#562B21" stroke="#C19E71" />
+                  <rect x="28" y="128" width="204" height="56" rx="14" fill="#A8554A" />
+                  <rect x="28" y="202" width="204" height="42" rx="21" fill="#FCF6D4" />
+                  <text x="130" y="228" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">Folder Frosted UI</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s4.cap">Komponen Interaktif</span>
+                <span class="strip-cap-sub">JavaScript · Motion</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s5.cap" data-desc-key="p2.s5.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="130" height="286" fill="#FAF9F6" />
+                  <rect x="130" width="130" height="286" fill="#141416" />
+                  <circle cx="130" cy="143" r="46" fill="#C19E71" />
+                  <path d="M130 97A46 46 0 0 1 130 189Z" fill="#281A18" />
+                  <text x="65" y="246" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">LIGHT</text>
+                  <text x="195" y="246" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">DARK</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s5.cap">Tema Gelap &amp; Terang</span>
+                <span class="strip-cap-sub">Theme &amp; i18n Switch</span>
+              </div>
+            </button>
+          </div>
+          <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Geser kiri">‹</button>
+          <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Geser kanan">›</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Salma Az Zahra · Portofolio</p>
+    </div>
+  </footer>
+
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" /></svg>
+      </button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-body">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      id: {
+        "page.docTitle": "Web & UI/UX — Salma Az Zahra",
+        "page.title": "Web & UI/UX",
+        "p1.org": "Aplikasi Penjadwalan Rapat",
+        "p1.role": "Full-Stack Web Developer & UI/UX · Universitas Pasundan",
+        "p1.tag": "Web App · Laravel & MySQL",
+        "p1.sub": "Sistem Manajemen Agenda & Ruangan Rapat",
+        "p1.desc": "Aplikasi penjadwalan rapat berbasis web menggunakan Laravel, basis data MySQL, serta integrasi API untuk pengelolaan jadwal, peserta, dan notifikasi agenda.",
+        "p1.leftLabel": "FRONTEND & UI",
+        "p1.rightLabel": "BACKEND & API",
+        "p1.l1.cap": "Dashboard Jadwal Rapat",
+        "p1.l1.desc": "Tampilan ringkasan rapat aktif, ketersediaan ruangan, dan kalender harian yang terstruktur.",
+        "p1.l2.cap": "Form Pemesanan Ruangan",
+        "p1.l2.desc": "Antarmuka pengisian agenda, waktu rapat, dan validasi bentrok jadwal secara otomatis.",
+        "p1.l3.cap": "Daftar Peserta & Notifikasi",
+        "p1.l3.desc": "Pengelolaan daftar undangan peserta rapat beserta status konfirmasi kehadiran.",
+        "p1.r1.cap": "Skema Basis Data MySQL",
+        "p1.r1.desc": "Relasi terstruktur antara tabel pengguna, jadwal rapat, peserta, dan ketersediaan ruangan.",
+        "p1.r2.cap": "Integrasi REST API & Auth",
+        "p1.r2.desc": "Endpoint terproteksi Laravel untuk sinkronisasi jadwal dan autentikasi peran pengguna.",
+        "p1.r3.cap": "Rekap Agenda & Laporan",
+        "p1.r3.desc": "Statistik penggunaan ruang rapat dan riwayat agenda untuk evaluasi berkala.",
+        "p2.org": "Eksplorasi Web & UI/UX Design",
+        "p2.role": "UI/UX Designer & Front-End · Proyek Pribadi",
+        "p2.tag": "UI/UX Design",
+        "p2.sub": "Design System & Antarmuka Web Interaktif",
+        "p2.desc": "Rangkaian eksplorasi antarmuka modern, tata letak responsif, sistem warna hangat, serta pengalaman dwibahasa dan tema gelap-terang.",
+        "p2.s1.cap": "Design System & Palet",
+        "p2.s1.desc": "Standarisasi token warna, tipografi, dan komponen UI konsisten di Figma serta CSS.",
+        "p2.s2.cap": "Landing Page Editorial",
+        "p2.s2.desc": "Eksplorasi halaman depan dengan tipografi geometris tegas dan komposisi lega.",
+        "p2.s3.cap": "Responsive Mobile UI",
+        "p2.s3.desc": "Adaptasi antarmuka yang tetap rapi dan mudah diakses di perangkat seluler.",
+        "p2.s4.cap": "Komponen Interaktif",
+        "p2.s4.desc": "Kartu folder kaca buram, marquee logo, dan transisi interaksi ringan.",
+        "p2.s5.cap": "Tema Gelap & Terang",
+        "p2.s5.desc": "Pengalaman pergantian mode terang-gelap dan bahasa ID/EN yang persisten."
+      },
+      en: {
+        "page.docTitle": "Web & UI/UX — Salma Az Zahra",
+        "page.title": "Web & UI/UX",
+        "p1.org": "Web Meeting Scheduler",
+        "p1.role": "Full-Stack Web Developer & UI/UX · Universitas Pasundan",
+        "p1.tag": "Web App · Laravel & MySQL",
+        "p1.sub": "Meeting Agenda & Room Management System",
+        "p1.desc": "Web-based meeting scheduler built with Laravel, MySQL database, and API integration for managing schedules, attendees, and room availability.",
+        "p1.leftLabel": "FRONTEND & UI",
+        "p1.rightLabel": "BACKEND & API",
+        "p1.l1.cap": "Meeting Schedule Dashboard",
+        "p1.l1.desc": "Structured overview of active meetings, room availability, and daily schedule.",
+        "p1.l2.cap": "Room Booking Form",
+        "p1.l2.desc": "Clean interface for submitting agendas, time slots, and automatic conflict checks.",
+        "p1.l3.cap": "Attendees & Notifications",
+        "p1.l3.desc": "Participant invitation management and real-time attendance status.",
+        "p1.r1.cap": "MySQL Database Schema",
+        "p1.r1.desc": "Normalized relations connecting users, meetings, participants, and rooms.",
+        "p1.r2.cap": "REST API & Auth Integration",
+        "p1.r2.desc": "Protected Laravel endpoints for schedule syncing and role-based authentication.",
+        "p1.r3.cap": "Meeting Summary & Analytics",
+        "p1.r3.desc": "Room occupancy stats and meeting logs for periodic reporting.",
+        "p2.org": "Web & UI/UX Design Explorations",
+        "p2.role": "UI/UX Designer & Front-End · Personal Projects",
+        "p2.tag": "UI/UX Design",
+        "p2.sub": "Design System & Interactive Web Interfaces",
+        "p2.desc": "Explorations in modern web layouts, responsive design, warm editorial palettes, and bilingual light/dark experiences.",
+        "p2.s1.cap": "Design System & Palette",
+        "p2.s1.desc": "Unified color tokens, typography scale, and reusable UI components in Figma & CSS.",
+        "p2.s2.cap": "Editorial Landing Page",
+        "p2.s2.desc": "Front-page layout with bold geometric display type and breathing room.",
+        "p2.s3.cap": "Responsive Mobile UI",
+        "p2.s3.desc": "Adaptive layouts tailored for comfortable reading on mobile devices.",
+        "p2.s4.cap": "Interactive Components",
+        "p2.s4.desc": "Frosted folder cards, marquee strips, and subtle micro-interactions.",
+        "p2.s5.cap": "Light & Dark Theme",
+        "p2.s5.desc": "Persistent light/dark theme toggle paired with ID/EN localization."
+      }
+    };
+  </script>
+  <script src="karya.js"></script>
+</body>
+</html>

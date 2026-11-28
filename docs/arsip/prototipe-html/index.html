@@ -1,0 +1,2351 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salma Az Zahra — Portofolio</title>
+  <meta
+    name="description"
+    content="Portofolio Salma Az Zahra — Lulusan S1 Teknik Informatika Universitas Pasundan. Multimedia Kreatif, Web Development, UI/UX, dan Game Design."
+  />
+
+  <!-- Google Fonts: Geometric Display + Clean UI Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =====================================================================
+       COLOR PALETTE (Strict 10-Color Image 4 Palette + Ambient Blur)
+       Hex Pool: #6C503A #2E2D2A #281A18 #A8554A #141416
+                 #FCF6D4 #D5806F #562B21 #C19E71 #F2C09D
+       ===================================================================== */
+    :root {
+      --bg-page: #FAF9F6;
+      --bg-surface: rgba(255, 255, 255, 0.78);
+      --bg-butter: #FCF6D4;
+      --bg-peach: #F2C09D;
+      --ink: #281A18;
+      --ink-mahogany: #562B21;
+      --text-secondary: #6C503A;
+      --text-charcoal: #2E2D2A;
+      --accent: #A8554A;
+      --accent-coral: #D5806F;
+      --accent-gold: #C19E71;
+      --border: rgba(40, 26, 24, 0.11);
+      --navbar-bg: rgba(250, 249, 246, 0.88);
+      --pill-edu-bg: linear-gradient(135deg, rgba(252, 246, 212, 0.78) 0%, rgba(242, 192, 157, 0.42) 100%);
+      --skill-card-bg: linear-gradient(145deg, rgba(252, 246, 212, 0.34) 0%, rgba(255, 255, 255, 0.68) 65%, rgba(242, 192, 157, 0.14) 100%);
+      --interest-card-bg: linear-gradient(115deg, rgba(255, 255, 255, 0.72) 0%, rgba(252, 246, 212, 0.32) 55%, rgba(242, 192, 157, 0.20) 100%);
+      --shadow-sm: 0 6px 20px rgba(40, 26, 24, 0.05);
+      --shadow-md: 0 14px 36px rgba(40, 26, 24, 0.08);
+      --shadow-lg: 0 24px 56px rgba(40, 26, 24, 0.14);
+      --orb-1: radial-gradient(circle, #FCF6D4 0%, #F2C09D 70%, transparent 100%);
+      --orb-2: radial-gradient(circle, #F2C09D 0%, transparent 72%);
+      --orb-3: radial-gradient(circle, #D5806F 0%, transparent 74%);
+      --orb-1-op: 0.92;
+      --orb-2-op: 0.56;
+      --orb-3-op: 0.30;
+      --font-display: "Montserrat", "Plus Jakarta Sans", sans-serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --container: 1120px;
+      --nav-height: 70px;
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #141416;
+      --bg-surface: rgba(46, 45, 42, 0.78);
+      --bg-butter: #562B21;
+      --bg-peach: #6C503A;
+      --ink: #FCF6D4;
+      --ink-mahogany: #F2C09D;
+      --text-secondary: #D9C3B0;
+      --text-charcoal: #F2C09D;
+      --accent: #D5806F;
+      --accent-coral: #F2C09D;
+      --accent-gold: #C19E71;
+      --border: rgba(252, 246, 212, 0.12);
+      --navbar-bg: rgba(20, 20, 22, 0.86);
+      --pill-edu-bg: linear-gradient(135deg, rgba(86, 43, 33, 0.58) 0%, rgba(46, 45, 42, 0.86) 100%);
+      --skill-card-bg: linear-gradient(145deg, rgba(46, 45, 42, 0.56) 0%, rgba(40, 26, 24, 0.52) 100%);
+      --interest-card-bg: linear-gradient(115deg, rgba(46, 45, 42, 0.54) 0%, rgba(86, 43, 33, 0.26) 100%);
+      --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.38);
+      --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.52);
+      --orb-1: radial-gradient(circle, #562B21 0%, transparent 72%);
+      --orb-2: radial-gradient(circle, #6C503A 0%, transparent 74%);
+      --orb-3: radial-gradient(circle, #A8554A 0%, transparent 74%);
+      --orb-1-op: 0.48;
+      --orb-2-op: 0.38;
+      --orb-3-op: 0.26;
+    }
+
+    /* =====================================================================
+       BASE & AMBIENT BLUR ORBS (Ref Images 2 & 3)
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 14px);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--ink);
+      line-height: 1.62;
+      overflow-x: hidden;
+      transition: background-color var(--transition), color var(--transition);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    ul { list-style: none; }
+    svg { display: block; }
+
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      transition: opacity var(--transition), background var(--transition);
+    }
+
+    .orb--1 {
+      width: 660px;
+      height: 660px;
+      top: -130px;
+      right: -110px;
+      background: var(--orb-1);
+      opacity: var(--orb-1-op);
+      filter: blur(95px);
+    }
+
+    .orb--2 {
+      width: 580px;
+      height: 580px;
+      top: 32%;
+      left: -170px;
+      background: var(--orb-2);
+      opacity: var(--orb-2-op);
+      filter: blur(105px);
+    }
+
+    .orb--3 {
+      width: 560px;
+      height: 560px;
+      bottom: -140px;
+      right: -70px;
+      background: var(--orb-3);
+      opacity: var(--orb-3-op);
+      filter: blur(110px);
+    }
+
+    header, main, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    .section {
+      padding-block: 68px;
+    }
+
+    /* =====================================================================
+       NAVBAR (Exact Image 1 Layout)
+       ===================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-height);
+      background-color: var(--navbar-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 700;
+    }
+
+    .brand-monogram {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: var(--ink);
+      color: var(--bg-page);
+      display: grid;
+      place-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      transition: background-color var(--transition), transform var(--transition);
+    }
+
+    [data-theme="dark"] .brand-monogram {
+      color: #141416;
+    }
+
+    .brand:hover .brand-monogram {
+      background-color: var(--accent);
+      color: #FCF6D4;
+      transform: scale(1.06);
+    }
+
+    .brand-name {
+      color: var(--accent);
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding-block: 5px;
+      transition: color var(--transition);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--accent);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--ink);
+    }
+
+    .nav-link.active::after,
+    .nav-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+    }
+
+    .lang-btn {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      color: var(--text-secondary);
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .lang-btn.active {
+      background-color: var(--ink);
+      color: var(--bg-page);
+    }
+
+    [data-theme="dark"] .lang-btn.active {
+      color: #141416;
+    }
+
+    .theme-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      transition: border-color var(--transition), color var(--transition), transform var(--transition);
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .theme-btn svg { width: 16px; height: 16px; }
+    .icon-sun { display: none; }
+    [data-theme="dark"] .icon-sun { display: block; }
+    [data-theme="dark"] .icon-moon { display: none; }
+
+    .hamburger-btn {
+      display: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      place-items: center;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: var(--nav-height);
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 24px 24px;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open { display: flex; }
+
+    .mobile-drawer .nav-link {
+      font-size: 1rem;
+      padding-block: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* =====================================================================
+       HERO SECTION (Lurus Sejajar dengan Navbar Container)
+       ===================================================================== */
+    .hero {
+      padding-block: 52px 32px;
+    }
+
+    .hero-year-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+
+    .year-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1.4px solid var(--accent);
+      display: inline-block;
+    }
+
+    .year-pill {
+      padding: 3px 16px;
+      border-radius: var(--radius-pill);
+      border: 1.4px solid var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+    }
+
+    .hero-word-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-block: 10px 14px;
+    }
+
+    .hero-word {
+      font-family: var(--font-display);
+      font-size: clamp(3.3rem, 12.2vw, 9.2rem);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-align: center;
+      user-select: none;
+    }
+
+    /* Small Decorative Sparkle Stars Replacing Frosted Pills */
+    .hero-star {
+      position: absolute;
+      pointer-events: none;
+      animation: starTwinkle 4.2s ease-in-out infinite;
+    }
+
+    .hero-star--1 { top: -8px; right: 2%; width: 20px; color: var(--accent); animation-delay: 0s; }
+    .hero-star--2 { top: 14%; right: 0; width: 11px; color: var(--accent-gold); animation-delay: 0.9s; }
+    .hero-star--3 { bottom: 4px; left: 0.5%; width: 18px; color: var(--accent-coral); animation-delay: 1.4s; }
+    .hero-star--4 { top: 4px; left: 26%; width: 12px; color: var(--accent-gold); animation-delay: 2.1s; }
+    .hero-star--5 { bottom: 6px; right: 22%; width: 13px; color: var(--accent); animation-delay: 0.6s; }
+    .hero-dot-star {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-dot-star--1 { width: 6px; height: 6px; top: -4px; left: 52%; background-color: var(--accent-coral); }
+    .hero-dot-star--2 { width: 5px; height: 5px; bottom: 10px; left: 14%; background-color: var(--accent-gold); }
+
+    @keyframes starTwinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.92; }
+      50% { transform: scale(1.16) rotate(8deg); opacity: 0.62; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-star { animation: none; }
+    }
+
+    .hero-bottom-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .hero-role-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .hero-name-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .dot-gold {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    .hero-name-pill {
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-butter);
+      color: var(--ink-mahogany);
+      font-size: 0.82rem;
+      font-weight: 700;
+      border: 1px solid rgba(193, 158, 113, 0.25);
+    }
+
+    .section-divider {
+      width: 100%;
+      height: 1px;
+      background-color: var(--border);
+    }
+
+    .hero-divider {
+      margin-top: 44px;
+    }
+
+    /* =====================================================================
+       PROFIL SECTION: ABOUT ME + SKILL MARQUEE + INTEREST (Ref Gambar 1)
+       ===================================================================== */
+    .profile-section {
+      padding-top: 48px;
+      padding-bottom: 52px;
+    }
+
+    .profile-top {
+      display: grid;
+      grid-template-columns: 0.66fr 1.34fr;
+      align-items: center;
+      gap: 48px;
+      margin-bottom: 44px;
+    }
+
+    .profile-avatar-wrap {
+      position: relative;
+      width: min(268px, 72vw);
+      aspect-ratio: 1 / 1;
+      margin-inline: auto;
+    }
+
+    .profile-avatar-ring {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2.5px solid var(--ink);
+      overflow: hidden;
+      background-color: var(--bg-butter);
+      box-shadow: var(--shadow-md);
+      position: relative;
+      z-index: 2;
+    }
+
+    .profile-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .sparkle-grad {
+      position: absolute;
+      z-index: 3;
+      pointer-events: none;
+      filter: drop-shadow(0 5px 10px rgba(40, 26, 24, 0.14));
+    }
+
+    .sparkle-grad--tl { top: 8%; left: -3%; width: 28px; }
+    .sparkle-grad--tr { top: -5%; right: -6%; width: 58px; transform: rotate(10deg); }
+    .sparkle-grad--bl { bottom: 6%; left: -7%; width: 46px; transform: rotate(-10deg); }
+    .sparkle-grad--br { bottom: -4%; right: 6%; width: 34px; }
+
+    .profile-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .dot-kicker {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent-gold);
+    }
+
+    .profile-name {
+      font-size: clamp(2rem, 3.8vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .profile-bio {
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: var(--text-secondary);
+      text-align: justify;
+      text-justify: inter-word;
+      margin-bottom: 20px;
+    }
+
+    .profile-bio strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .edu-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      background: var(--pill-edu-bg);
+      border: 1px solid rgba(40, 26, 24, 0.16);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.86rem;
+      color: var(--text-charcoal);
+    }
+
+    [data-theme="dark"] .edu-pill {
+      border-color: var(--border);
+    }
+
+    .edu-pill strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Skill & Tools Card + Slow Horizontal Marquee */
+    .skill-bento-bar {
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+      background: var(--skill-card-bg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+
+    .card-dot-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .dot-sm {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .dot-sm--gold { background-color: var(--accent-gold); }
+
+    .skill-bar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+
+    .skill-bar-sub {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    .marquee-viewport {
+      overflow: hidden;
+      width: 100%;
+      padding-block: 10px 14px;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.35) 4%, #000 12%, #000 88%, rgba(0, 0, 0, 0.35) 96%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.35) 4%, #000 12%, #000 88%, rgba(0, 0, 0, 0.35) 96%, transparent 100%);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: skillMarquee 34s linear infinite;
+    }
+
+    .marquee-viewport:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes skillMarquee {
+      from { transform: translateX(-50%); }
+      to { transform: translateX(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; flex-wrap: wrap; width: auto; }
+      .marquee-group--dup { display: none; }
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+      padding-right: 28px;
+    }
+
+    .skill-app {
+      width: 92px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
+      text-align: center;
+    }
+
+    .skill-app svg,
+    .skill-logo-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(40, 26, 24, 0.08);
+      transition: box-shadow 0.28s ease;
+    }
+
+    .skill-logo-box {
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      background-color: #FFFFFF;
+    }
+
+    .skill-logo-box--bordered {
+      border: 1px solid rgba(40, 26, 24, 0.09);
+    }
+
+    .skill-logo-box--contain {
+      padding: 5px;
+    }
+
+    .skill-logo-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .skill-logo-box--contain img {
+      object-fit: contain;
+    }
+
+    .skill-logo-box--capcut img {
+      object-fit: cover;
+      transform: scale(1.09);
+    }
+
+    .skill-app:hover svg,
+    .skill-app:hover .skill-logo-box {
+      box-shadow: 0 12px 26px rgba(40, 26, 24, 0.22);
+    }
+
+    [data-theme="dark"] .skill-app:hover svg,
+    [data-theme="dark"] .skill-app:hover .skill-logo-box {
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55);
+    }
+
+    .skill-app-name {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    /* Interest Card (Ref Gambar 1) */
+    .interest-card {
+      border-radius: var(--radius-md);
+      padding: 22px 26px 24px;
+      background: var(--interest-card-bg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .interest-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .interest-chip {
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      transition: transform var(--transition);
+    }
+
+    .interest-chip:hover {
+      transform: translateY(-2px);
+    }
+
+    .interest-chip--primary {
+      background-color: var(--ink);
+      color: #FCF6D4;
+    }
+
+    [data-theme="dark"] .interest-chip--primary {
+      background-color: #562B21;
+      color: #FCF6D4;
+      border: 1px solid rgba(252, 246, 212, 0.14);
+    }
+
+    .interest-chip--secondary {
+      background-color: var(--bg-peach);
+      color: #281A18;
+    }
+
+    [data-theme="dark"] .interest-chip--secondary {
+      background-color: var(--accent-gold);
+      color: #141416;
+    }
+
+    /* =====================================================================
+       EXPERIENCE SECTION (Diskominfotik KBB & Sparkle Motion)
+       ===================================================================== */
+    .experience-section {
+      padding-block: 54px 66px;
+    }
+
+    .exp-header {
+      margin-bottom: 24px;
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .exp-card {
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .exp-card:hover {
+      border-color: var(--accent-coral);
+      box-shadow: var(--shadow-md);
+    }
+
+    .exp-logo-box {
+      width: 82px;
+      height: 82px;
+      border-radius: 16px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(40, 26, 24, 0.06);
+    }
+
+    .exp-logo-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .exp-logo-img--contain {
+      object-fit: contain;
+      padding: 7px;
+    }
+
+    .exp-logo-img--cover {
+      object-fit: cover;
+    }
+
+    .exp-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+
+    .exp-org {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .exp-role {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1.35;
+    }
+
+    .exp-period {
+      margin-top: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-butter);
+      color: var(--ink-mahogany);
+    }
+
+    /* =====================================================================
+       WORKS SECTION — 4 FROSTED-GRAIN 3D FOLDERS (Ref Gambar 1)
+       ===================================================================== */
+    .works-section {
+      padding-block: 54px 20px;
+    }
+
+    .works-header {
+      margin-bottom: 30px;
+    }
+
+    .folder-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .folder-card {
+      display: block;
+      text-align: left;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .folder-stage {
+      position: relative;
+      height: 236px;
+      padding-top: 24px;
+      transition: transform var(--transition);
+    }
+
+    .folder-card:hover .folder-stage,
+    .folder-card:focus-visible .folder-stage {
+      transform: translateY(-4px);
+    }
+
+    .folder-back {
+      position: absolute;
+      inset: 24px 6px 0 6px;
+      border-radius: 18px 18px 20px 20px;
+      box-shadow: 0 12px 26px rgba(40, 26, 24, 0.12);
+    }
+
+    .folder-back::before {
+      content: "";
+      position: absolute;
+      top: -11px;
+      left: 0;
+      width: 42%;
+      height: 18px;
+      border-radius: 12px 14px 0 0;
+      background: inherit;
+    }
+
+    .folder-peeks {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      top: 10px;
+      height: 112px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .folder-peek {
+      position: absolute;
+      bottom: 0;
+      width: 44%;
+      aspect-ratio: 4 / 4.4;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #FFFFFF;
+      border: 1px solid rgba(40, 26, 24, 0.12);
+      box-shadow: 0 8px 18px rgba(20, 20, 22, 0.16);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .folder-peek svg,
+    .folder-peek img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .folder-peek--left {
+      left: 2%;
+      transform: rotate(-7deg) translateY(8px);
+      z-index: 1;
+    }
+
+    .folder-peek--center {
+      left: 28%;
+      width: 45%;
+      transform: translateY(-6px);
+      z-index: 3;
+      box-shadow: 0 12px 24px rgba(20, 20, 22, 0.2);
+    }
+
+    .folder-peek--right {
+      right: 2%;
+      transform: rotate(7deg) translateY(8px);
+      z-index: 2;
+    }
+
+    .folder-card:hover .folder-peek--left,
+    .folder-card:focus-visible .folder-peek--left {
+      transform: rotate(-10deg) translate(-3px, -2px);
+    }
+
+    .folder-card:hover .folder-peek--center,
+    .folder-card:focus-visible .folder-peek--center {
+      transform: translateY(-16px) scale(1.03);
+    }
+
+    .folder-card:hover .folder-peek--right,
+    .folder-card:focus-visible .folder-peek--right {
+      transform: rotate(10deg) translate(3px, -2px);
+    }
+
+    .folder-front {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 146px;
+      z-index: 4;
+      border-radius: 0 20px 20px 20px;
+      padding: 24px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      overflow: visible;
+      backdrop-filter: blur(11px);
+      -webkit-backdrop-filter: blur(11px);
+      box-shadow:
+        0 14px 32px rgba(40, 26, 24, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+    }
+
+    .folder-front::before {
+      content: "";
+      position: absolute;
+      top: -12px;
+      left: -1px;
+      width: 46%;
+      height: 13px;
+      border-radius: 14px 16px 0 0;
+      background: inherit;
+      border-top: 1px solid rgba(255, 255, 255, 0.5);
+      border-left: 1px solid rgba(255, 255, 255, 0.42);
+    }
+
+    .folder-front::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0.22;
+      mix-blend-mode: overlay;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .folder-count {
+      position: relative;
+      z-index: 2;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 3px;
+    }
+
+    .folder-title-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .folder-title {
+      font-size: 1.24rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .folder-arrow {
+      font-size: 1.05rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .folder-card:hover .folder-arrow,
+    .folder-card:focus-visible .folder-arrow {
+      transform: translateX(5px);
+    }
+
+    /* 4 Harmonized Palette Themes */
+    .folder-card--espresso .folder-back {
+      background-color: #281A18;
+    }
+    .folder-card--espresso .folder-front {
+      background: radial-gradient(circle at 52% 48%, rgba(86, 43, 33, 0.9) 0%, rgba(108, 80, 58, 0.72) 58%, rgba(193, 158, 113, 0.62) 100%);
+      color: #FCF6D4;
+    }
+
+    .folder-card--butter .folder-back {
+      background-color: #C19E71;
+    }
+    .folder-card--butter .folder-front {
+      background: radial-gradient(circle at 52% 48%, rgba(242, 192, 157, 0.92) 0%, rgba(252, 246, 212, 0.84) 68%, rgba(255, 255, 255, 0.78) 100%);
+      color: #281A18;
+    }
+
+    .folder-card--terra .folder-back {
+      background-color: #A8554A;
+    }
+    .folder-card--terra .folder-front {
+      background: radial-gradient(circle at 52% 48%, rgba(168, 85, 74, 0.9) 0%, rgba(213, 128, 111, 0.78) 62%, rgba(242, 192, 157, 0.66) 100%);
+      color: #FCF6D4;
+    }
+
+    .folder-card--sand .folder-back {
+      background-color: #6C503A;
+    }
+    .folder-card--sand .folder-front {
+      background: radial-gradient(circle at 52% 48%, rgba(193, 158, 113, 0.88) 0%, rgba(242, 192, 157, 0.78) 64%, rgba(252, 246, 212, 0.76) 100%);
+      color: #281A18;
+    }
+
+    [data-theme="dark"] .folder-front {
+      border-color: rgba(252, 246, 212, 0.22);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(252, 246, 212, 0.25);
+    }
+
+    [data-theme="dark"] .folder-front::before {
+      border-top-color: rgba(252, 246, 212, 0.25);
+      border-left-color: rgba(252, 246, 212, 0.22);
+    }
+
+    [data-theme="dark"] .folder-peek {
+      border-color: rgba(252, 246, 212, 0.16);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      max-width: 400px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       CONTACT & FOOTER
+       ===================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 38px;
+      align-items: start;
+    }
+
+    .contact-pills {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .contact-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .contact-pill:hover {
+      border-color: var(--accent);
+      transform: translateX(4px);
+    }
+
+    .contact-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: rgba(168, 85, 74, 0.14);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .contact-val {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .contact-form {
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background-color: var(--bg-page);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    textarea.form-control {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: var(--radius-pill);
+      background-color: var(--accent);
+      color: #FCF6D4;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 22px rgba(168, 85, 74, 0.25);
+      transition: background-color var(--transition), transform var(--transition);
+    }
+
+    .btn-accent:hover {
+      background-color: var(--accent-coral);
+      color: #141416;
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding-block: 24px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       TOAST & REVEAL
+       ===================================================================== */
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 300;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background-color: var(--ink);
+      color: var(--bg-page);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS
+       ===================================================================== */
+    @media (max-width: 1024px) {
+      .folder-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 960px) {
+      .profile-top,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger-btn { display: grid; }
+      .exp-grid,
+      .form-row { grid-template-columns: 1fr; }
+      .section { padding-block: 52px; }
+      .hero { padding-block: 36px 26px; }
+    }
+
+    @media (max-width: 580px) {
+      .folder-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Ambient Blurred Circle Layer (Images 2 & 3) -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+  </div>
+
+  <!-- =====================================================================
+       NAVBAR (Exact Image 1 Structure)
+       ===================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Salma Az Zahra Portofolio Home">
+        <span class="brand-monogram">SA</span>
+        <span class="brand-name">Salma Az Zahra</span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="#profile" class="nav-link" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+            <li><a href="#works" class="nav-link" data-i18n="nav.works">Karya</a></li>
+            <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-controls">
+          <div class="lang-pill" role="group" aria-label="Pemilihan Bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </button>
+
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#profile" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <a href="#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      <a href="#works" class="nav-link" data-i18n="nav.works">Karya</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         HERO SECTION (Lurus Sejajar dengan Navbar)
+         ===================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-year-row">
+          <span class="year-circle" aria-hidden="true"></span>
+          <span class="year-pill">2026</span>
+        </div>
+
+        <div class="hero-word-stage">
+          <h1 class="hero-word" data-i18n="hero.title">PORTOFOLIO</h1>
+
+          <!-- Elemen Bintang-Bintang Kecil Pengganti Pil Kaca Buram -->
+          <svg class="hero-star hero-star--1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+          <svg class="hero-star hero-star--2" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+          <svg class="hero-star hero-star--3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+          <svg class="hero-star hero-star--4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+          <svg class="hero-star hero-star--5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+          <span class="hero-dot-star hero-dot-star--1" aria-hidden="true"></span>
+          <span class="hero-dot-star hero-dot-star--2" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero-bottom-row">
+          <div class="hero-role-tag" data-i18n="hero.role">
+            Multimedia Kreatif &amp; Web Developer
+          </div>
+
+          <div class="hero-name-badge">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <span class="hero-name-pill">Salma Az Zahra</span>
+          </div>
+        </div>
+
+        <div class="section-divider hero-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROFIL SECTION: ABOUT ME + SKILL & TOOLS MARQUEE + INTEREST
+         ===================================================================== -->
+    <section class="profile-section" id="profile">
+      <div class="container">
+        <!-- 1. About Me -->
+        <div class="profile-top reveal">
+          <div class="profile-avatar-wrap">
+            <div class="profile-avatar-ring">
+              <img
+                class="profile-photo"
+                src="img/IMG_7100.jpg"
+                alt="Salma Az Zahra"
+              />
+            </div>
+
+            <!-- 4 Sparkle Stars Gradient -->
+            <svg class="sparkle-grad sparkle-grad--tl" viewBox="0 0 24 24" aria-hidden="true">
+              <defs>
+                <linearGradient id="spTL" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FCF6D4" />
+                  <stop offset="100%" stop-color="#C19E71" />
+                </linearGradient>
+              </defs>
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="url(#spTL)" />
+            </svg>
+
+            <svg class="sparkle-grad sparkle-grad--tr" viewBox="0 0 24 24" aria-hidden="true">
+              <defs>
+                <linearGradient id="spTR" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#D5806F" />
+                  <stop offset="100%" stop-color="#A8554A" />
+                </linearGradient>
+              </defs>
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="url(#spTR)" />
+            </svg>
+
+            <svg class="sparkle-grad sparkle-grad--bl" viewBox="0 0 24 24" aria-hidden="true">
+              <defs>
+                <linearGradient id="spBL" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F2C09D" />
+                  <stop offset="100%" stop-color="#C19E71" />
+                </linearGradient>
+              </defs>
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="url(#spBL)" />
+            </svg>
+
+            <svg class="sparkle-grad sparkle-grad--br" viewBox="0 0 24 24" aria-hidden="true">
+              <defs>
+                <linearGradient id="spBR" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#A8554A" />
+                  <stop offset="100%" stop-color="#562B21" />
+                </linearGradient>
+              </defs>
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="url(#spBR)" />
+            </svg>
+          </div>
+
+          <div>
+            <div class="profile-kicker">
+              <span class="dot-kicker" aria-hidden="true"></span>
+              <span data-i18n="profile.kicker">PROFIL DIRI</span>
+            </div>
+
+            <h2 class="profile-name">Salma Az Zahra</h2>
+
+            <p class="profile-bio" data-i18n-html="profile.bio">
+              Lulusan S1 Teknik Informatika <strong>Universitas Pasundan</strong> dengan kompetensi di bidang multimedia kreatif dan teknologi informasi. Berpengalaman magang di <strong>Diskominfotik Kab. Bandung Barat</strong>, aktif di <strong>HMTIF UNPAS</strong> (Kominfo 2025–2026), mengerjakan proyek freelance video musik &amp; animasi Adobe After Effects, serta mengembangkan aplikasi web <strong>Laravel &amp; MySQL</strong> dan berperan sebagai <strong>Game Designer</strong>.
+            </p>
+
+            <div class="edu-pill">
+              <strong>Universitas Pasundan</strong>
+              <span data-i18n="profile.edu">Teknik Informatika · 2022–2026 · IPK 3,45/4,00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Skill & Tools (Authentic Software Colors + Slow Horizontal Marquee) -->
+        <div class="skill-bento-bar reveal">
+          <div class="skill-bar-head">
+            <h3 class="card-dot-title">
+              <span class="dot-sm dot-sm--gold" aria-hidden="true"></span>
+              <span data-i18n="skills.title">Skill &amp; Tools</span>
+            </h3>
+          </div>
+          <span class="skill-bar-sub" data-i18n="skills.sub">SOFTWARE &amp; TECH</span>
+
+          <div class="marquee-viewport">
+            <div class="marquee-track">
+              <!-- Group 1 (10 authentic brand-colored tools) -->
+              <div class="marquee-group">
+                <!-- After Effects -->
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58" aria-hidden="true">
+                    <rect width="58" height="58" rx="14" fill="#00005B" />
+                    <text x="29" y="36" text-anchor="middle" fill="#9999FF" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">Ae</text>
+                  </svg>
+                  <span class="skill-app-name">After Effects</span>
+                </div>
+
+                <!-- Canva -->
+                <div class="skill-app">
+                  <div class="skill-logo-box">
+                    <img src="img/images%20(1).jpeg" alt="Canva" />
+                  </div>
+                  <span class="skill-app-name">Canva</span>
+                </div>
+
+                <!-- CapCut -->
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--capcut">
+                    <img src="img/Capcut-icon.png" alt="CapCut" />
+                  </div>
+                  <span class="skill-app-name">CapCut</span>
+                </div>
+
+                <!-- Figma -->
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58" aria-hidden="true">
+                    <rect width="58" height="58" rx="14" fill="#1E1E1E" />
+                    <path d="M23 13h6v10h-6a5 5 0 0 1 0-10Z" fill="#F24E1E" />
+                    <path d="M29 13h6a5 5 0 0 1 0 10h-6V13Z" fill="#FF7262" />
+                    <path d="M23 23h6v10h-6a5 5 0 0 1 0-10Z" fill="#A259FF" />
+                    <circle cx="34" cy="28" r="5" fill="#1ABCFE" />
+                    <path d="M23 33h6v5a5 5 0 1 1-6-5Z" fill="#0ACF83" />
+                  </svg>
+                  <span class="skill-app-name">Figma</span>
+                </div>
+
+                <!-- Inkscape (Official Ink Mountain Peak + Snowcap + Ink Drops) -->
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58" aria-hidden="true">
+                    <rect width="58" height="58" rx="14" fill="#FFFFFF" stroke="#E2E0DC" stroke-width="1.2" />
+                    <path d="M29 10L45.5 26.8C47.8 29.1 45.2 32.5 41.2 32.8C38.6 33 38.2 35.3 40.5 36.8C42.4 38 40.2 41.2 36.6 40.5C33.4 39.8 32 42.6 30.2 45.2C28.8 47.2 26.2 46.8 25.5 44.3C24.8 41.8 22.8 40.8 19.6 41.2C16.8 41.5 15.8 38.4 18.2 36.6C20.2 35.1 19.2 33 16.5 32.5C12.8 31.8 10.6 28.8 12.8 26.5L29 10Z" fill="#111111" />
+                    <path d="M29 12.8L36.2 20.2L32.8 21.4L30.2 18.8L27.8 22.2L24.5 20.6L21.8 21.5L29 12.8Z" fill="#FFFFFF" />
+                    <circle cx="43.5" cy="40.5" r="2.2" fill="#111111" />
+                    <circle cx="15.5" cy="43.5" r="1.6" fill="#111111" />
+                  </svg>
+                  <span class="skill-app-name">Inkscape</span>
+                </div>
+
+                <!-- PHP -->
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--contain">
+                    <img src="img/php.svg" alt="PHP" />
+                  </div>
+                  <span class="skill-app-name">PHP</span>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58" aria-hidden="true">
+                    <rect width="58" height="58" rx="14" fill="#F7DF1E" />
+                    <text x="41" y="47" text-anchor="end" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">JS</text>
+                  </svg>
+                  <span class="skill-app-name">JavaScript</span>
+                </div>
+
+                <!-- Tailwind CSS -->
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58" aria-hidden="true">
+                    <rect width="58" height="58" rx="14" fill="#0F172A" />
+                    <path d="M29 20c-4.5 0-7.3 2.2-8.4 6.7 1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.6 3.5 3.5 7.6 3.5 4.5 0 7.3-2.2 8.4-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3-1.6-1.6-3.5-3.5-7.6-3.5Zm-8.4 10c-4.5 0-7.3 2.2-8.4 6.7 1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.6 3.5 3.5 7.6 3.5 4.5 0 7.3-2.2 8.4-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3-1.6-1.6-3.5-3.5-7.6-3.5Z" fill="#38BDF8" />
+                  </svg>
+                  <span class="skill-app-name">Tailwind</span>
+                </div>
+
+                <!-- Laravel -->
+                <div class="skill-app">
+                  <div class="skill-logo-box">
+                    <img src="img/images.jpeg" alt="Laravel" />
+                  </div>
+                  <span class="skill-app-name">Laravel</span>
+                </div>
+
+                <!-- MySQL -->
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--contain">
+                    <img src="img/MySQL-Logo.wine.png" alt="MySQL" />
+                  </div>
+                  <span class="skill-app-name">MySQL</span>
+                </div>
+              </div>
+
+              <!-- Group 2 (Duplicate for Seamless Infinite Marquee) -->
+              <div class="marquee-group marquee-group--dup" aria-hidden="true">
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58"><rect width="58" height="58" rx="14" fill="#00005B" /><text x="29" y="36" text-anchor="middle" fill="#9999FF" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">Ae</text></svg>
+                  <span class="skill-app-name">After Effects</span>
+                </div>
+                <div class="skill-app">
+                  <div class="skill-logo-box">
+                    <img src="img/images%20(1).jpeg" alt="" />
+                  </div>
+                  <span class="skill-app-name">Canva</span>
+                </div>
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--capcut">
+                    <img src="img/Capcut-icon.png" alt="" />
+                  </div>
+                  <span class="skill-app-name">CapCut</span>
+                </div>
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58"><rect width="58" height="58" rx="14" fill="#1E1E1E" /><path d="M23 13h6v10h-6a5 5 0 0 1 0-10Z" fill="#F24E1E" /><path d="M29 13h6a5 5 0 0 1 0 10h-6V13Z" fill="#FF7262" /><path d="M23 23h6v10h-6a5 5 0 0 1 0-10Z" fill="#A259FF" /><circle cx="34" cy="28" r="5" fill="#1ABCFE" /><path d="M23 33h6v5a5 5 0 1 1-6-5Z" fill="#0ACF83" /></svg>
+                  <span class="skill-app-name">Figma</span>
+                </div>
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58"><rect width="58" height="58" rx="14" fill="#FFFFFF" stroke="#E2E0DC" stroke-width="1.2" /><path d="M29 10L45.5 26.8C47.8 29.1 45.2 32.5 41.2 32.8C38.6 33 38.2 35.3 40.5 36.8C42.4 38 40.2 41.2 36.6 40.5C33.4 39.8 32 42.6 30.2 45.2C28.8 47.2 26.2 46.8 25.5 44.3C24.8 41.8 22.8 40.8 19.6 41.2C16.8 41.5 15.8 38.4 18.2 36.6C20.2 35.1 19.2 33 16.5 32.5C12.8 31.8 10.6 28.8 12.8 26.5L29 10Z" fill="#111111" /><path d="M29 12.8L36.2 20.2L32.8 21.4L30.2 18.8L27.8 22.2L24.5 20.6L21.8 21.5L29 12.8Z" fill="#FFFFFF" /><circle cx="43.5" cy="40.5" r="2.2" fill="#111111" /><circle cx="15.5" cy="43.5" r="1.6" fill="#111111" /></svg>
+                  <span class="skill-app-name">Inkscape</span>
+                </div>
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--contain">
+                    <img src="img/php.svg" alt="" />
+                  </div>
+                  <span class="skill-app-name">PHP</span>
+                </div>
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58"><rect width="58" height="58" rx="14" fill="#F7DF1E" /><text x="41" y="47" text-anchor="end" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">JS</text></svg>
+                  <span class="skill-app-name">JavaScript</span>
+                </div>
+                <div class="skill-app">
+                  <svg viewBox="0 0 58 58"><rect width="58" height="58" rx="14" fill="#0F172A" /><path d="M29 20c-4.5 0-7.3 2.2-8.4 6.7 1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.6 3.5 3.5 7.6 3.5 4.5 0 7.3-2.2 8.4-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3-1.6-1.6-3.5-3.5-7.6-3.5Zm-8.4 10c-4.5 0-7.3 2.2-8.4 6.7 1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.6 3.5 3.5 7.6 3.5 4.5 0 7.3-2.2 8.4-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3-1.6-1.6-3.5-3.5-7.6-3.5Z" fill="#38BDF8" /></svg>
+                  <span class="skill-app-name">Tailwind</span>
+                </div>
+                <div class="skill-app">
+                  <div class="skill-logo-box">
+                    <img src="img/images.jpeg" alt="" />
+                  </div>
+                  <span class="skill-app-name">Laravel</span>
+                </div>
+                <div class="skill-app">
+                  <div class="skill-logo-box skill-logo-box--bordered skill-logo-box--contain">
+                    <img src="img/MySQL-Logo.wine.png" alt="" />
+                  </div>
+                  <span class="skill-app-name">MySQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Interest Card (Ref Gambar 1) -->
+        <div class="interest-card reveal" id="interest">
+          <h3 class="card-dot-title">
+            <span class="dot-sm" aria-hidden="true"></span>
+            <span data-i18n="interest.title">Interest</span>
+          </h3>
+
+          <div class="interest-pills">
+            <span class="interest-chip interest-chip--primary" data-i18n="interest.i1">Video Editing</span>
+            <span class="interest-chip interest-chip--secondary" data-i18n="interest.i2">Videografi</span>
+            <span class="interest-chip interest-chip--primary" data-i18n="interest.i3">Motion Graphics</span>
+            <span class="interest-chip interest-chip--secondary" data-i18n="interest.i4">Desain Grafis</span>
+            <span class="interest-chip interest-chip--primary" data-i18n="interest.i5">UI/UX Design</span>
+            <span class="interest-chip interest-chip--secondary" data-i18n="interest.i6">Web Development</span>
+            <span class="interest-chip interest-chip--primary" data-i18n="interest.i7">Game Design</span>
+            <span class="interest-chip interest-chip--secondary" data-i18n="interest.i8">Fotografi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+
+    <!-- =====================================================================
+         EXPERIENCE SECTION (Diskominfotik KBB & Sparkle Motion)
+         ===================================================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="exp-header reveal">
+          <div class="profile-kicker" style="margin-bottom: 0;">
+            <span class="dot-kicker" aria-hidden="true"></span>
+            <span data-i18n="exp.kicker">PENGALAMAN</span>
+          </div>
+        </div>
+
+        <div class="exp-grid reveal">
+          <article class="exp-card">
+            <div class="exp-logo-box">
+              <img
+                class="exp-logo-img exp-logo-img--contain"
+                src="img/diskominfotik%20kbb.png"
+                alt="Logo Diskominfotik Kab. Bandung Barat"
+              />
+            </div>
+            <div class="exp-info">
+              <h3 class="exp-org" data-i18n="exp.c1.org">Diskominfotik Kab. Bandung Barat</h3>
+              <p class="exp-role" data-i18n="exp.c1.role">Magang Multimedia &amp; Informatika</p>
+              <span class="exp-period" data-i18n="exp.c1.period">Magang Instansi</span>
+            </div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-logo-box">
+              <img
+                class="exp-logo-img exp-logo-img--cover"
+                src="img/sparkle%20motion.jpg"
+                alt="Logo Sparkle Motion"
+              />
+            </div>
+            <div class="exp-info">
+              <h3 class="exp-org">Sparkle Motion</h3>
+              <p class="exp-role" data-i18n="exp.c2.role">Motion Graphics &amp; Creative Video</p>
+              <span class="exp-period" data-i18n="exp.c2.period">Proyek Kreatif</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+
+    <!-- =====================================================================
+         KARYA / WORKS SECTION (4 Frosted-Grain 3D Folder Cards -> Subpages)
+         ===================================================================== -->
+    <section class="works-section" id="works">
+      <div class="container">
+        <div class="works-header reveal">
+          <div class="profile-kicker" style="margin-bottom: 0;">
+            <span class="dot-kicker" aria-hidden="true"></span>
+            <span data-i18n="works.kicker">KARYA</span>
+          </div>
+        </div>
+
+        <div class="folder-grid reveal">
+          <!-- Folder 1: Web & UI/UX -->
+          <a href="karya-web-uiux.html" class="folder-card folder-card--espresso">
+            <div class="folder-stage">
+              <div class="folder-back" aria-hidden="true"></div>
+              <div class="folder-peeks" aria-hidden="true">
+                <div class="folder-peek folder-peek--left">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#FCF6D4" />
+                    <rect x="10" y="14" width="100" height="18" rx="5" fill="#281A18" />
+                    <rect x="10" y="40" width="60" height="36" rx="6" fill="#F2C09D" />
+                    <rect x="76" y="40" width="34" height="36" rx="6" fill="#A8554A" />
+                    <rect x="10" y="84" width="100" height="10" rx="4" fill="#6C503A" fill-opacity="0.35" />
+                    <rect x="10" y="100" width="76" height="10" rx="4" fill="#6C503A" fill-opacity="0.2" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--center">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#FDFBF1" />
+                    <rect x="0" y="0" width="34" height="132" fill="#281A18" />
+                    <circle cx="17" cy="22" r="6" fill="#D5806F" />
+                    <rect x="8" y="38" width="18" height="5" rx="2.5" fill="#FCF6D4" fill-opacity="0.7" />
+                    <rect x="8" y="49" width="14" height="5" rx="2.5" fill="#FCF6D4" fill-opacity="0.35" />
+                    <rect x="44" y="18" width="62" height="10" rx="5" fill="#281A18" />
+                    <rect x="44" y="36" width="64" height="36" rx="7" fill="#A8554A" />
+                    <rect x="52" y="46" width="36" height="6" rx="3" fill="#FCF6D4" />
+                    <rect x="44" y="80" width="30" height="34" rx="6" fill="#F2C09D" />
+                    <rect x="78" y="80" width="30" height="34" rx="6" fill="#C19E71" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--right">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#281A18" />
+                    <circle cx="34" cy="36" r="14" fill="#C19E71" />
+                    <circle cx="86" cy="36" r="14" fill="#D5806F" />
+                    <path d="M48 36H72" stroke="#FCF6D4" stroke-width="3" stroke-dasharray="4 3" />
+                    <rect x="18" y="66" width="84" height="12" rx="4" fill="#562B21" />
+                    <rect x="18" y="84" width="84" height="12" rx="4" fill="#6C503A" />
+                    <text x="60" y="114" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800">API · SQL</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="folder-front">
+                <span class="folder-count" data-i18n="works.f1.count">2 PROYEK</span>
+                <div class="folder-title-row">
+                  <h3 class="folder-title" data-i18n="works.f1.title">Web &amp; UI/UX</h3>
+                  <span class="folder-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Folder 2: Game Design -->
+          <a href="karya-game-design.html" class="folder-card folder-card--butter">
+            <div class="folder-stage">
+              <div class="folder-back" aria-hidden="true"></div>
+              <div class="folder-peeks" aria-hidden="true">
+                <div class="folder-peek folder-peek--left">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#281A18" />
+                    <circle cx="60" cy="54" r="28" fill="none" stroke="#F2C09D" stroke-width="4" stroke-dasharray="14 6" />
+                    <circle cx="60" cy="54" r="12" fill="#D5806F" />
+                    <rect x="26" y="96" width="68" height="14" rx="7" fill="#C19E71" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--center">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#FCF6D4" />
+                    <path d="M18 92C40 50 62 96 82 54C92 34 102 42 106 30" stroke="#A8554A" stroke-width="4" fill="none" stroke-linecap="round" />
+                    <circle cx="18" cy="92" r="8" fill="#281A18" />
+                    <circle cx="60" cy="70" r="9" fill="#C19E71" />
+                    <circle cx="104" cy="34" r="9" fill="#D5806F" />
+                    <rect x="20" y="106" width="80" height="14" rx="7" fill="#562B21" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--right">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#F2C09D" />
+                    <rect x="16" y="18" width="88" height="20" rx="6" fill="#281A18" />
+                    <rect x="16" y="46" width="40" height="40" rx="8" fill="#FDFBF1" />
+                    <rect x="64" y="46" width="40" height="40" rx="8" fill="#A8554A" />
+                    <rect x="16" y="94" width="88" height="18" rx="6" fill="#562B21" />
+                  </svg>
+                </div>
+              </div>
+              <div class="folder-front">
+                <span class="folder-count" data-i18n="works.f2.count">2 PROYEK</span>
+                <div class="folder-title-row">
+                  <h3 class="folder-title" data-i18n="works.f2.title">Game Design</h3>
+                  <span class="folder-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Folder 3: Video & Motion -->
+          <a href="karya-video-motion.html" class="folder-card folder-card--terra">
+            <div class="folder-stage">
+              <div class="folder-back" aria-hidden="true"></div>
+              <div class="folder-peeks" aria-hidden="true">
+                <div class="folder-peek folder-peek--left">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#141416" />
+                    <rect x="20" y="54" width="8" height="24" rx="4" fill="#C19E71" />
+                    <rect x="34" y="40" width="8" height="52" rx="4" fill="#F2C09D" />
+                    <rect x="48" y="30" width="8" height="72" rx="4" fill="#FCF6D4" />
+                    <rect x="62" y="44" width="8" height="44" rx="4" fill="#D5806F" />
+                    <rect x="76" y="36" width="8" height="60" rx="4" fill="#F2C09D" />
+                    <rect x="90" y="50" width="8" height="32" rx="4" fill="#A8554A" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--center">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#281A18" />
+                    <circle cx="60" cy="54" r="30" fill="#A8554A" />
+                    <circle cx="60" cy="54" r="18" fill="#F2C09D" />
+                    <polygon points="55,44 71,54 55,64" fill="#281A18" />
+                    <line x1="16" y1="104" x2="104" y2="104" stroke="#6C503A" stroke-width="2" />
+                    <rect x="30" y="99" width="10" height="10" transform="rotate(45 35 104)" fill="#FCF6D4" />
+                    <rect x="76" y="99" width="10" height="10" transform="rotate(45 81 104)" fill="#D5806F" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--right">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#562B21" />
+                    <rect x="14" y="16" width="92" height="100" rx="10" fill="#2E2D2A" stroke="#C19E71" stroke-width="2" />
+                    <circle cx="30" cy="30" r="4" fill="#D5806F" />
+                    <text x="60" y="72" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">Ae</text>
+                    <text x="60" y="92" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700">MOTION</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="folder-front">
+                <span class="folder-count" data-i18n="works.f3.count">2 PROYEK</span>
+                <div class="folder-title-row">
+                  <h3 class="folder-title" data-i18n="works.f3.title">Video &amp; Motion</h3>
+                  <span class="folder-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Folder 4: Desain & Foto -->
+          <a href="karya-desain-foto.html" class="folder-card folder-card--sand">
+            <div class="folder-stage">
+              <div class="folder-back" aria-hidden="true"></div>
+              <div class="folder-peeks" aria-hidden="true">
+                <div class="folder-peek folder-peek--left">
+                  <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="132" fill="#FCF6D4" />
+                    <rect x="14" y="16" width="92" height="58" rx="8" fill="#F2C09D" />
+                    <circle cx="60" cy="45" r="16" fill="#A8554A" />
+                    <rect x="14" y="84" width="66" height="9" rx="4.5" fill="#281A18" />
+                    <rect x="14" y="100" width="92" height="7" rx="3.5" fill="#6C503A" fill-opacity="0.45" />
+                  </svg>
+                </div>
+                <div class="folder-peek folder-peek--center">
+                  <img src="img/IMG_7100.jpg" alt="" />
+                </div>
+                <div class="folder-peek folder-peek--right">
+                  <img src="img/IMG_7099.jpg" alt="" />
+                </div>
+              </div>
+              <div class="folder-front">
+                <span class="folder-count" data-i18n="works.f4.count">2 PROYEK</span>
+                <div class="folder-title-row">
+                  <h3 class="folder-title" data-i18n="works.f4.title">Desain &amp; Foto</h3>
+                  <span class="folder-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-divider" aria-hidden="true" style="margin-top: 56px;"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         KONTAK SECTION
+         ===================================================================== -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="section-kicker" data-i18n="contact.kicker">Mari Berkolaborasi</span>
+          <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
+          <p class="section-desc" style="margin-top: 10px;" data-i18n="contact.desc">
+            Terbuka untuk peluang kerja, proyek freelance multimedia kreatif, pengembangan web, dan kolaborasi desain game.
+          </p>
+
+          <div class="contact-pills">
+            <a href="mailto:salma.portfolio@example.com" class="contact-pill">
+              <span class="contact-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val">salma.portfolio@example.com</span>
+              </div>
+            </a>
+
+            <a href="#hero" class="contact-pill">
+              <span class="contact-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A1.96 1.96 0 1 0 5.25 7.42A1.96 1.96 0 1 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.07 12.11 17.07 13.61V19.5H20.44V13.02Z" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">linkedin.com/in/salma-azzahra</span>
+              </div>
+            </a>
+
+            <a href="#hero" class="contact-pill">
+              <span class="contact-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">Instagram &amp; TikTok</span>
+                <span class="contact-val">@salma.creative / @salma.works</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName" class="form-label" data-i18n="contact.formName">Nama</label>
+              <input type="text" id="senderName" class="form-control" required data-i18n-placeholder="contact.formNamePh" placeholder="Nama Anda" />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail" class="form-label" data-i18n="contact.formEmail">Email</label>
+              <input type="email" id="senderEmail" class="form-control" required data-i18n-placeholder="contact.formEmailPh" placeholder="nama@email.com" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage" class="form-label" data-i18n="contact.formMsg">Pesan</label>
+            <textarea id="senderMessage" class="form-control" required data-i18n-placeholder="contact.formMsgPh" placeholder="Ceritakan kebutuhan proyek Anda..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-accent" style="align-self: flex-start;">
+            <span data-i18n="contact.formSubmit">Kirim Pesan</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Salma Az Zahra · Portofolio</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const translations = {
+        id: {
+          "nav.profile": "Profil",
+          "nav.experience": "Pengalaman",
+          "nav.works": "Karya",
+          "nav.contact": "Kontak",
+          "hero.title": "PORTOFOLIO",
+          "hero.role": "Multimedia Kreatif & Web Developer",
+          "profile.kicker": "PROFIL DIRI",
+          "profile.bio":
+            'Lulusan S1 Teknik Informatika <strong>Universitas Pasundan</strong> dengan kompetensi di bidang multimedia kreatif dan teknologi informasi. Berpengalaman magang di <strong>Diskominfotik Kab. Bandung Barat</strong>, aktif di <strong>HMTIF UNPAS</strong> (Kominfo 2025–2026), mengerjakan proyek freelance video musik &amp; animasi Adobe After Effects, serta mengembangkan aplikasi web <strong>Laravel &amp; MySQL</strong> dan berperan sebagai <strong>Game Designer</strong>.',
+          "profile.edu": "Teknik Informatika · 2022–2026 · IPK 3,45/4,00",
+          "skills.title": "Skill & Tools",
+          "skills.sub": "SOFTWARE & TECH",
+          "interest.title": "Interest",
+          "interest.i1": "Video Editing",
+          "interest.i2": "Videografi",
+          "interest.i3": "Motion Graphics",
+          "interest.i4": "Desain Grafis",
+          "interest.i5": "UI/UX Design",
+          "interest.i6": "Web Development",
+          "interest.i7": "Game Design",
+          "interest.i8": "Fotografi",
+          "exp.kicker": "PENGALAMAN",
+          "exp.c1.org": "Diskominfotik Kab. Bandung Barat",
+          "exp.c1.role": "Magang Multimedia & Informatika",
+          "exp.c1.period": "Magang Instansi",
+          "exp.c2.role": "Motion Graphics & Creative Video",
+          "exp.c2.period": "Proyek Kreatif",
+          "works.kicker": "KARYA",
+          "works.f1.count": "2 PROYEK",
+          "works.f1.title": "Web & UI/UX",
+          "works.f2.count": "2 PROYEK",
+          "works.f2.title": "Game Design",
+          "works.f3.count": "2 PROYEK",
+          "works.f3.title": "Video & Motion",
+          "works.f4.count": "2 PROYEK",
+          "works.f4.title": "Desain & Foto",
+          "contact.kicker": "Mari Berkolaborasi",
+          "contact.title": "Get in Touch",
+          "contact.desc": "Terbuka untuk peluang kerja, proyek freelance multimedia kreatif, pengembangan web, dan kolaborasi desain game.",
+          "contact.formName": "Nama",
+          "contact.formNamePh": "Nama Anda",
+          "contact.formEmail": "Email",
+          "contact.formEmailPh": "nama@email.com",
+          "contact.formMsg": "Pesan",
+          "contact.formMsgPh": "Ceritakan kebutuhan proyek Anda...",
+          "contact.formSubmit": "Kirim Pesan",
+          "footer.copy": "© 2026 Salma Az Zahra · Portofolio",
+          "toast.sent": "Terima kasih! Pesan berhasil dikirim (simulasi)."
+        },
+        en: {
+          "nav.profile": "Profile",
+          "nav.experience": "Experience",
+          "nav.works": "Works",
+          "nav.contact": "Contact",
+          "hero.title": "PORTFOLIO",
+          "hero.role": "Creative Multimedia & Web Developer",
+          "profile.kicker": "ABOUT ME",
+          "profile.bio":
+            'Informatics Engineering graduate from <strong>Universitas Pasundan</strong> specializing in creative multimedia and information technology. Experienced as an intern at <strong>Diskominfotik West Bandung Regency</strong>, active in <strong>HMTIF UNPAS</strong> (Kominfo 2025–2026), producing freelance music videos &amp; After Effects animations, and building <strong>Laravel &amp; MySQL</strong> web apps as well as collaborating as a <strong>Game Designer</strong>.',
+          "profile.edu": "Informatics Engineering · 2022–2026 · GPA 3.45/4.00",
+          "skills.title": "Skill & Tools",
+          "skills.sub": "SOFTWARE & TECH",
+          "interest.title": "Interest",
+          "interest.i1": "Video Editing",
+          "interest.i2": "Videography",
+          "interest.i3": "Motion Graphics",
+          "interest.i4": "Graphic Design",
+          "interest.i5": "UI/UX Design",
+          "interest.i6": "Web Development",
+          "interest.i7": "Game Design",
+          "interest.i8": "Photography",
+          "exp.kicker": "EXPERIENCE",
+          "exp.c1.org": "Diskominfotik West Bandung",
+          "exp.c1.role": "Multimedia & Informatics Intern",
+          "exp.c1.period": "Internship",
+          "exp.c2.role": "Motion Graphics & Creative Video",
+          "exp.c2.period": "Creative Projects",
+          "works.kicker": "WORKS",
+          "works.f1.count": "2 PROJECTS",
+          "works.f1.title": "Web & UI/UX",
+          "works.f2.count": "2 PROJECTS",
+          "works.f2.title": "Game Design",
+          "works.f3.count": "2 PROJECTS",
+          "works.f3.title": "Video & Motion",
+          "works.f4.count": "2 PROJECTS",
+          "works.f4.title": "Desain & Foto",
+          "contact.kicker": "Let's Collaborate",
+          "contact.title": "Get in Touch",
+          "contact.desc": "Open to full-time roles, creative multimedia freelance work, web development, and game design.",
+          "contact.formName": "Name",
+          "contact.formNamePh": "Your name",
+          "contact.formEmail": "Email",
+          "contact.formEmailPh": "name@email.com",
+          "contact.formMsg": "Message",
+          "contact.formMsgPh": "Tell me about your project...",
+          "contact.formSubmit": "Send Message",
+          "footer.copy": "© 2026 Salma Az Zahra · Portfolio",
+          "toast.sent": "Thank you! Message submitted (simulation)."
+        }
+      };
+
+      const rootEl = document.documentElement;
+      const themeToggleBtn = document.getElementById("themeToggle");
+      const langButtons = document.querySelectorAll(".lang-btn");
+      const navLinks = document.querySelectorAll(".nav-link");
+      const hamburgerBtn = document.getElementById("hamburgerBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      const contactForm = document.getElementById("contactForm");
+      const toastEl = document.getElementById("toast");
+
+      let currentLang = localStorage.getItem("salma_portfolio_lang") || "id";
+      let currentTheme = localStorage.getItem("salma_portfolio_theme") || "light";
+      let toastTimer = null;
+
+      function applyTheme(theme) {
+        currentTheme = theme === "dark" ? "dark" : "light";
+        rootEl.setAttribute("data-theme", currentTheme);
+        localStorage.setItem("salma_portfolio_theme", currentTheme);
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang === "en" ? "en" : "id";
+        rootEl.setAttribute("lang", currentLang);
+        localStorage.setItem("salma_portfolio_lang", currentLang);
+        document.title = currentLang === "en" ? "Salma Az Zahra — Portfolio" : "Salma Az Zahra — Portofolio";
+        const dict = translations[currentLang];
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+
+        document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-html");
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-placeholder");
+          if (dict[key] !== undefined) el.setAttribute("placeholder", dict[key]);
+        });
+
+        langButtons.forEach((btn) => {
+          const active = btn.getAttribute("data-lang") === currentLang;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+      }
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 3200);
+      }
+
+      themeToggleBtn.addEventListener("click", () => {
+        applyTheme(currentTheme === "light" ? "dark" : "light");
+      });
+
+      langButtons.forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
+      });
+
+      hamburgerBtn.addEventListener("click", () => {
+        const open = mobileDrawer.classList.toggle("open");
+        hamburgerBtn.setAttribute("aria-expanded", String(open));
+        mobileDrawer.setAttribute("aria-hidden", String(!open));
+      });
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          if (mobileDrawer.classList.contains("open")) {
+            mobileDrawer.classList.remove("open");
+            hamburgerBtn.setAttribute("aria-expanded", "false");
+            mobileDrawer.setAttribute("aria-hidden", "true");
+          }
+        });
+      });
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        showToast(translations[currentLang]["toast.sent"]);
+        contactForm.reset();
+      });
+
+      const sections = ["profile", "experience", "works", "contact"].map((id) => document.getElementById(id)).filter(Boolean);
+      if ("IntersectionObserver" in window) {
+        const revObs = new IntersectionObserver(
+          (entries) => entries.forEach((en) => {
+            if (en.isIntersecting) {
+              en.target.classList.add("visible");
+              revObs.unobserve(en.target);
+            }
+          }),
+          { threshold: 0.1 }
+        );
+        document.querySelectorAll(".reveal").forEach((el) => revObs.observe(el));
+
+        const spyObs = new IntersectionObserver(
+          (entries) => entries.forEach((en) => {
+            if (en.isIntersecting) {
+              const id = en.target.getAttribute("id");
+              navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === "#" + id));
+            }
+          }),
+          { rootMargin: "-35% 0px -55% 0px" }
+        );
+        sections.forEach((s) => spyObs.observe(s));
+      } else {
+        document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+      }
+
+      applyTheme(currentTheme);
+      applyLanguage(currentLang);
+    })();
+  </script>
+</body>
+</html>

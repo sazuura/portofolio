@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desain &amp; Foto — Salma Az Zahra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="karya.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#hero" class="brand" aria-label="Salma Az Zahra Portofolio Home">
+        <span class="brand-monogram">SA</span>
+        <span class="brand-name">Salma Az Zahra</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+            <li><a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a></li>
+            <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-controls">
+          <div class="lang-pill" role="group" aria-label="Pemilihan Bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+          </button>
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      <a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a>
+      <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-head">
+          <a href="index.html#works" class="back-pill">
+            <span class="back-arrow" aria-hidden="true">←</span>
+            <span data-i18n="page.back">Kembali</span>
+          </a>
+          <div class="page-head-titles">
+            <span class="page-kicker"><span class="dot-kicker" aria-hidden="true"></span><span data-i18n="works.kicker">KARYA</span></span>
+            <h1 class="page-title" data-i18n="page.title">Desain &amp; Foto</h1>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="container projects-wrap">
+      <!-- Project 1: Diskominfotik Kab. Bandung Barat (Ref Gambar 2) -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo org-logo--contain">
+            <img src="img/diskominfotik%20kbb.png" alt="Logo Diskominfotik Kab. Bandung Barat" />
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p1.org">Diskominfotik Kab. Bandung Barat</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p1.role">Magang Multimedia &amp; Informatika · Kab. Bandung Barat</span>
+          <strong>2025</strong>
+          <span class="meta-tag" data-i18n="p1.tag">Desain Grafis</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p1.sub">Desain Informasi Publik &amp; Publikasi Digital</span></h3>
+          <p class="subproject-desc" data-i18n="p1.desc">Perancangan materi publikasi resmi pemerintah daerah meliputi infografis statistik, poster acara, spanduk, serta konten media sosial instansi.</p>
+        </div>
+
+        <div class="dual-showcase">
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.leftLabel">INFOGRAFIS &amp; POSTER</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.l1.cap" data-desc-key="p1.l1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#FCF6D4" />
+                    <rect x="44" y="24" width="176" height="252" rx="14" fill="#FDFBF1" stroke="#C19E71" />
+                    <rect x="62" y="42" width="140" height="106" rx="10" fill="#A8554A" />
+                    <circle cx="132" cy="95" r="28" fill="#FCF6D4" />
+                    <rect x="62" y="166" width="112" height="12" rx="6" fill="#281A18" />
+                    <rect x="62" y="188" width="140" height="9" rx="4.5" fill="#6C503A" fill-opacity="0.45" />
+                    <rect x="248" y="34" width="188" height="232" rx="14" fill="#281A18" />
+                    <text x="342" y="140" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">PUBLIKASI</text>
+                    <text x="342" y="164" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">DISKOMINFOTIK KBB</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l2.cap" data-desc-key="p1.l2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#F2C09D" fill-opacity="0.35" />
+                    <rect x="42" y="28" width="396" height="244" rx="16" fill="#FDFBF1" stroke="#C19E71" />
+                    <rect x="74" y="168" width="48" height="72" rx="6" fill="#C19E71" />
+                    <rect x="148" y="128" width="48" height="112" rx="6" fill="#A8554A" />
+                    <rect x="222" y="96" width="48" height="144" rx="6" fill="#281A18" />
+                    <rect x="296" y="138" width="48" height="102" rx="6" fill="#D5806F" />
+                    <text x="74" y="72" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Infografis Data Daerah</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l3.cap" data-desc-key="p1.l3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#562B21" />
+                    <rect x="34" y="64" width="412" height="172" rx="14" fill="#FCF6D4" />
+                    <rect x="56" y="88" width="124" height="124" rx="12" fill="#A8554A" />
+                    <rect x="200" y="102" width="214" height="22" rx="11" fill="#281A18" />
+                    <rect x="200" y="138" width="180" height="14" rx="7" fill="#6C503A" fill-opacity="0.55" />
+                    <rect x="200" y="166" width="144" height="14" rx="7" fill="#C19E71" />
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Poster Informasi Publik</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.rightLabel">FEED MEDIA SOSIAL</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.r1.cap" data-desc-key="p1.r1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#FAF9F6" />
+                    <rect x="34" y="42" width="128" height="216" rx="12" fill="#281A18" />
+                    <rect x="176" y="42" width="128" height="216" rx="12" fill="#A8554A" />
+                    <rect x="318" y="42" width="128" height="216" rx="12" fill="#C19E71" />
+                    <text x="98" y="154" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">SLIDE 1</text>
+                    <text x="240" y="154" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">SLIDE 2</text>
+                    <text x="382" y="154" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">SLIDE 3</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r2.cap" data-desc-key="p1.r2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#281A18" />
+                    <rect x="108" y="28" width="264" height="244" rx="16" fill="#FCF6D4" />
+                    <rect x="132" y="54" width="216" height="44" rx="10" fill="#562B21" />
+                    <rect x="132" y="116" width="216" height="90" rx="10" fill="#F2C09D" fill-opacity="0.55" />
+                    <rect x="132" y="224" width="120" height="22" rx="11" fill="#A8554A" />
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r3.cap" data-desc-key="p1.r3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#A8554A" />
+                    <circle cx="240" cy="150" r="96" fill="#FCF6D4" />
+                    <text x="240" y="144" text-anchor="middle" fill="#281A18" font-family="Montserrat, sans-serif" font-size="22" font-weight="900">CAMPAIGN</text>
+                    <text x="240" y="168" text-anchor="middle" fill="#A8554A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">EDITORIAL SERIES</text>
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Carousel Edukasi Digital</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- Project 2: HMTIF UNPAS (Kominfo) + Galeri Foto (Ref Gambar 4) -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo org-logo--contain">
+            <img src="img/logo%20hmtif.png" alt="Logo HMTIF UNPAS" />
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p2.org">HMTIF UNPAS &amp; Dokumentasi Foto</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p2.role">Staff Bidang Kominfo · Universitas Pasundan</span>
+          <strong>2025–2026</strong>
+          <span class="meta-tag" data-i18n="p2.tag">Fotografi &amp; Kominfo</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p2.sub">Publikasi Organisasi &amp; Fotografi Editorial</span></h3>
+          <p class="subproject-desc" data-i18n="p2.desc">Liputan fotografi acara, potret editorial, serta desain konten visual selama aktif di Bidang Komunikasi dan Informasi HMTIF UNPAS.</p>
+        </div>
+
+        <div class="strip-carousel" data-strip-carousel>
+          <div class="strip-track">
+            <button type="button" class="strip-card" data-cap-key="p2.s1.cap" data-desc-key="p2.s1.desc">
+              <div class="strip-thumb">
+                <img src="img/IMG_7100.jpg" alt="Potret Wisuda Editorial" />
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s1.cap">Potret Editorial Studio</span>
+                <span class="strip-cap-sub">Fotografi · Tone Editing</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s2.cap" data-desc-key="p2.s2.desc">
+              <div class="strip-thumb">
+                <img src="img/IMG_7099.jpg" alt="Dokumentasi Foto Wisuda" />
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s2.cap">Momen &amp; Dokumentasi</span>
+                <span class="strip-cap-sub">Fotografi · Pencahayaan</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s3.cap" data-desc-key="p2.s3.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#562B21" />
+                  <rect x="28" y="34" width="204" height="122" rx="12" fill="#FCF6D4" />
+                  <circle cx="130" cy="95" r="32" fill="#A8554A" />
+                  <text x="130" y="198" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">HMTIF UNPAS</text>
+                  <text x="130" y="222" text-anchor="middle" fill="#F2C09D" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">KOMINFO 2025–2026</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s3.cap">Feed Kominfo HMTIF</span>
+                <span class="strip-cap-sub">Desain Grafis</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s4.cap" data-desc-key="p2.s4.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#FCF6D4" />
+                  <rect x="30" y="32" width="200" height="114" rx="12" fill="#F2C09D" />
+                  <rect x="30" y="164" width="144" height="14" rx="7" fill="#281A18" />
+                  <rect x="30" y="190" width="200" height="10" rx="5" fill="#6C503A" fill-opacity="0.45" />
+                  <rect x="30" y="216" width="112" height="32" rx="16" fill="#A8554A" />
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s4.cap">Poster Kepanitiaan</span>
+                <span class="strip-cap-sub">Publikasi Acara</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s5.cap" data-desc-key="p2.s5.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#281A18" />
+                  <rect x="40" y="64" width="180" height="146" rx="20" fill="#141416" stroke="#D5806F" stroke-width="3" />
+                  <circle cx="130" cy="137" r="42" fill="#2E2D2A" stroke="#C19E71" stroke-width="3" />
+                  <circle cx="142" cy="125" r="8" fill="#FCF6D4" fill-opacity="0.7" />
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s5.cap">Liputan Dokumentasi</span>
+                <span class="strip-cap-sub">Event Coverage</span>
+              </div>
+            </button>
+          </div>
+          <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Geser kiri">‹</button>
+          <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Geser kanan">›</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Salma Az Zahra · Portofolio</p>
+    </div>
+  </footer>
+
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" /></svg>
+      </button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-body">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      id: {
+        "page.docTitle": "Desain & Foto — Salma Az Zahra",
+        "page.title": "Desain & Foto",
+        "p1.org": "Diskominfotik Kab. Bandung Barat",
+        "p1.role": "Magang Multimedia & Informatika · Kab. Bandung Barat",
+        "p1.tag": "Desain Grafis",
+        "p1.sub": "Desain Informasi Publik & Publikasi Digital",
+        "p1.desc": "Perancangan materi publikasi resmi pemerintah daerah meliputi infografis statistik, poster acara, spanduk, serta konten media sosial instansi.",
+        "p1.leftLabel": "INFOGRAFIS & POSTER",
+        "p1.rightLabel": "FEED MEDIA SOSIAL",
+        "p1.l1.cap": "Poster Informasi Publik",
+        "p1.l1.desc": "Poster informasi layanan publik dan program kerja dengan hierarki baca yang jelas.",
+        "p1.l2.cap": "Infografis Data & Statistik",
+        "p1.l2.desc": "Visualisasi data daerah agar informasi kompleks lebih cepat dipahami masyarakat.",
+        "p1.l3.cap": "Spanduk & Media Cetak",
+        "p1.l3.desc": "Layout spanduk kegiatan resmi yang menjaga konsistensi identitas instansi.",
+        "p1.r1.cap": "Carousel Edukasi Digital",
+        "p1.r1.desc": "Rangkaian slide edukasi media sosial dengan ritme visual bersambung.",
+        "p1.r2.cap": "Template Pengumuman Resmi",
+        "p1.r2.desc": "Template siap pakai untuk pembaruan berita harian instansi.",
+        "p1.r3.cap": "Konten Kampanye & Hari Besar",
+        "p1.r3.desc": "Desain tematik hari besar nasional dan kampanye layanan informasi.",
+        "p2.org": "HMTIF UNPAS & Dokumentasi Foto",
+        "p2.role": "Staff Bidang Kominfo · Universitas Pasundan",
+        "p2.tag": "Fotografi & Kominfo",
+        "p2.sub": "Publikasi Organisasi & Fotografi Editorial",
+        "p2.desc": "Liputan fotografi acara, potret editorial, serta desain konten visual selama aktif di Bidang Komunikasi dan Informasi HMTIF UNPAS.",
+        "p2.s1.cap": "Potret Editorial Studio",
+        "p2.s1.desc": "Pemotretan potret wisuda bergaya editorial dengan pencahayaan studio hangat.",
+        "p2.s2.cap": "Momen & Dokumentasi",
+        "p2.s2.desc": "Pengambilan gambar candid dan formal dengan komposisi warna natural.",
+        "p2.s3.cap": "Feed Kominfo HMTIF",
+        "p2.s3.desc": "Konten publikasi visual dan pengumuman kegiatan himpunan mahasiswa.",
+        "p2.s4.cap": "Poster Kepanitiaan",
+        "p2.s4.desc": "Materi promosi acara seminar dan kegiatan kampus Teknik Informatika.",
+        "p2.s5.cap": "Liputan Dokumentasi",
+        "p2.s5.desc": "Dokumentasi visual menyeluruh selama pelaksanaan agenda organisasi."
+      },
+      en: {
+        "page.docTitle": "Desain & Foto — Salma Az Zahra",
+        "page.title": "Desain & Foto",
+        "p1.org": "Diskominfotik West Bandung Regency",
+        "p1.role": "Multimedia & Informatics Intern · West Bandung",
+        "p1.tag": "Graphic Design",
+        "p1.sub": "Public Information Design & Digital Publications",
+        "p1.desc": "Official government publication visuals covering statistical infographics, event posters, print banners, and institutional social media assets.",
+        "p1.leftLabel": "INFOGRAPHICS & POSTERS",
+        "p1.rightLabel": "SOCIAL MEDIA FEEDS",
+        "p1.l1.cap": "Public Information Posters",
+        "p1.l1.desc": "Public service announcement posters built for clear visual hierarchy.",
+        "p1.l2.cap": "Data & Statistical Infographics",
+        "p1.l2.desc": "Digestible regional statistics designed for broad public readability.",
+        "p1.l3.cap": "Print Banners & Signage",
+        "p1.l3.desc": "Official event banners preserving institutional brand consistency.",
+        "p1.r1.cap": "Digital Education Carousels",
+        "p1.r1.desc": "Cohesive multi-slide carousels for public digital literacy campaigns.",
+        "p1.r2.cap": "Official Announcement Templates",
+        "p1.r2.desc": "Reusable templates for fast daily institutional updates.",
+        "p1.r3.cap": "Campaign & Commemorative Visuals",
+        "p1.r3.desc": "Thematic visuals for national observances and public campaigns.",
+        "p2.org": "HMTIF UNPAS & Editorial Photography",
+        "p2.role": "Kominfo Staff · Universitas Pasundan",
+        "p2.tag": "Photography & Kominfo",
+        "p2.sub": "Organization Visuals & Editorial Photography",
+        "p2.desc": "Event photography coverage, editorial portraits, and visual campaigns crafted during active service in HMTIF UNPAS Kominfo.",
+        "p2.s1.cap": "Studio Editorial Portrait",
+        "p2.s1.desc": "Warm studio-lit graduation editorial portraiture.",
+        "p2.s2.cap": "Moments & Documentation",
+        "p2.s2.desc": "Balanced candid and formal shots with natural color grading.",
+        "p2.s3.cap": "HMTIF Kominfo Feed",
+        "p2.s3.desc": "Official social media announcements for student organization programs.",
+        "p2.s4.cap": "Committee Event Posters",
+        "p2.s4.desc": "Promotional posters for Informatics Engineering campus events.",
+        "p2.s5.cap": "Event Photo Coverage",
+        "p2.s5.desc": "Comprehensive visual documentation across student committees."
+      }
+    };
+  </script>
+  <script src="karya.js"></script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Design — Salma Az Zahra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="karya.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#hero" class="brand" aria-label="Salma Az Zahra Portofolio Home">
+        <span class="brand-monogram">SA</span>
+        <span class="brand-name">Salma Az Zahra</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+            <li><a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a></li>
+            <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-controls">
+          <div class="lang-pill" role="group" aria-label="Pemilihan Bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+          </button>
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html#profile" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      <a href="index.html#works" class="nav-link active" data-i18n="nav.works">Karya</a>
+      <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-head">
+          <a href="index.html#works" class="back-pill">
+            <span class="back-arrow" aria-hidden="true">←</span>
+            <span data-i18n="page.back">Kembali</span>
+          </a>
+          <div class="page-head-titles">
+            <span class="page-kicker"><span class="dot-kicker" aria-hidden="true"></span><span data-i18n="works.kicker">KARYA</span></span>
+            <h1 class="page-title" data-i18n="page.title">Game Design</h1>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="container projects-wrap">
+      <!-- Project 1: Proyek Pengembangan Game -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" fill="#562B21" />
+              <circle cx="30" cy="30" r="16" fill="none" stroke="#FCF6D4" stroke-width="2.5" stroke-dasharray="10 4" />
+              <circle cx="30" cy="30" r="7" fill="#F2C09D" />
+            </svg>
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p1.org">Proyek Pengembangan Game</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p1.role">Game Designer · Proyek Tim Informatika UNPAS</span>
+          <strong>2025</strong>
+          <span class="meta-tag" data-i18n="p1.tag">Game Design</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p1.sub">Perancangan Mekanik Inti &amp; Progresi Level</span></h3>
+          <p class="subproject-desc" data-i18n="p1.desc">Berperan sebagai Game Designer dalam merancang konsep permainan, core gameplay loop, kurva kesulitan level, dan pengalaman antarmuka pemain.</p>
+        </div>
+
+        <div class="dual-showcase">
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.leftLabel">CORE MECHANICS &amp; LOOP</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.l1.cap" data-desc-key="p1.l1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#281A18" />
+                    <circle cx="240" cy="148" r="82" fill="none" stroke="#C19E71" stroke-width="4" stroke-dasharray="16 8" />
+                    <rect x="64" y="124" width="112" height="46" rx="12" fill="#A8554A" />
+                    <rect x="184" y="42" width="112" height="46" rx="12" fill="#F2C09D" />
+                    <rect x="304" y="124" width="112" height="46" rx="12" fill="#562B21" stroke="#FCF6D4" />
+                    <rect x="184" y="208" width="112" height="46" rx="12" fill="#FCF6D4" />
+                    <text x="120" y="151" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">EXPLORE</text>
+                    <text x="240" y="69" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">CHALLENGE</text>
+                    <text x="360" y="151" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">REWARD</text>
+                    <text x="240" y="235" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">UPGRADE</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l2.cap" data-desc-key="p1.l2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#FCF6D4" />
+                    <path d="M64 210C124 126 176 206 238 122C294 52 356 146 414 82" stroke="#A8554A" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="10 7" />
+                    <circle cx="64" cy="210" r="14" fill="#281A18" />
+                    <circle cx="238" cy="122" r="16" fill="#C19E71" />
+                    <circle cx="414" cy="82" r="15" fill="#D5806F" />
+                    <rect x="150" y="230" width="180" height="36" rx="18" fill="#562B21" />
+                    <text x="240" y="253" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">QUEST PROGRESSION</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.l3.cap" data-desc-key="p1.l3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#562B21" />
+                    <rect x="44" y="42" width="392" height="216" rx="14" fill="#FDFBF1" />
+                    <polyline points="72,216 148,184 224,158 302,114 396,76" fill="none" stroke="#A8554A" stroke-width="5" stroke-linecap="round" />
+                    <polyline points="72,226 148,202 224,182 302,150 396,124" fill="none" stroke="#C19E71" stroke-width="4" stroke-dasharray="6 5" />
+                    <text x="72" y="76" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Balancing &amp; Difficulty Curve</text>
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Core Gameplay Loop</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-carousel" data-panel-carousel>
+            <div class="panel-label-row">
+              <span class="panel-label" data-i18n="p1.rightLabel">LEVEL &amp; IN-GAME UI</span>
+              <span class="panel-label-line" aria-hidden="true"></span>
+            </div>
+            <div class="panel-stage">
+              <div class="panel-slides">
+                <div class="panel-slide is-active" role="button" tabindex="0" data-cap-key="p1.r1.cap" data-desc-key="p1.r1.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#F2C09D" fill-opacity="0.38" />
+                    <rect x="34" y="28" width="412" height="244" rx="14" fill="#FDFBF1" stroke="#C19E71" stroke-opacity="0.5" />
+                    <rect x="58" y="54" width="110" height="80" rx="10" fill="#281A18" />
+                    <rect x="188" y="54" width="110" height="80" rx="10" fill="#A8554A" />
+                    <rect x="318" y="54" width="104" height="80" rx="10" fill="#C19E71" />
+                    <rect x="58" y="156" width="364" height="90" rx="12" fill="#FCF6D4" stroke="#C19E71" />
+                    <text x="240" y="206" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">Stage Blockout &amp; Pacing Grid</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r2.cap" data-desc-key="p1.r2.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#141416" />
+                    <rect x="30" y="24" width="164" height="28" rx="14" fill="#A8554A" />
+                    <rect x="330" y="24" width="120" height="28" rx="14" fill="#C19E71" />
+                    <circle cx="240" cy="154" r="48" fill="#562B21" stroke="#F2C09D" stroke-width="3" />
+                    <rect x="130" y="234" width="220" height="36" rx="10" fill="#2E2D2A" stroke="#FCF6D4" stroke-opacity="0.35" />
+                    <text x="240" y="256" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">IN-GAME HUD LAYOUT</text>
+                  </svg>
+                </div>
+                <div class="panel-slide" role="button" tabindex="0" data-cap-key="p1.r3.cap" data-desc-key="p1.r3.desc">
+                  <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="480" height="300" fill="#281A18" />
+                    <rect x="48" y="34" width="384" height="232" rx="16" fill="#2E2D2A" stroke="#C19E71" />
+                    <rect x="74" y="64" width="70" height="70" rx="10" fill="#A8554A" />
+                    <rect x="158" y="64" width="70" height="70" rx="10" fill="#C19E71" />
+                    <rect x="242" y="64" width="70" height="70" rx="10" fill="#F2C09D" />
+                    <rect x="326" y="64" width="70" height="70" rx="10" fill="#562B21" />
+                    <rect x="74" y="156" width="322" height="76" rx="10" fill="#141416" />
+                    <text x="235" y="199" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Inventory &amp; Menu Navigasi</text>
+                  </svg>
+                </div>
+              </div>
+              <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Slide sebelumnya">‹</button>
+              <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Slide berikutnya">›</button>
+            </div>
+            <div class="panel-footer">
+              <span class="panel-caption">Desain Peta &amp; Pacing Level</span>
+              <div class="panel-dots" role="tablist" aria-label="Indikator slide">
+                <button type="button" class="panel-dot is-active" aria-label="Slide 1"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 2"></button>
+                <button type="button" class="panel-dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- Project 2: Game Design Document & Prototyping -->
+      <article class="project-block reveal">
+        <div class="project-org-head">
+          <div class="org-logo">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" fill="#A8554A" />
+              <rect x="16" y="14" width="28" height="32" rx="4" fill="#FCF6D4" />
+              <line x1="22" y1="24" x2="38" y2="24" stroke="#562B21" stroke-width="2.5" />
+              <line x1="22" y1="32" x2="34" y2="32" stroke="#562B21" stroke-width="2.5" />
+            </svg>
+          </div>
+          <div class="org-title-wrap">
+            <h2 class="org-title" data-i18n="p2.org">Game Design Document &amp; Prototyping</h2>
+            <span class="org-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <span data-i18n="p2.role">Systems &amp; Narrative Designer · Konsep Eksploratif</span>
+          <strong>2024–2025</strong>
+          <span class="meta-tag" data-i18n="p2.tag">GDD &amp; Prototype</span>
+        </div>
+
+        <div class="subproject-head">
+          <h3 class="subproject-title"><span class="dot-gold" aria-hidden="true"></span><span data-i18n="p2.sub">Dokumentasi Sistem, Narasi &amp; Wireframe Playtest</span></h3>
+          <p class="subproject-desc" data-i18n="p2.desc">Penyusunan dokumen GDD terstruktur yang menjembatani tim pemrogram dan aset visual dari konsep awal hingga sesi playtesting.</p>
+        </div>
+
+        <div class="strip-carousel" data-strip-carousel>
+          <div class="strip-track">
+            <button type="button" class="strip-card" data-cap-key="p2.s1.cap" data-desc-key="p2.s1.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#281A18" />
+                  <circle cx="130" cy="112" r="52" fill="#A8554A" />
+                  <circle cx="130" cy="112" r="24" fill="#FCF6D4" />
+                  <rect x="34" y="194" width="192" height="52" rx="12" fill="#562B21" />
+                  <text x="130" y="225" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">Worldbuilding</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s1.cap">Worldbuilding &amp; Lore</span>
+                <span class="strip-cap-sub">Concept &amp; Setting</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s2.cap" data-desc-key="p2.s2.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#FCF6D4" />
+                  <rect x="30" y="34" width="200" height="44" rx="10" fill="#281A18" />
+                  <rect x="30" y="96" width="92" height="44" rx="10" fill="#C19E71" />
+                  <rect x="138" y="96" width="92" height="44" rx="10" fill="#A8554A" />
+                  <rect x="30" y="160" width="200" height="84" rx="12" fill="#F2C09D" />
+                  <text x="130" y="206" text-anchor="middle" fill="#281A18" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">Dialogue Tree</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s2.cap">Alur Quest &amp; Dialog</span>
+                <span class="strip-cap-sub">Branching Narrative</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s3.cap" data-desc-key="p2.s3.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#F2C09D" fill-opacity="0.4" />
+                  <rect x="28" y="36" width="204" height="58" rx="10" fill="#562B21" />
+                  <rect x="28" y="114" width="204" height="58" rx="10" fill="#281A18" />
+                  <rect x="28" y="192" width="204" height="58" rx="10" fill="#A8554A" />
+                  <text x="130" y="226" text-anchor="middle" fill="#FCF6D4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">UI Flow States</text>
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s3.cap">State Map Antarmuka</span>
+                <span class="strip-cap-sub">UX Wireframe</span>
+              </div>
+            </button>
+
+            <button type="button" class="strip-card" data-cap-key="p2.s4.cap" data-desc-key="p2.s4.desc">
+              <div class="strip-thumb">
+                <svg viewBox="0 0 260 286" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="286" fill="#562B21" />
+                  <rect x="34" y="40" width="192" height="196" rx="14" fill="#FDFBF1" />
+                  <path d="M56 176L104 128L142 152L204 82" fill="none" stroke="#A8554A" stroke-width="5" stroke-linecap="round" />
+                  <circle cx="204" cy="82" r="8" fill="#281A18" />
+                </svg>
+              </div>
+              <div class="strip-cap">
+                <span class="strip-cap-title" data-i18n="p2.s4.cap">Iterasi Playtest</span>
+                <span class="strip-cap-sub">Feedback Tuning</span>
+              </div>
+            </button>
+          </div>
+          <button type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Geser kiri">‹</button>
+          <button type="button" class="carousel-arrow carousel-arrow--next" aria-label="Geser kanan">›</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Salma Az Zahra · Portofolio</p>
+    </div>
+  </footer>
+
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" /></svg>
+      </button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-body">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      id: {
+        "page.docTitle": "Game Design — Salma Az Zahra",
+        "page.title": "Game Design",
+        "p1.org": "Proyek Pengembangan Game",
+        "p1.role": "Game Designer · Proyek Tim Informatika UNPAS",
+        "p1.tag": "Game Design",
+        "p1.sub": "Perancangan Mekanik Inti & Progresi Level",
+        "p1.desc": "Berperan sebagai Game Designer dalam merancang konsep permainan, core gameplay loop, kurva kesulitan level, dan pengalaman antarmuka pemain.",
+        "p1.leftLabel": "CORE MECHANICS & LOOP",
+        "p1.rightLabel": "LEVEL & IN-GAME UI",
+        "p1.l1.cap": "Core Gameplay Loop",
+        "p1.l1.desc": "Siklus inti eksplorasi, tantangan, hadiah, dan peningkatan kemampuan pemain.",
+        "p1.l2.cap": "Sistem Misi & Progresi",
+        "p1.l2.desc": "Penataan alur objektif agar pemain tetap termotivasi di tiap tahap permainan.",
+        "p1.l3.cap": "Balancing & Reward Curve",
+        "p1.l3.desc": "Kalibrasi tingkat kesulitan musuh dan imbalan poin agar ritme permainan adil.",
+        "p1.r1.cap": "Desain Peta & Pacing Level",
+        "p1.r1.desc": "Tata letak area permainan yang memandu pemain secara intuitif dari awal hingga akhir.",
+        "p1.r2.cap": "HUD & Navigasi Pemain",
+        "p1.r2.desc": "Tampilan indikator status dalam game yang ringkas tanpa menghalangi pandangan.",
+        "p1.r3.cap": "Menu Utama & Inventory",
+        "p1.r3.desc": "Struktur menu item dan pengaturan yang responsif bagi pemain.",
+        "p2.org": "Game Design Document & Prototyping",
+        "p2.role": "Systems & Narrative Designer · Konsep Eksploratif",
+        "p2.tag": "GDD & Prototype",
+        "p2.sub": "Dokumentasi Sistem, Narasi & Wireframe Playtest",
+        "p2.desc": "Penyusunan dokumen GDD terstruktur yang menjembatani tim pemrogram dan aset visual dari konsep awal hingga sesi playtesting.",
+        "p2.s1.cap": "Worldbuilding & Lore",
+        "p2.s1.desc": "Konsep dunia permainan, karakter, serta aturan semesta cerita.",
+        "p2.s2.cap": "Alur Quest & Dialog",
+        "p2.s2.desc": "Percabangan dialog dan kondisi penyelesaian misi untuk keterlibatan cerita.",
+        "p2.s3.cap": "State Map Antarmuka",
+        "p2.s3.desc": "Diagram alur perpindahan layar dari splash screen hingga akhir permainan.",
+        "p2.s4.cap": "Iterasi Playtest",
+        "p2.s4.desc": "Catatan umpan balik uji coba untuk penyempurnaan mekanik sebelum rilis."
+      },
+      en: {
+        "page.docTitle": "Game Design — Salma Az Zahra",
+        "page.title": "Game Design",
+        "p1.org": "Game Development Project",
+        "p1.role": "Game Designer · Informatics Team UNPAS",
+        "p1.tag": "Game Design",
+        "p1.sub": "Core Mechanics & Level Progression",
+        "p1.desc": "Served as Game Designer defining core gameplay loops, difficulty curves, level pacing, and player UI flows.",
+        "p1.leftLabel": "CORE MECHANICS & LOOP",
+        "p1.rightLabel": "LEVEL & IN-GAME UI",
+        "p1.l1.cap": "Core Gameplay Loop",
+        "p1.l1.desc": "Core cycle connecting exploration, challenge, reward, and player progression.",
+        "p1.l2.cap": "Quest & Progression System",
+        "p1.l2.desc": "Structured objective milestones keeping player engagement steady.",
+        "p1.l3.cap": "Balancing & Reward Curve",
+        "p1.l3.desc": "Tuning enemy difficulty and reward pacing for fair gameplay.",
+        "p1.r1.cap": "Level Map & Pacing Design",
+        "p1.r1.desc": "Spatial layout guiding players intuitively through each stage.",
+        "p1.r2.cap": "HUD & Player Navigation",
+        "p1.r2.desc": "Minimal in-game status HUD designed for clarity without clutter.",
+        "p1.r3.cap": "Main Menu & Inventory",
+        "p1.r3.desc": "Clean item management and settings flow.",
+        "p2.org": "Game Design Document & Prototyping",
+        "p2.role": "Systems & Narrative Designer · Exploratory Concepts",
+        "p2.tag": "GDD & Prototype",
+        "p2.sub": "Systems Documentation, Narrative & Playtest Wireframes",
+        "p2.desc": "Structured GDD blueprints bridging programmers and visual artists from concept to playtesting.",
+        "p2.s1.cap": "Worldbuilding & Lore",
+        "p2.s1.desc": "Setting bible, character roles, and narrative rules.",
+        "p2.s2.cap": "Quest & Dialogue Flow",
+        "p2.s2.desc": "Branching dialogue choices and quest triggers.",
+        "p2.s3.cap": "UI Flow State Map",
+        "p2.s3.desc": "Screen transition diagram covering every game state.",
+        "p2.s4.cap": "Playtest Iteration",
+        "p2.s4.desc": "Player testing notes used to refine mechanics and pacing."
+      }
+    };
+  </script>
+  <script src="karya.js"></script>
+</body>
+</html>
