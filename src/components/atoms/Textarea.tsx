@@ -7,20 +7,29 @@ export interface TextareaProps extends TextareaHTMLAttributes<HTMLTextAreaElemen
   error?: string;
 }
 
-export function Textarea({ id, label, error, className, ...rest }: TextareaProps) {
+export function Textarea({ id, label, error, className, required, ...rest }: TextareaProps) {
   return (
-    <div className="form-group">
-      <label htmlFor={id} className="form-label">
+    <div className="flex flex-col gap-[5px]">
+      <label htmlFor={id} className="text-[0.78rem] font-semibold text-[var(--ink)]">
         {label}
+        {required && (
+          <span className="text-[var(--accent)] ml-0.5" aria-hidden="true">
+            *
+          </span>
+        )}
       </label>
       <textarea
         id={id}
-        className={cn("form-control", className)}
+        className={cn(
+          "w-full min-h-[120px] resize-y px-[13px] py-[10px] rounded-[10px] border border-[var(--border)] bg-[var(--bg-page)] text-[var(--ink)] text-[0.88rem] focus:outline-none focus:border-[var(--accent)] transition-colors",
+          className
+        )}
         aria-invalid={Boolean(error)}
+        required={required}
         {...rest}
       />
       {error && (
-        <span className="form-error" role="alert">
+        <span className="text-[0.74rem] font-semibold text-[var(--accent)]" role="alert">
           {error}
         </span>
       )}

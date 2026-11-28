@@ -1,9 +1,10 @@
-import { motion } from "motion/react";
+import { m } from "motion/react";
 import { useLanguage } from "../../hooks/useLanguage";
 import type { ProjectBlockConfig, SlideItem } from "../../types/portfolio";
 import { cn } from "../../utils/cn";
 import { ArtworkPreview } from "../atoms/ArtworkPreview";
 import { Badge } from "../atoms/Badge";
+import { TranslatableText } from "../atoms/TranslatableText";
 import { PanelCarousel } from "../molecules/PanelCarousel";
 import { StripCarousel } from "../molecules/StripCarousel";
 
@@ -20,61 +21,73 @@ export function ProjectShowcaseBlock({
   const orgName = project.orgKey ? t(project.orgKey) : project.orgText ?? "";
 
   return (
-    <motion.article
-      className="project-block"
-      initial={{ opacity: 0, y: 14 }}
+    <m.article
+      className="flex flex-col gap-6"
+      initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.08 }}
-      transition={{ duration: 0.45 }}
+      transition={{ duration: 0.38 }}
     >
-      <div className="project-org-head">
-        <div className={cn("org-logo", project.logoContain && "org-logo--contain")}>
+      <div className="flex items-center gap-4">
+        <div
+          className={cn(
+            "w-[58px] h-[58px] rounded-[14px] bg-white border border-[var(--border)] shadow-[var(--shadow-sm)] overflow-hidden grid place-items-center shrink-0 [&_svg]:w-full [&_svg]:h-full",
+            project.logoContain && "p-1.5"
+          )}
+        >
           {project.logoSrc ? (
-            <img src={project.logoSrc} alt={project.logoAlt ?? orgName} />
+            <img
+              src={project.logoSrc}
+              alt={project.logoAlt ?? orgName}
+              loading="lazy"
+              decoding="async"
+              className={cn("w-full h-full block", project.logoContain ? "object-contain" : "object-cover")}
+            />
           ) : (
             project.logoArtworkId && <ArtworkPreview id={project.logoArtworkId} />
           )}
         </div>
-        <div className="org-title-wrap">
-          <h2 className="org-title">{orgName}</h2>
-          <span className="org-arrow" aria-hidden="true">
+        <div className="flex items-center gap-2">
+          <h2
+            className="font-display font-extrabold tracking-[-0.02em] text-[var(--accent)] leading-[1.15]"
+            style={{ fontSize: "clamp(1.45rem, 2.8vw, 1.95rem)" }}
+          >
+            {project.orgKey ? <TranslatableText>{orgName}</TranslatableText> : orgName}
+          </h2>
+          <span className="text-[1.1rem] font-bold text-[var(--ink)] opacity-70" aria-hidden="true">
             ↗
           </span>
         </div>
       </div>
 
-      <div className="project-meta">
-        <span>{t(project.roleKey)}</span>
-        <strong>{project.year}</strong>
-        <Badge variant="meta">{t(project.tagKey)}</Badge>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5 text-[0.85rem] text-[var(--text-secondary)]">
+        <TranslatableText>{t(project.roleKey)}</TranslatableText>
+        <strong className="text-[var(--ink)] font-bold">{project.year}</strong>
+        <Badge variant="meta">
+          <TranslatableText>{t(project.tagKey)}</TranslatableText>
+        </Badge>
       </div>
 
-      <div className="subproject-head">
-        <h3 className="subproject-title">
-          <span className="dot-gold dot-gold--sm" aria-hidden="true" />
-          <span>{t(project.subKey)}</span>
+      <div className="flex flex-col gap-[5px]">
+        <h3 className="font-display text-[1.08rem] font-extrabold text-[var(--accent)]">
+          <TranslatableText>{t(project.subKey)}</TranslatableText>
         </h3>
-        <p className="subproject-desc">{t(project.descKey)}</p>
+        <p className="max-w-[680px] text-[0.9rem] text-[var(--text-secondary)]">
+          <TranslatableText lines={2}>{t(project.descKey)}</TranslatableText>
+        </p>
       </div>
 
       {project.showcaseType === "dual" && project.dualPanels ? (
-        <div className="dual-showcase">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {project.dualPanels.map((panel) => (
-            <PanelCarousel
-              key={panel.labelKey}
-              panel={panel}
-              onSelectSlide={onSelectSlide}
-            />
+            <PanelCarousel key={panel.labelKey} panel={panel} onSelectSlide={onSelectSlide} />
           ))}
         </div>
       ) : (
         project.stripSlides && (
-          <StripCarousel
-            slides={project.stripSlides}
-            onSelectSlide={onSelectSlide}
-          />
+          <StripCarousel slides={project.stripSlides} onSelectSlide={onSelectSlide} />
         )
       )}
-    </motion.article>
+    </m.article>
   );
 }

@@ -1,12 +1,34 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { LazyMotion, domAnimation } from "motion/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
+import { LanguageProvider } from "../../context/LanguageContext";
+import { useLanguage } from "../../hooks/useLanguage";
+import { LanguageRefreshOverlay } from "../organisms/LanguageRefreshOverlay";
 import { Badge } from "./Badge";
 import { Button } from "./Button";
 import { Input } from "./Input";
 import { Pill } from "./Pill";
 import { Textarea } from "./Textarea";
+import { TranslatableText } from "./TranslatableText";
+
+function RefreshHarness() {
+  const { setLang, t } = useLanguage();
+  return (
+    <div>
+      <button type="button" onClick={() => setLang("en")}>
+        Switch EN
+      </button>
+      <p data-testid="hero-copy">
+        <TranslatableText>{t("hero.title")}</TranslatableText>
+      </p>
+      <p data-testid="multi-copy">
+        <TranslatableText lines={3}>{t("contact.desc")}</TranslatableText>
+      </p>
+    </div>
+  );
+}
 
 describe("Reusable Atom components", () => {
   it("renders Button as native button, Router Link, and anchor", async () => {
@@ -63,5 +85,30 @@ describe("Reusable Atom components", () => {
 
     expect(screen.getByText("✓ YouTube")).toHaveClass("video-badge", "video-badge--yt");
     expect(screen.getByText("Video Editing")).toHaveClass("interest-chip", "interest-chip--primary");
+  });
+
+  it("shows refresh-style overlay without skeleton during language switch and updates text afterwards", async () => {
+    window.localStorage.clear();
+    const user = userEvent.setup();
+
+    render(
+      <LazyMotion features={domAnimation} strict>
+        <LanguageProvider transitionMs={60}>
+          <LanguageRefreshOverlay />
+          <RefreshHarness />
+        </LanguageProvider>
+      </LazyMotion>
+    );
+
+    expect(screen.getByTestId("hero-copy")).toHaveTextContent("PORTOFOLIO");
+
+    await user.click(screen.getByRole("button", { name: "Switch EN" }));
+    expect(document.querySelectorAll('[data-lang-refresh-overlay="true"]')).toHaveLength(1);
+    expect(document.querySelectorAll('[data-lang-skeleton="true"]')).toHaveLength(0);
+
+    await waitFor(() => {
+      expect(screen.getByTestId("hero-copy")).toHaveTextContent("PORTFOLIO");
+      expect(document.querySelectorAll('[data-lang-refresh-overlay="true"]')).toHaveLength(0);
+    });
   });
 });

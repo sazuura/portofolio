@@ -22,18 +22,25 @@ export function LightboxModal({ slide, onClose }: LightboxModalProps) {
       isOpen={slide !== null}
       onClose={onClose}
     >
-      <div className="lightbox-media" id="lightboxMedia">
+      <div
+        className="w-full aspect-[16/10] bg-[#141416] border-b border-[var(--border)] overflow-hidden grid place-items-center [&_svg]:w-full [&_svg]:h-full"
+        id="lightboxMedia"
+      >
         {slide?.imageSrc ? (
-          <img src={slide.imageSrc} alt={slide.imageAlt ?? title} />
+          <img
+            src={slide.imageSrc}
+            alt={slide.imageAlt ?? title}
+            className="w-full h-full object-contain"
+          />
         ) : (
           slide?.artworkId && <ArtworkPreview id={slide.artworkId} />
         )}
       </div>
-      <div className="lightbox-body">
-        <h3 className="lightbox-title" id="lightboxTitle">
+      <div className="px-6 pt-5 pb-6">
+        <h3 className="font-display text-[1.24rem] font-extrabold text-[var(--ink)] mb-1.5" id="lightboxTitle">
           {title}
         </h3>
-        <p className="lightbox-desc" id="lightboxDesc">
+        <p className="text-[0.9rem] text-[var(--text-secondary)]" id="lightboxDesc">
           {desc}
         </p>
       </div>

@@ -9,7 +9,7 @@ export function CategoryShowcaseSection({ projects }: { projects: ProjectBlockCo
   const { selectedItem, open, close } = useModal<SlideItem>();
 
   return (
-    <div className="container projects-wrap">
+    <div className="w-full max-w-[1120px] mx-auto px-6 pt-11 pb-[72px] flex flex-col gap-[54px]">
       {projects.map((project, index) => (
         <Fragment key={project.id}>
           <ProjectShowcaseBlock project={project} onSelectSlide={open} />

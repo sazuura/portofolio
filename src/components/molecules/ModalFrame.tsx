@@ -1,6 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, m } from "motion/react";
 import { X } from "lucide-react";
+import { cn } from "../../utils/cn";
 import { IconButton } from "../atoms/IconButton";
 
 export interface ModalFrameProps {
@@ -30,15 +31,15 @@ export function ModalFrame({
     }
   }, [isOpen]);
 
-  const backdropClass = variant === "video" ? "video-modal-backdrop" : "lightbox-backdrop";
-  const dialogClass = variant === "video" ? "video-modal-dialog" : "lightbox-dialog";
-
   return (
     <AnimatePresence>
       {isOpen && (
-        <motion.div
+        <m.div
           id={id}
-          className={backdropClass}
+          className={cn(
+            "fixed inset-0 flex items-center justify-center p-5 backdrop-blur-[6px]",
+            variant === "video" ? "z-[210] bg-[#141416]/82" : "z-[200] bg-[#141416]/78"
+          )}
           role="dialog"
           aria-modal="true"
           aria-labelledby={labelledBy}
@@ -50,8 +51,11 @@ export function ModalFrame({
             if (e.target === e.currentTarget) onClose();
           }}
         >
-          <motion.div
-            className={dialogClass}
+          <m.div
+            className={cn(
+              "relative w-full overflow-y-auto bg-[var(--bg-page)] border border-[var(--border)] rounded-[24px] shadow-[var(--shadow-lg)]",
+              variant === "video" ? "max-w-[860px] max-h-[92vh]" : "max-w-[720px] max-h-[90vh]"
+            )}
             initial={{ opacity: 0, y: 12, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.98 }}
@@ -62,14 +66,14 @@ export function ModalFrame({
               id={closeBtnId}
               aria-label="Tutup"
               onClick={onClose}
-              style={{ position: "absolute", top: 12, right: 12 }}
+              className="absolute top-3 right-3"
               ref={closeBtnRef}
             >
               <X size={17} strokeWidth={2.2} />
             </IconButton>
             {children}
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

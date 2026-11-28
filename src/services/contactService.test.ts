@@ -1,5 +1,6 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import {
+  CONTACT_FORM_ENDPOINT,
   hasValidationErrors,
   submitContactMessage,
   validateContactPayload
@@ -21,11 +22,38 @@ describe("contactService", () => {
     expect(errors.message).toBeUndefined();
   });
 
-  it("passes validation and returns confirmation metadata on valid submit", () => {
+  it("posts payload to Salma FormSubmit endpoint and returns confirmation metadata", async () => {
+    const mockFetch = vi.fn().mockResolvedValue({
+      ok: true,
+      json: async () => ({ success: "true" })
+    }) as unknown as typeof fetch;
+
     const payload = { name: " Salma ", email: "salma@example.com", message: "Halo!" };
     expect(hasValidationErrors(validateContactPayload(payload, "id"))).toBe(false);
-    const result = submitContactMessage(payload);
+
+    const result = await submitContactMessage(payload, mockFetch);
+    expect(mockFetch).toHaveBeenCalledWith(
+      CONTACT_FORM_ENDPOINT,
+      expect.objectContaining({
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        }
+      })
+    );
     expect(result.ok).toBe(true);
     expect(result.senderName).toBe("Salma");
+  });
+
+  it("throws when email delivery fails", async () => {
+    const mockFetch = vi.fn().mockResolvedValue({
+      ok: false,
+      status: 500
+    }) as unknown as typeof fetch;
+
+    await expect(
+      submitContactMessage({ name: "Salma", email: "salma@example.com", message: "Halo!" }, mockFetch)
+    ).rejects.toThrow("Contact form request failed with status 500");
   });
 });

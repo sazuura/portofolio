@@ -22,9 +22,8 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.mv1.title",
         subKey: "video.mv1.sub",
         descKey: "video.mv1.desc",
-        tools: ["Videografi", "Video Editing", "Color Grading"],
+        tools: ["Adobe After Effects", "Motion Graphics", "Lyric Animation", "Visual FX"],
         format: "16:9",
-        badgeText: "✓ YouTube",
         badgeVariant: "youtube",
         youtubeId: "5gMwPD_Ih_4",
         embedUrl: "https://www.youtube.com/embed/5gMwPD_Ih_4?si=n3hvERFr8JMAbStG",
@@ -37,10 +36,12 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.mv2.title",
         subKey: "video.mv2.sub",
         descKey: "video.mv2.desc",
-        tools: ["Adobe After Effects", "Lyric Motion", "Visual FX"],
+        tools: ["Adobe After Effects", "Kinetic Lyrics", "Motion Graphics", "Visual FX"],
         format: "16:9",
-        badgeKey: "video.badge.freelance",
-        artworkId: "video-mv-2"
+        badgeVariant: "youtube",
+        youtubeId: "dTia8lpt8R8",
+        embedUrl: "https://www.youtube.com/embed/dTia8lpt8R8?si=jMhdkGFyjNR-31fx",
+        youtubeUrl: "https://youtu.be/dTia8lpt8R8?si=jMhdkGFyjNR-31fx"
       },
       {
         id: "mv-3",
@@ -49,10 +50,12 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.mv3.title",
         subKey: "video.mv3.sub",
         descKey: "video.mv3.desc",
-        tools: ["Videografi", "Color Grading", "Narrative Edit"],
+        tools: ["Adobe After Effects", "Kinetic Typography", "Motion Graphics", "Color Grading"],
         format: "16:9",
-        badgeKey: "video.badge.freelance",
-        artworkId: "video-mv-3"
+        badgeVariant: "youtube",
+        youtubeId: "iYas2YoIwXE",
+        embedUrl: "https://www.youtube.com/embed/iYas2YoIwXE?si=k52GYdwEFHVRfZTR",
+        youtubeUrl: "https://youtu.be/iYas2YoIwXE?si=k52GYdwEFHVRfZTR"
       }
     ]
   },
@@ -69,10 +72,12 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.pr1.title",
         subKey: "video.pr1.sub",
         descKey: "video.pr1.desc",
-        tools: ["Sparkle Motion", "After Effects", "Motion Promo"],
+        tools: ["Adobe After Effects", "Motion Graphics", "Launch PV", "Visual FX"],
         format: "16:9",
-        badgeText: "Sparkle Motion",
-        artworkId: "video-pr-1"
+        badgeVariant: "youtube",
+        youtubeId: "PZDWC9ZyHCI",
+        embedUrl: "https://www.youtube.com/embed/PZDWC9ZyHCI?si=QqVuy6urMM5K6vU4",
+        youtubeUrl: "https://youtu.be/PZDWC9ZyHCI?si=QqVuy6urMM5K6vU4"
       },
       {
         id: "pr-2",
@@ -81,22 +86,12 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.pr2.title",
         subKey: "video.pr2.sub",
         descKey: "video.pr2.desc",
-        tools: ["After Effects", "Sound Design", "Event Teaser"],
+        tools: ["Adobe After Effects", "Motion Graphics", "Game PV", "Kinetic Typography"],
         format: "16:9",
-        badgeText: "Kominfo",
-        artworkId: "video-pr-2"
-      },
-      {
-        id: "pr-3",
-        category: "promo",
-        catKey: "video.filter.promo",
-        titleKey: "video.pr3.title",
-        subKey: "video.pr3.sub",
-        descKey: "video.pr3.desc",
-        tools: ["CapCut", "Video Editing", "Product Highlight"],
-        format: "16:9",
-        badgeKey: "video.badge.freelance",
-        artworkId: "video-pr-3"
+        badgeVariant: "youtube",
+        youtubeId: "a7xxDSAH3kA",
+        embedUrl: "https://www.youtube.com/embed/a7xxDSAH3kA?si=6mfBnovdVR8SwgLX",
+        youtubeUrl: "https://youtu.be/a7xxDSAH3kA?si=6mfBnovdVR8SwgLX"
       }
     ]
   },

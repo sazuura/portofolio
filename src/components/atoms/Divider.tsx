@@ -8,9 +8,16 @@ export interface DividerProps {
 }
 
 export function Divider({ container = false, className, style }: DividerProps) {
-  const line = <div className={cn("section-divider", className)} style={style} aria-hidden="true" />;
+  const line = (
+    <div
+      className={cn("w-full h-px bg-[var(--border)]", className)}
+      style={style}
+      aria-hidden="true"
+    />
+  );
+
   if (container) {
-    return <div className="container">{line}</div>;
+    return <div className="relative z-[1] w-full max-w-[1120px] mx-auto px-6">{line}</div>;
   }
   return line;
 }

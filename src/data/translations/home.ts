@@ -51,7 +51,9 @@ export const homeTranslations = {
     "contact.formMsg": "Pesan",
     "contact.formMsgPh": "Ceritakan kebutuhan proyek Anda...",
     "contact.formSubmit": "Kirim Pesan",
-    "toast.sent": "Terima kasih! Pesan berhasil dikirim (simulasi)."
+    "contact.formSending": "Mengirim...",
+    "toast.sent": "Terima kasih! Pesan berhasil dikirim ke email Salma.",
+    "toast.error": "Gagal mengirim pesan. Silakan coba lagi atau kirim langsung ke email."
   },
   en: {
     "doc.homeTitle": "Salma Az Zahra — Portfolio",
@@ -105,6 +107,8 @@ export const homeTranslations = {
     "contact.formMsg": "Message",
     "contact.formMsgPh": "Tell me about your project...",
     "contact.formSubmit": "Send Message",
-    "toast.sent": "Thank you! Message submitted (simulation)."
+    "contact.formSending": "Sending...",
+    "toast.sent": "Thank you! Your message has been sent to Salma's email.",
+    "toast.error": "Failed to send message. Please try again or email directly."
   }
 } as const;

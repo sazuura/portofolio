@@ -33,8 +33,10 @@ type AnchorProps = BaseProps & {
 export type ButtonProps = NativeButtonProps | RouterLinkProps | AnchorProps;
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  accent: "btn-accent",
-  pill: "back-pill",
+  accent:
+    "btn-accent inline-flex items-center gap-2 px-[22px] py-[11px] rounded-full bg-[var(--accent)] text-[#FCF6D4] text-[0.82rem] font-bold tracking-[0.05em] uppercase shadow-[0_10px_22px_rgba(168,85,74,0.25)] transition duration-200 hover:bg-[var(--accent-coral)] hover:text-[#141416] hover:-translate-y-0.5",
+  pill:
+    "back-pill group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border)] shadow-[var(--shadow-sm)] text-[0.84rem] font-semibold text-[var(--text-secondary)] shrink-0 transition hover:border-[var(--accent)] hover:text-[var(--accent)]",
   ghost: ""
 };
 

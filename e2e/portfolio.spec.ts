@@ -23,12 +23,34 @@ test.describe("Portofolio Salma E2E Flow", () => {
   test("persists ID/EN and Light/Dark preferences across reloads and category routes", async ({ page }) => {
     await page.goto("/");
 
-    await page.getByRole("button", { name: "EN", exact: true }).click();
-    await page.locator("#themeToggle").click();
+    await page.locator("#works").scrollIntoViewIfNeeded();
+    const initialScrollY = await page.evaluate(() => window.scrollY);
+    expect(initialScrollY).toBeGreaterThan(300);
 
+    await page.getByRole("button", { name: "EN", exact: true }).click();
+
+    await expect(page.locator('[data-lang-skeleton="true"]')).toHaveCount(0);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
-    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+    await expect(page.locator('[data-lang-refresh-overlay="true"]')).toHaveCount(0);
     await expect(page.getByText("Informatics Engineering · 2022–2026 · GPA 3.45/4.00")).toBeVisible();
+    await expect(page).toHaveURL(/\/$/);
+    const afterLangScrollY = await page.evaluate(() => window.scrollY);
+    expect(afterLangScrollY).toBeGreaterThan(300);
+
+    await page.locator("#themeToggle").click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+
+    await expect(page.locator('link[href*="fontshare.com"]')).toHaveCount(0);
+    await expect(page.locator('link[href*="Manrope"][href*="Montserrat"][href*="Poppins"]')).toHaveCount(1);
+
+    const computedFonts = await page.evaluate(() => ({
+      h1: getComputedStyle(document.querySelector("h1")!).fontFamily,
+      h2: getComputedStyle(document.querySelector("#profile h2")!).fontFamily,
+      body: getComputedStyle(document.body).fontFamily
+    }));
+    expect(computedFonts.h1).toContain("Montserrat");
+    expect(computedFonts.h2).toContain("Poppins");
+    expect(computedFonts.body).toContain("Manrope");
 
     await page.reload();
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
@@ -38,6 +60,11 @@ test.describe("Portofolio Salma E2E Flow", () => {
     await expect(page).toHaveURL(/\/karya\/web-uiux$/);
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await expect(page.getByRole("link", { name: /Back/ })).toBeVisible();
+
+    await page.getByRole("button", { name: "ID", exact: true }).click();
+    await expect(page).toHaveURL(/\/karya\/web-uiux$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "id");
+    await expect(page.getByRole("link", { name: /Kembali/ })).toBeVisible();
   });
 
   test("navigates all 4 folder routes and returns home cleanly", async ({ page }) => {
@@ -78,6 +105,16 @@ test.describe("Portofolio Salma E2E Flow", () => {
   });
 
   test("submits contact form, displays toast, and resets inputs", async ({ page }) => {
+    let submittedBody = "";
+    await page.route("https://formsubmit.co/ajax/salma250803@gmail.com", async (route) => {
+      submittedBody = route.request().postData() ?? "";
+      await route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({ success: "true" })
+      });
+    });
+
     await page.goto("/");
 
     await page.fill("#senderName", "Salma Test");
@@ -86,6 +123,9 @@ test.describe("Portofolio Salma E2E Flow", () => {
     await page.locator('#contactForm button[type="submit"]').click();
 
     await expect(page.locator("#toast")).toContainText("Terima kasih");
+    expect(submittedBody).toContain("Salma Test");
+    expect(submittedBody).toContain("salma@example.com");
+    expect(submittedBody).toContain("Halo, ingin kolaborasi proyek.");
     await expect(page.locator("#senderName")).toHaveValue("");
     await expect(page.locator("#senderEmail")).toHaveValue("");
     await expect(page.locator("#senderMessage")).toHaveValue("");

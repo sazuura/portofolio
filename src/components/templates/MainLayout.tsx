@@ -28,7 +28,7 @@ export function MainLayout({ titleKey, children }: MainLayoutProps) {
     <>
       <AmbientBackground />
       <Navbar />
-      <main>{children}</main>
+      <main className="relative z-[1]">{children}</main>
       <Footer />
     </>
   );

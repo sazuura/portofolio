@@ -18,6 +18,7 @@ export function useContactForm() {
   const { lang, t } = useLanguage();
   const [values, setValues] = useState<ContactPayload>(INITIAL_VALUES);
   const [errors, setErrors] = useState<ContactValidationErrors>({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [toastMessage, setToastMessage] = useState<string>("");
   const toastTimerRef = useRef<number | null>(null);
 
@@ -36,7 +37,7 @@ export function useContactForm() {
     }
     toastTimerRef.current = window.setTimeout(() => {
       setToastMessage("");
-    }, 3200);
+    }, 3600);
   }, []);
 
   const handleChange = useCallback((field: keyof ContactPayload, value: string) => {
@@ -50,24 +51,36 @@ export function useContactForm() {
   }, []);
 
   const handleSubmit = useCallback(
-    (event: FormEvent<HTMLFormElement>) => {
+    async (event: FormEvent<HTMLFormElement>) => {
       event.preventDefault();
+      if (isSubmitting) return;
+
       const validation = validateContactPayload(values, lang);
       if (hasValidationErrors(validation)) {
         setErrors(validation);
         return;
       }
-      submitContactMessage(values);
+
       setErrors({});
-      setValues(INITIAL_VALUES);
-      showToast(t("toast.sent"));
+      setIsSubmitting(true);
+
+      try {
+        await submitContactMessage(values);
+        setValues(INITIAL_VALUES);
+        showToast(t("toast.sent"));
+      } catch {
+        showToast(t("toast.error"));
+      } finally {
+        setIsSubmitting(false);
+      }
     },
-    [values, lang, showToast, t]
+    [values, lang, isSubmitting, showToast, t]
   );
 
   return {
     values,
     errors,
+    isSubmitting,
     toastMessage,
     handleChange,
     handleSubmit

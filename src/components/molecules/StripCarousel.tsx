@@ -4,6 +4,7 @@ import type { SlideItem } from "../../types/portfolio";
 import { cn } from "../../utils/cn";
 import { ArtworkPreview } from "../atoms/ArtworkPreview";
 import { IconButton } from "../atoms/IconButton";
+import { TranslatableText } from "../atoms/TranslatableText";
 
 export interface StripCarouselProps {
   slides: SlideItem[];
@@ -29,8 +30,14 @@ export function StripCarousel({ slides, onSelectSlide }: StripCarouselProps) {
   };
 
   return (
-    <div className="strip-carousel">
-      <div className="strip-track" ref={trackRef}>
+    <div
+      className="strip-carousel relative rounded-[26px] py-6 border border-[var(--border)] shadow-[var(--shadow-md)] overflow-hidden"
+      style={{ background: "linear-gradient(180deg, rgba(40, 26, 24, 0.86) 0%, rgba(46, 45, 42, 0.72) 100%)" }}
+    >
+      <div
+        className="strip-track flex items-stretch gap-4 overflow-x-auto scroll-smooth py-1.5 px-14"
+        ref={trackRef}
+      >
         {slides.map((slide, idx) => (
           <button
             key={slide.id}
@@ -38,22 +45,39 @@ export function StripCarousel({ slides, onSelectSlide }: StripCarouselProps) {
               cardRefs.current[idx] = el;
             }}
             type="button"
-            className={cn("strip-card", idx === activeIdx && "is-active")}
+            className={cn(
+              "flex-[0_0_215px] md:flex-[0_0_250px] rounded-[18px] overflow-hidden bg-[var(--bg-page)] border-[1.5px] shadow-[0_10px_24px_rgba(0,0,0,0.26)] cursor-zoom-in flex flex-col text-left transition duration-200 hover:-translate-y-1 hover:border-[#FCF6D4]",
+              idx === activeIdx
+                ? "-translate-y-1 border-[#FCF6D4]"
+                : "border-[#FCF6D4]/20"
+            )}
             onClick={(e) => {
               setActiveIdx(idx);
               onSelectSlide(slide, e.currentTarget);
             }}
           >
-            <div className="strip-thumb">
+            <div className="w-full aspect-[4/4.4] overflow-hidden [&_svg]:w-full [&_svg]:h-full">
               {slide.imageSrc ? (
-                <img src={slide.imageSrc} alt={slide.imageAlt ?? t(slide.capKey)} />
+                <img
+                  src={slide.imageSrc}
+                  alt={slide.imageAlt ?? t(slide.capKey)}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full block object-cover object-[center_22%]"
+                />
               ) : (
                 slide.artworkId && <ArtworkPreview id={slide.artworkId} />
               )}
             </div>
-            <div className="strip-cap">
-              <span className="strip-cap-title">{t(slide.capKey)}</span>
-              {slide.subText && <span className="strip-cap-sub">{slide.subText}</span>}
+            <div className="px-[13px] py-[11px] bg-[var(--bg-page)] border-t border-[var(--border)]">
+              <span className="font-display block text-[0.84rem] font-bold text-[var(--ink)] leading-[1.25]">
+                <TranslatableText>{t(slide.capKey)}</TranslatableText>
+              </span>
+              {slide.subText && (
+                <span className="block text-[0.72rem] text-[var(--text-secondary)] mt-0.5">
+                  {slide.subText}
+                </span>
+              )}
             </div>
           </button>
         ))}
@@ -61,7 +85,7 @@ export function StripCarousel({ slides, onSelectSlide }: StripCarouselProps) {
 
       <IconButton
         variant="carousel"
-        className="carousel-arrow--prev"
+        className="left-3"
         aria-label="Geser kiri"
         onClick={() => focusIndex(activeIdx - 1)}
       >
@@ -69,7 +93,7 @@ export function StripCarousel({ slides, onSelectSlide }: StripCarouselProps) {
       </IconButton>
       <IconButton
         variant="carousel"
-        className="carousel-arrow--next"
+        className="right-3"
         aria-label="Geser kanan"
         onClick={() => focusIndex(activeIdx + 1)}
       >

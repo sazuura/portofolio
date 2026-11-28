@@ -6,6 +6,9 @@ export interface ContactValidationErrors {
   message?: string;
 }
 
+export const CONTACT_RECIPIENT_EMAIL = "salma250803@gmail.com";
+export const CONTACT_FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_RECIPIENT_EMAIL}`;
+
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function validateContactPayload(
@@ -33,14 +36,47 @@ export function hasValidationErrors(errors: ContactValidationErrors): boolean {
   return Object.keys(errors).length > 0;
 }
 
-export function submitContactMessage(payload: ContactPayload): {
+export async function submitContactMessage(
+  payload: ContactPayload,
+  fetcher: typeof fetch = fetch
+): Promise<{
   ok: true;
   submittedAt: string;
   senderName: string;
-} {
+}> {
+  const senderName = payload.name.trim();
+  const senderEmail = payload.email.trim();
+  const senderMessage = payload.message.trim();
+
+  const response = await fetcher(CONTACT_FORM_ENDPOINT, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Accept: "application/json"
+    },
+    body: JSON.stringify({
+      name: senderName,
+      email: senderEmail,
+      message: senderMessage,
+      _subject: `Pesan Portofolio baru dari ${senderName}`,
+      _replyto: senderEmail,
+      _template: "table",
+      _captcha: "false"
+    })
+  });
+
+  if (!response.ok) {
+    throw new Error(`Contact form request failed with status ${response.status}`);
+  }
+
+  const data = (await response.json()) as { success?: boolean | string; message?: string };
+  if (data.success === false || data.success === "false") {
+    throw new Error(data.message || "Contact form delivery failed.");
+  }
+
   return {
     ok: true,
     submittedAt: new Date().toISOString(),
-    senderName: payload.name.trim()
+    senderName
   };
 }
