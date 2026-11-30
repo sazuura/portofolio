@@ -75,8 +75,14 @@ export interface ExperienceItem {
   id: string;
   orgKey?: string;
   orgText?: string;
+  fullOrgKey?: string;
   roleKey: string;
   periodKey: string;
+  employmentTypeKey: string;
+  locationTypeKey: string;
+  locationKey: string;
+  descKey: string;
+  skills: string[];
   logoSrc: string;
   logoAlt: string;
   logoFit: "contain" | "cover";
@@ -106,12 +112,21 @@ export interface SlideItem {
   subText?: string;
   imageSrc?: string;
   imageAlt?: string;
+  imagePosition?: string;
   artworkId?: ArtworkId;
 }
 
 export interface PanelShowcaseConfig {
   labelKey: string;
   slides: SlideItem[];
+}
+
+export interface FigmaEmbedConfig {
+  designEmbedUrl: string;
+  protoEmbedUrl: string;
+  designUrl: string;
+  protoUrl: string;
+  screensSummaryKey: string;
 }
 
 export interface ProjectBlockConfig {
@@ -128,6 +143,11 @@ export interface ProjectBlockConfig {
   logoContain?: boolean;
   logoArtworkId?: ArtworkId;
   showcaseType: "dual" | "strip";
+  externalUrl?: string;
+  externalLabelKey?: string;
+  secondaryExternalUrl?: string;
+  secondaryExternalLabelKey?: string;
+  figmaEmbed?: FigmaEmbedConfig;
   dualPanels?: [PanelShowcaseConfig, PanelShowcaseConfig];
   stripSlides?: SlideItem[];
 }
@@ -143,13 +163,17 @@ export interface VideoItem {
   subKey: string;
   descKey: string;
   tools: string[];
-  format: "16:9" | "9:16";
+  format: "16:9" | "9:16" | "3:4";
   badgeText?: string;
   badgeKey?: string;
   badgeVariant?: "default" | "youtube";
   youtubeId?: string;
   embedUrl?: string;
   youtubeUrl?: string;
+  externalUrl?: string;
+  externalLabelKey?: string;
+  videoSrc?: string;
+  posterTimeSec?: number;
   artworkId?: ArtworkId;
 }
 
@@ -165,4 +189,44 @@ export interface ContactPayload {
   name: string;
   email: string;
   message: string;
+}
+
+export interface CharacterAnimationState {
+  id: "idle" | "walk" | "run";
+  labelKey: string;
+  frames: string[];
+  frameDurationMs: number;
+}
+
+export interface GameCharacterConfig {
+  id: string;
+  name: string;
+  roleKey: string;
+  descKey: string;
+  stageTheme: "warm" | "horror";
+  animations: CharacterAnimationState[];
+}
+
+export interface GameGameplayVideoConfig {
+  embedUrl?: string;
+  youtubeUrl?: string;
+  posterSrc: string;
+  badgeKey: string;
+  titleKey: string;
+  descKey: string;
+  placeholderKey: string;
+}
+
+export interface GameShowcaseData {
+  hero: {
+    orgKey: string;
+    roleKey: string;
+    year: string;
+    tagKey: string;
+    descKey: string;
+    logoArtworkId: ArtworkId;
+  };
+  gameplayVideo: GameGameplayVideoConfig;
+  characters: GameCharacterConfig[];
+  environments: SlideItem[];
 }

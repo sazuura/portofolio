@@ -3,6 +3,60 @@ import { ASSETS } from "./assets";
 
 export const WEB_UIUX_PROJECTS: ProjectBlockConfig[] = [
   {
+    id: "ewaste-uiux",
+    orgKey: "web.p2.org",
+    roleKey: "web.p2.role",
+    year: "2026",
+    tagKey: "web.p2.tag",
+    subKey: "web.p2.sub",
+    descKey: "web.p2.desc",
+    logoArtworkId: "org-logo-sa",
+    externalUrl: "https://www.figma.com/design/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&t=gMIXTgMH24Aagdcd-1",
+    externalLabelKey: "web.viewFigma",
+    secondaryExternalUrl: "https://www.figma.com/proto/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&t=gMIXTgMH24Aagdcd-1",
+    secondaryExternalLabelKey: "web.viewProto",
+    figmaEmbed: {
+      designEmbedUrl:
+        "https://embed.figma.com/design/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&embed-host=share",
+      protoEmbedUrl:
+        "https://embed.figma.com/proto/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&scaling=scale-down-width&content-scaling=fixed&embed-host=share",
+      designUrl:
+        "https://www.figma.com/design/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&t=gMIXTgMH24Aagdcd-1",
+      protoUrl:
+        "https://www.figma.com/proto/SguXxpf0J3FSa1ucG6Pl5a/WB-092-Akademi---School-Admission-Dashboard--Community-?node-id=0-1&t=gMIXTgMH24Aagdcd-1",
+      screensSummaryKey: "web.p2.screensSummary"
+    },
+    showcaseType: "dual",
+    dualPanels: [
+      {
+        labelKey: "web.p2.leftLabel",
+        slides: [
+          {
+            id: "web-e1",
+            capKey: "web.p2.l1.cap",
+            descKey: "web.p2.l1.desc",
+            imageSrc: ASSETS.ewasteDashboard,
+            imageAlt: "Dashboard Utama Manajemen E-Waste",
+            imagePosition: "top"
+          }
+        ]
+      },
+      {
+        labelKey: "web.p2.rightLabel",
+        slides: [
+          {
+            id: "web-e2",
+            capKey: "web.p2.r1.cap",
+            descKey: "web.p2.r1.desc",
+            imageSrc: ASSETS.ewasteDistribusiDaerah,
+            imageAlt: "Halaman Distribusi Daerah E-Waste",
+            imagePosition: "top"
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: "meeting-scheduler",
     orgKey: "web.p1.org",
     roleKey: "web.p1.role",
@@ -30,24 +84,6 @@ export const WEB_UIUX_PROJECTS: ProjectBlockConfig[] = [
           { id: "web-r3", capKey: "web.p1.r3.cap", descKey: "web.p1.r3.desc", artworkId: "web-p1-r3" }
         ]
       }
-    ]
-  },
-  {
-    id: "uiux-exploration",
-    orgKey: "web.p2.org",
-    roleKey: "web.p2.role",
-    year: "2026",
-    tagKey: "web.p2.tag",
-    subKey: "web.p2.sub",
-    descKey: "web.p2.desc",
-    logoArtworkId: "org-logo-sa",
-    showcaseType: "strip",
-    stripSlides: [
-      { id: "web-s1", capKey: "web.p2.s1.cap", descKey: "web.p2.s1.desc", subText: "Figma · CSS Tokens", artworkId: "web-p2-s1" },
-      { id: "web-s2", capKey: "web.p2.s2.cap", descKey: "web.p2.s2.desc", subText: "Typography · Grid", artworkId: "web-p2-s2" },
-      { id: "web-s3", capKey: "web.p2.s3.cap", descKey: "web.p2.s3.desc", subText: "Adaptive Layout", artworkId: "web-p2-s3" },
-      { id: "web-s4", capKey: "web.p2.s4.cap", descKey: "web.p2.s4.desc", subText: "Motion · Components", artworkId: "web-p2-s4" },
-      { id: "web-s5", capKey: "web.p2.s5.cap", descKey: "web.p2.s5.desc", subText: "Theme & i18n Switch", artworkId: "web-p2-s5" }
     ]
   }
 ];
@@ -162,7 +198,15 @@ export const DESAIN_FOTO_PROJECTS: ProjectBlockConfig[] = [
         imageSrc: ASSETS.secondaryPortrait,
         imageAlt: "Dokumentasi Foto Wisuda"
       },
-      { id: "des-s3", capKey: "design.p2.s3.cap", descKey: "design.p2.s3.desc", subText: "Desain Grafis", artworkId: "design-p2-s3" },
+      {
+        id: "des-s3",
+        capKey: "design.p2.s3.cap",
+        descKey: "design.p2.s3.desc",
+        subText: "Desain Grafis · HMTIF UNPAS",
+        imageSrc: ASSETS.posterNatalHmtif,
+        imageAlt: "Poster Ucapan Natal dan Tahun Baru 2026 HMTIF UNPAS",
+        imagePosition: "center"
+      },
       { id: "des-s4", capKey: "design.p2.s4.cap", descKey: "design.p2.s4.desc", subText: "Publikasi Acara", artworkId: "design-p2-s4" },
       { id: "des-s5", capKey: "design.p2.s5.cap", descKey: "design.p2.s5.desc", subText: "Event Coverage", artworkId: "design-p2-s5" }
     ]

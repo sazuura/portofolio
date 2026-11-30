@@ -5,6 +5,7 @@ import { cn } from "../../utils/cn";
 import { ArtworkPreview } from "../atoms/ArtworkPreview";
 import { Badge } from "../atoms/Badge";
 import { TranslatableText } from "../atoms/TranslatableText";
+import { FigmaEmbedViewer } from "../molecules/FigmaEmbedViewer";
 import { PanelCarousel } from "../molecules/PanelCarousel";
 import { StripCarousel } from "../molecules/StripCarousel";
 
@@ -66,6 +67,28 @@ export function ProjectShowcaseBlock({
         <Badge variant="meta">
           <TranslatableText>{t(project.tagKey)}</TranslatableText>
         </Badge>
+        {project.externalUrl && (
+          <a
+            href={project.externalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[var(--accent)]/35 bg-[var(--accent)]/10 text-[var(--accent)] text-[0.78rem] font-bold transition hover:bg-[var(--accent)] hover:text-[#FCF6D4]"
+          >
+            <TranslatableText>{t(project.externalLabelKey ?? "web.viewFigma")}</TranslatableText>
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
+        {project.secondaryExternalUrl && (
+          <a
+            href={project.secondaryExternalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[var(--border)] bg-[var(--bg-surface)] text-[var(--ink)] text-[0.78rem] font-bold transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+          >
+            <TranslatableText>{t(project.secondaryExternalLabelKey ?? "web.viewProto")}</TranslatableText>
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
       </div>
 
       <div className="flex flex-col gap-[5px]">
@@ -76,6 +99,8 @@ export function ProjectShowcaseBlock({
           <TranslatableText lines={2}>{t(project.descKey)}</TranslatableText>
         </p>
       </div>
+
+      {project.figmaEmbed && <FigmaEmbedViewer embed={project.figmaEmbed} title={orgName} />}
 
       {project.showcaseType === "dual" && project.dualPanels ? (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">

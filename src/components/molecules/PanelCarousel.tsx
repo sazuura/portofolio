@@ -53,7 +53,10 @@ export function PanelCarousel({ panel, onSelectSlide }: PanelCarouselProps) {
                   alt={activeSlide.imageAlt ?? t(activeSlide.capKey)}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full block object-cover"
+                  className={cn(
+                    "w-full h-full block object-cover",
+                    activeSlide.imagePosition === "top" ? "object-top" : "object-center"
+                  )}
                 />
               ) : (
                 activeSlide.artworkId && <ArtworkPreview id={activeSlide.artworkId} />
@@ -62,46 +65,52 @@ export function PanelCarousel({ panel, onSelectSlide }: PanelCarouselProps) {
           </AnimatePresence>
         </div>
 
-        <IconButton
-          variant="carousel"
-          className="left-3 z-10"
-          aria-label="Slide sebelumnya"
-          onClick={prev}
-        >
-          ‹
-        </IconButton>
-        <IconButton
-          variant="carousel"
-          className="right-3 z-10"
-          aria-label="Slide berikutnya"
-          onClick={next}
-        >
-          ›
-        </IconButton>
+        {panel.slides.length > 1 && (
+          <>
+            <IconButton
+              variant="carousel"
+              className="left-3 z-10"
+              aria-label="Slide sebelumnya"
+              onClick={prev}
+            >
+              ‹
+            </IconButton>
+            <IconButton
+              variant="carousel"
+              className="right-3 z-10"
+              aria-label="Slide berikutnya"
+              onClick={next}
+            >
+              ›
+            </IconButton>
+          </>
+        )}
       </div>
 
       <div className="flex items-center justify-between gap-3">
         <span className="text-[0.82rem] font-semibold text-[var(--ink)]">
           <TranslatableText>{t(activeSlide.capKey)}</TranslatableText>
         </span>
-        <div className="inline-flex items-center gap-1.5" role="tablist" aria-label="Indikator slide">
-          {panel.slides.map((slide, slideIdx) => (
-            <button
-              key={slide.id}
-              type="button"
-              role="tab"
-              aria-selected={slideIdx === index}
-              aria-label={`Slide ${slideIdx + 1}`}
-              className={cn(
-                "h-[7px] rounded-full transition-all duration-200",
-                slideIdx === index
-                  ? "w-[18px] bg-[var(--accent)] border border-[var(--accent)]"
-                  : "w-[7px] bg-[var(--border)] border border-[#281A18]/15"
-              )}
-              onClick={() => goTo(slideIdx)}
-            />
-          ))}
-        </div>
+        {panel.slides.length > 1 && (
+          <div className="inline-flex items-center gap-1.5" role="tablist" aria-label="Indikator slide">
+            {panel.slides.map((slide, slideIdx) => (
+              <button
+                key={slide.id}
+                type="button"
+                role="tab"
+                aria-selected={slideIdx === index}
+                aria-label={`Slide ${slideIdx + 1}`}
+                className={cn(
+                  "h-[7px] rounded-full transition-all duration-200",
+                  slideIdx === index
+                    ? "w-[18px] bg-[var(--accent)] border border-[var(--accent)]"
+                    : "w-[7px] bg-[var(--border)] border border-[#281A18]/15"
+                )}
+                onClick={() => goTo(slideIdx)}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

@@ -56,14 +56,17 @@ export function StripCarousel({ slides, onSelectSlide }: StripCarouselProps) {
               onSelectSlide(slide, e.currentTarget);
             }}
           >
-            <div className="w-full aspect-[4/4.4] overflow-hidden [&_svg]:w-full [&_svg]:h-full">
+            <div className="w-full aspect-[4/5] overflow-hidden [&_svg]:w-full [&_svg]:h-full">
               {slide.imageSrc ? (
                 <img
                   src={slide.imageSrc}
                   alt={slide.imageAlt ?? t(slide.capKey)}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full block object-cover object-[center_22%]"
+                  className={cn(
+                    "w-full h-full block object-cover",
+                    slide.imagePosition === "center" ? "object-center" : "object-[center_22%]"
+                  )}
                 />
               ) : (
                 slide.artworkId && <ArtworkPreview id={slide.artworkId} />

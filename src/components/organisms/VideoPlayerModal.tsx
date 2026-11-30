@@ -1,5 +1,6 @@
 import { useLanguage } from "../../hooks/useLanguage";
 import type { VideoItem } from "../../types/portfolio";
+import { cn } from "../../utils/cn";
 import { buildYouTubeEmbedUrl, getYouTubeThumbnails } from "../../utils/youtube";
 import { ArtworkPreview } from "../atoms/ArtworkPreview";
 import { Badge } from "../atoms/Badge";
@@ -18,6 +19,13 @@ export function VideoPlayerModal({ video, onClose }: VideoPlayerModalProps) {
   const desc = video ? t(video.descKey) : "";
   const embedSrc = video?.embedUrl ? buildYouTubeEmbedUrl(video.embedUrl) : "";
   const ytThumb = video?.youtubeId ? getYouTubeThumbnails(video.youtubeId) : null;
+  const isVerticalLocal = Boolean(video?.videoSrc && (video.format === "9:16" || video.format === "3:4"));
+  const actionUrl = video?.youtubeUrl ?? video?.externalUrl;
+  const actionLabel = video?.externalLabelKey
+    ? t(video.externalLabelKey)
+    : video?.externalUrl
+      ? t("video.watchFb")
+      : t("video.watchYt");
 
   return (
     <ModalFrame
@@ -29,7 +37,10 @@ export function VideoPlayerModal({ video, onClose }: VideoPlayerModalProps) {
       onClose={onClose}
     >
       <div
-        className="relative w-full aspect-video bg-[#141416] border-b border-[var(--border)] overflow-hidden [&_svg]:w-full [&_svg]:h-full"
+        className={cn(
+          "relative w-full bg-[#141416] border-b border-[var(--border)] overflow-hidden [&_svg]:w-full [&_svg]:h-full",
+          isVerticalLocal ? "h-[min(64vh,520px)]" : "aspect-video"
+        )}
         id="videoModalPlayer"
       >
         {video && embedSrc ? (
@@ -41,6 +52,14 @@ export function VideoPlayerModal({ video, onClose }: VideoPlayerModalProps) {
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
           />
+        ) : video && video.videoSrc ? (
+          <video
+            src={video.videoSrc}
+            controls
+            autoPlay
+            playsInline
+            className="w-full h-full object-contain block bg-[#141416]"
+          />
         ) : (
           video && (
             <>
@@ -49,18 +68,48 @@ export function VideoPlayerModal({ video, onClose }: VideoPlayerModalProps) {
               ) : (
                 video.artworkId && <ArtworkPreview id={video.artworkId} />
               )}
-              <div className="absolute inset-0 bg-[#141416]/60 flex flex-col items-center justify-center gap-2.5 p-6 text-center text-[#FCF6D4]">
-                <div
-                  className="w-14 h-14 rounded-full bg-[#A8554A]/90 grid place-items-center text-[#FCF6D4]"
-                  aria-hidden="true"
-                >
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="8,5 19,12 8,19" />
-                  </svg>
-                </div>
-                <p className="max-w-[420px] text-[0.9rem] font-semibold">
-                  {t("video.placeholderHint")}
-                </p>
+              <div className="absolute inset-0 bg-[#141416]/65 flex flex-col items-center justify-center gap-3 p-6 text-center text-[#FCF6D4]">
+                {video.externalUrl ? (
+                  <>
+                    <a
+                      href={video.externalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={actionLabel}
+                      className="w-14 h-14 rounded-full bg-[var(--accent)]/95 border border-[#FCF6D4]/30 grid place-items-center text-[#FCF6D4] transition hover:scale-105"
+                    >
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="8,5 19,12 8,19" />
+                      </svg>
+                    </a>
+                    <p className="max-w-[430px] text-[0.9rem] font-semibold">
+                      {t("video.externalHint")}
+                    </p>
+                    <Button
+                      variant="ghost"
+                      href={video.externalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-[7px] px-4 py-2 rounded-full bg-[var(--accent)] text-[#FCF6D4] text-[0.8rem] font-bold transition hover:bg-[var(--ink-mahogany)]"
+                    >
+                      {actionLabel}
+                    </Button>
+                  </>
+                ) : (
+                  <>
+                    <div
+                      className="w-14 h-14 rounded-full bg-[#A8554A]/90 grid place-items-center text-[#FCF6D4]"
+                      aria-hidden="true"
+                    >
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="8,5 19,12 8,19" />
+                      </svg>
+                    </div>
+                    <p className="max-w-[420px] text-[0.9rem] font-semibold">
+                      {t("video.placeholderHint")}
+                    </p>
+                  </>
+                )}
               </div>
             </>
           )
@@ -92,16 +141,16 @@ export function VideoPlayerModal({ video, onClose }: VideoPlayerModalProps) {
             ))}
           </div>
 
-          {video?.youtubeUrl && (
+          {actionUrl && (
             <Button
               variant="ghost"
               id="videoModalYoutube"
-              href={video.youtubeUrl}
+              href={actionUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-[7px] px-4 py-2 rounded-full bg-[var(--accent)] text-[#FCF6D4] text-[0.78rem] font-bold transition hover:bg-[var(--ink-mahogany)]"
             >
-              {t("video.watchYt")}
+              {actionLabel}
             </Button>
           )}
         </div>

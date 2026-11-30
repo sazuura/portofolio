@@ -8,16 +8,30 @@ import capcutLogo from "../assets/img/Capcut-icon.png";
 import phpLogo from "../assets/img/php.svg";
 import laravelLogo from "../assets/img/images.jpeg";
 import mysqlLogo from "../assets/img/MySQL-Logo.wine.png";
+import cyberlabsLogo from "../assets/img/cyberlabs-logo.png";
+import posterNatalHmtif from "../assets/img/hmtif-poster-natal-2025.jpg";
+import ewasteDashboard from "../assets/img/uiux/ewaste-dashboard.jpg";
+import ewasteDistribusiDaerah from "../assets/img/uiux/ewaste-distribusi-daerah.jpg";
+import reelsBleachersVideo from "../assets/video/reels-bleachers-mograph.mp4";
+import reelsLoopemberVideo from "../assets/video/reels-loopember-mograph.mp4";
+import amvXyzonLantasVideo from "../assets/video/amv-xyzon-sazuura-lantas.mp4";
 
 export const ASSETS = {
   profilePortrait,
   secondaryPortrait,
   diskominfoLogo,
   sparkleMotionLogo,
+  cyberlabsLogo,
   hmtifLogo,
   canvaLogo,
   capcutLogo,
   phpLogo,
   laravelLogo,
-  mysqlLogo
+  mysqlLogo,
+  posterNatalHmtif,
+  ewasteDashboard,
+  ewasteDistribusiDaerah,
+  reelsBleachersVideo,
+  reelsLoopemberVideo,
+  amvXyzonLantasVideo
 } as const;

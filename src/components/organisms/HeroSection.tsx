@@ -10,7 +10,7 @@ export function HeroSection() {
   const { t } = useLanguage();
 
   return (
-    <section className="pt-7 pb-3 md:pt-[52px] md:pb-8" id="hero">
+    <section className="pt-7 pb-2 md:pt-[44px] md:pb-2" id="hero">
       <m.div
         className="w-full max-w-[1120px] mx-auto px-6"
         initial={{ opacity: 0, y: 12 }}
@@ -65,7 +65,7 @@ export function HeroSection() {
           </div>
         </div>
 
-        <Divider className="mt-6 md:mt-11" />
+        <Divider className="mt-6 md:mt-8" />
       </m.div>
     </section>
   );

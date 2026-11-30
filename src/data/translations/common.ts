@@ -8,6 +8,8 @@ export const commonTranslations = {
     "page.back": "Kembali",
     "footer.copy": "© 2026 Salma Az Zahra · Portofolio",
     "video.watchYt": "Tonton di YouTube ↗",
+    "video.watchFb": "Tonton di Facebook ↗",
+    "video.externalHint": "Video ini dipublikasikan di Facebook Reels. Klik tombol di bawah untuk menontonnya langsung.",
     "video.placeholderHint": "Slot pratinjau video siap dipasangkan tautan YouTube / video Anda."
   },
   en: {
@@ -19,6 +21,8 @@ export const commonTranslations = {
     "page.back": "Back",
     "footer.copy": "© 2026 Salma Az Zahra · Portfolio",
     "video.watchYt": "Watch on YouTube ↗",
+    "video.watchFb": "Watch on Facebook ↗",
+    "video.externalHint": "This reel is hosted on Facebook. Click below to watch it directly.",
     "video.placeholderHint": "Video preview slot ready for your YouTube embed or reel link."
   }
 } as const;

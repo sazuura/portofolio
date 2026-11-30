@@ -44,6 +44,15 @@ export function VideoCard({ video, onSelect }: VideoCardProps) {
               }
             }}
           />
+        ) : video.videoSrc ? (
+          <video
+            src={`${video.videoSrc}#t=${video.posterTimeSec ?? 1}`}
+            muted
+            playsInline
+            preload="metadata"
+            aria-hidden="true"
+            className="w-full h-full block object-cover object-center transition-transform duration-400 group-hover:scale-[1.03] group-focus-visible:scale-[1.03]"
+          />
         ) : (
           video.artworkId && (
             <div className="w-full h-full [&_svg]:w-full [&_svg]:h-full [&_svg]:transition-transform [&_svg]:duration-400 group-hover:[&_svg]:scale-[1.03]">

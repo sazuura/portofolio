@@ -1,4 +1,5 @@
 import type { VideoCategorySectionData, VideoFilter } from "../types/portfolio";
+import { ASSETS } from "./assets";
 
 export const VIDEO_FILTER_OPTIONS: { id: VideoFilter; labelKey: string }[] = [
   { id: "all", labelKey: "video.filter.all" },
@@ -108,10 +109,10 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.rl1.title",
         subKey: "video.rl1.sub",
         descKey: "video.rl1.desc",
-        tools: ["CapCut", "9:16 Vertical", "Beat Transitions"],
+        tools: ["Adobe After Effects", "UI Motion Graphics", "Kinetic Typography", "9:16 Reels"],
         format: "9:16",
-        badgeText: "CapCut",
-        artworkId: "video-rl-1"
+        badgeText: "After Effects",
+        videoSrc: ASSETS.reelsBleachersVideo
       },
       {
         id: "rl-2",
@@ -120,22 +121,11 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.rl2.title",
         subKey: "video.rl2.sub",
         descKey: "video.rl2.desc",
-        tools: ["CapCut", "Speed Ramp", "Audio Sync"],
-        format: "9:16",
-        badgeText: "CapCut",
-        artworkId: "video-rl-2"
-      },
-      {
-        id: "rl-3",
-        category: "reels",
-        catKey: "video.filter.reels",
-        titleKey: "video.rl3.title",
-        subKey: "video.rl3.sub",
-        descKey: "video.rl3.desc",
-        tools: ["Videografi", "Event Recap", "Reels"],
-        format: "9:16",
-        badgeText: "Recap",
-        artworkId: "video-rl-3"
+        tools: ["Adobe After Effects", "Motion Graphics", "Kinetic Typography", "3:4 Loop"],
+        format: "3:4",
+        badgeText: "After Effects",
+        videoSrc: ASSETS.reelsLoopemberVideo,
+        posterTimeSec: 0.8
       }
     ]
   },
@@ -152,34 +142,11 @@ export const VIDEO_SECTIONS: VideoCategorySectionData[] = [
         titleKey: "video.ot1.title",
         subKey: "video.ot1.sub",
         descKey: "video.ot1.desc",
-        tools: ["Adobe After Effects", "Kinetic Typography"],
+        tools: ["Adobe After Effects", "Kinetic Typography", "AMV Edit", "Color Grading"],
         format: "16:9",
         badgeText: "After Effects",
-        artworkId: "video-ot-1"
-      },
-      {
-        id: "ot-2",
-        category: "other",
-        catKey: "video.filter.other",
-        titleKey: "video.ot2.title",
-        subKey: "video.ot2.sub",
-        descKey: "video.ot2.desc",
-        tools: ["Sparkle Motion", "After Effects", "Logo Animation"],
-        format: "16:9",
-        badgeText: "Sparkle Motion",
-        artworkId: "video-ot-2"
-      },
-      {
-        id: "ot-3",
-        category: "other",
-        catKey: "video.filter.other",
-        titleKey: "video.ot3.title",
-        subKey: "video.ot3.sub",
-        descKey: "video.ot3.desc",
-        tools: ["After Effects", "Visual FX", "Compositing"],
-        format: "16:9",
-        badgeText: "Motion FX",
-        artworkId: "video-ot-3"
+        videoSrc: ASSETS.amvXyzonLantasVideo,
+        posterTimeSec: 9
       }
     ]
   }

@@ -20,7 +20,7 @@ export interface BadgeProps {
 const VARIANT_CLASSES: Record<BadgeVariant, string> = {
   year: "px-4 py-[3px] rounded-full border-[1.4px] border-[var(--accent)] text-[0.8rem] font-bold text-[var(--accent)] tracking-[0.03em]",
   period:
-    "mt-1 text-[0.72rem] font-bold tracking-[0.05em] px-3 py-1 rounded-full bg-[var(--bg-butter)] text-[var(--ink-mahogany)]",
+    "mt-1 whitespace-nowrap text-[0.7rem] sm:text-[0.72rem] font-bold tracking-[0.04em] px-3 py-1 rounded-full bg-[var(--bg-butter)] text-[var(--ink-mahogany)]",
   meta: "px-3 py-1 rounded-full bg-[var(--bg-butter)] text-[var(--ink-mahogany)] border border-[var(--border)] text-[0.75rem] font-bold",
   tool: "text-[0.74rem] font-semibold px-[11px] py-1 rounded-full bg-[var(--bg-butter)] text-[var(--ink-mahogany)] border border-[var(--border)]",
   video:

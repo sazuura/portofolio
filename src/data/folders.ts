@@ -9,8 +9,8 @@ export const WORK_FOLDERS: FolderItem[] = [
     countKey: "works.f1.count",
     titleKey: "works.f1.title",
     peeks: [
-      { position: "left", artworkId: "web-peek-left" },
-      { position: "center", artworkId: "web-peek-center" },
+      { position: "left", imageSrc: ASSETS.ewasteDistribusiDaerah },
+      { position: "center", imageSrc: ASSETS.ewasteDashboard },
       { position: "right", artworkId: "web-peek-right" }
     ]
   },
@@ -45,7 +45,7 @@ export const WORK_FOLDERS: FolderItem[] = [
     countKey: "works.f4.count",
     titleKey: "works.f4.title",
     peeks: [
-      { position: "left", artworkId: "design-peek-left" },
+      { position: "left", imageSrc: ASSETS.posterNatalHmtif },
       { position: "center", imageSrc: ASSETS.profilePortrait },
       { position: "right", imageSrc: ASSETS.secondaryPortrait }
     ]

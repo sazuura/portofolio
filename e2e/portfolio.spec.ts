@@ -16,7 +16,14 @@ test.describe("Portofolio Salma E2E Flow", () => {
     expect(skillNames).not.toContain("Premiere Pro");
     expect(skillNames).not.toContain("Photoshop");
 
-    await expect(page.locator("#experience .exp-card")).toHaveCount(2);
+    await expect(page.locator("#experience .exp-card")).toHaveCount(3);
+    await page.locator("#experience .exp-card").first().click();
+    await expect(page.locator("#experienceModal")).toBeVisible();
+    await expect(page.locator("#experienceModal")).toContainText("Sparkle Entertainment");
+    await expect(page.locator("#experienceModal")).toContainText("Uni Emirat Arab");
+    await page.keyboard.press("Escape");
+    await expect(page.locator("#experienceModal")).toHaveCount(0);
+
     await expect(page.locator("#works .folder-card")).toHaveCount(4);
   });
 

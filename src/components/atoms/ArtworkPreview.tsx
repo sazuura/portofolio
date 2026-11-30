@@ -590,8 +590,8 @@ export function ArtworkPreview({ id }: { id: ArtworkId }) {
           <rect width="480" height="270" fill="#F2C09D" />
           <rect x="176" y="18" width="128" height="234" rx="18" fill="#281A18" />
           <rect x="192" y="38" width="96" height="122" rx="10" fill="#D5806F" />
-          <text x="240" y="196" textAnchor="middle" fill="#FCF6D4" fontFamily="Manrope, sans-serif" fontSize="12" fontWeight="800">AFTERMOVIE</text>
-          <text x="240" y="216" textAnchor="middle" fill="#C19E71" fontFamily="Manrope, sans-serif" fontSize="10" fontWeight="700">VERTICAL RECAP</text>
+          <text x="240" y="196" textAnchor="middle" fill="#FCF6D4" fontFamily="Manrope, sans-serif" fontSize="12" fontWeight="800">FACEBOOK REELS</text>
+          <text x="240" y="216" textAnchor="middle" fill="#C19E71" fontFamily="Manrope, sans-serif" fontSize="10" fontWeight="700">9:16 VERTICAL EDIT</text>
         </svg>
       );
     case "video-ot-1":

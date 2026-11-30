@@ -12,7 +12,7 @@ export function ProfileSection() {
   const { t } = useLanguage();
 
   return (
-    <section className="pt-6 pb-9 md:pt-12 md:pb-[52px]" id="profile">
+    <section className="pt-5 pb-9 md:pt-7 md:pb-[48px]" id="profile">
       <div className="w-full max-w-[1120px] mx-auto px-6">
         <m.div
           className="grid grid-cols-1 lg:grid-cols-[0.66fr_1.34fr] items-center gap-7 lg:gap-12 mb-8 md:mb-11"
@@ -51,12 +51,18 @@ export function ProfileSection() {
                 {t("profile.bioBeforeUnpas")}
                 <strong>{t("profile.bioUnpas")}</strong>
                 {t("profile.bioAfterUnpas")}
-                <strong>{t("profile.bioDiskom")}</strong>
-                {t("profile.bioAfterDiskom")}
-                <strong>{t("profile.bioHmtif")}</strong>
-                {t("profile.bioMiddle")}
+                <strong>{t("profile.bioSparkle")}</strong>
+                {t("profile.bioAfterSparkle")}
+                <strong>{t("profile.bioAfterEffects")}</strong>
+                {t("profile.bioAfterAe")}
                 <strong>{t("profile.bioTech")}</strong>
-                {t("profile.bioAndRole")}
+                {t("profile.bioAfterTech")}
+                <strong>{t("profile.bioDiskom")}</strong>
+                {t("profile.bioAndCyber")}
+                <strong>{t("profile.bioCyber")}</strong>
+                {t("profile.bioAfterCyber")}
+                <strong>{t("profile.bioHmtif")}</strong>
+                {t("profile.bioAfterHmtif")}
                 <strong>{t("profile.bioGame")}</strong>
                 {t("profile.bioEnd")}
               </TranslatableText>
