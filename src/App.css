@@ -1,3 +1,7 @@
+/* Tailwind v4 secara bawaan memakai prefers-color-scheme (mode gelap perangkat) untuk dark:.
+   Diganti agar hanya mengikuti tombol tema website (data-theme="dark"). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --font-display: "Montserrat", "Manrope", sans-serif;
   --font-editorial: "Poppins", "Manrope", sans-serif;
@@ -10,6 +14,7 @@
                      #FCF6D4 #D5806F #562B21 #C19E71 #F2C09D
    ===================================================================== */
 :root {
+  color-scheme: light;
   --bg-page: #FAF9F6;
   --bg-surface: rgba(255, 255, 255, 0.8);
   --bg-butter: #FCF6D4;
@@ -36,6 +41,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg-page: #141416;
   --bg-surface: rgba(46, 45, 42, 0.8);
   --bg-butter: #562B21;

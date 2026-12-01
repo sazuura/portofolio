@@ -63,23 +63,23 @@ test.describe("Portofolio Salma E2E Flow", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 
-    await page.locator('.folder-card[href="/karya/web-uiux"]').click();
-    await expect(page).toHaveURL(/\/karya\/web-uiux$/);
+    await page.locator('.folder-card[href="/karya/web-dev"]').click();
+    await expect(page).toHaveURL(/\/karya\/web-dev$/);
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await expect(page.getByRole("link", { name: /Back/ })).toBeVisible();
 
     await page.getByRole("button", { name: "ID", exact: true }).click();
-    await expect(page).toHaveURL(/\/karya\/web-uiux$/);
+    await expect(page).toHaveURL(/\/karya\/web-dev$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "id");
     await expect(page.getByRole("link", { name: /Kembali/ })).toBeVisible();
   });
 
   test("navigates all 4 folder routes and returns home cleanly", async ({ page }) => {
     const routes = [
-      { path: "/karya/web-uiux", heading: "Web & UI/UX" },
+      { path: "/karya/web-dev", heading: "Web Development" },
+      { path: "/karya/uiux-design", heading: "UI/UX Design" },
       { path: "/karya/game-design", heading: "Game Design" },
-      { path: "/karya/video-motion", heading: "Video & Motion" },
-      { path: "/karya/desain-foto", heading: "Desain & Foto" }
+      { path: "/karya/video-motion", heading: "Video, Motion & Desain" }
     ];
 
     for (const item of routes) {
@@ -136,5 +136,30 @@ test.describe("Portofolio Salma E2E Flow", () => {
     await expect(page.locator("#senderName")).toHaveValue("");
     await expect(page.locator("#senderEmail")).toHaveValue("");
     await expect(page.locator("#senderMessage")).toHaveValue("");
+  });
+});
+
+test.describe("Mode gelap perangkat tidak merusak tema terang website", () => {
+  test.use({ colorScheme: "dark" });
+
+  test("logo SA dan tombol bahasa aktif tetap terbaca saat perangkat mode gelap", async ({ page }) => {
+    await page.addInitScript(() => window.localStorage.setItem("salma_portfolio_theme", "light"));
+    await page.goto("/");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+
+    const colors = await page.evaluate(() => {
+      const logo = document.querySelector('header a[aria-label="Salma Az Zahra Portofolio Home"] span') as HTMLElement;
+      const activeLang = document.querySelector('header button[aria-pressed="true"]') as HTMLElement;
+      const read = (el: HTMLElement) => ({
+        text: getComputedStyle(el).color,
+        bg: getComputedStyle(el).backgroundColor
+      });
+      return { logo: read(logo), lang: read(activeLang) };
+    });
+
+    expect(colors.logo.text).not.toBe(colors.logo.bg);
+    expect(colors.lang.text).not.toBe(colors.lang.bg);
+    expect(colors.logo.text).toBe("rgb(250, 249, 246)");
+    expect(colors.lang.text).toBe("rgb(250, 249, 246)");
   });
 });

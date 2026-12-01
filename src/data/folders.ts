@@ -3,15 +3,27 @@ import { ASSETS } from "./assets";
 
 export const WORK_FOLDERS: FolderItem[] = [
   {
-    id: "web-uiux",
-    to: "/karya/web-uiux",
+    id: "web-dev",
+    to: "/karya/web-dev",
     theme: "espresso",
     countKey: "works.f1.count",
     titleKey: "works.f1.title",
     peeks: [
+      { position: "left", imageSrc: ASSETS.webSalmaLaundry },
+      { position: "center", imageSrc: ASSETS.webTropisianimal },
+      { position: "right", imageSrc: ASSETS.webDiskominfotikRapat }
+    ]
+  },
+  {
+    id: "uiux-design",
+    to: "/karya/uiux-design",
+    theme: "sand",
+    countKey: "works.f4.count",
+    titleKey: "works.f4.title",
+    peeks: [
       { position: "left", imageSrc: ASSETS.ewasteDistribusiDaerah },
       { position: "center", imageSrc: ASSETS.ewasteDashboard },
-      { position: "right", artworkId: "web-peek-right" }
+      { position: "right", artworkId: "design-peek-left" }
     ]
   },
   {
@@ -33,21 +45,9 @@ export const WORK_FOLDERS: FolderItem[] = [
     countKey: "works.f3.count",
     titleKey: "works.f3.title",
     peeks: [
-      { position: "left", artworkId: "video-peek-left" },
-      { position: "center", artworkId: "video-peek-center" },
-      { position: "right", artworkId: "video-peek-right" }
-    ]
-  },
-  {
-    id: "desain-foto",
-    to: "/karya/desain-foto",
-    theme: "sand",
-    countKey: "works.f4.count",
-    titleKey: "works.f4.title",
-    peeks: [
       { position: "left", imageSrc: ASSETS.posterNatalHmtif },
-      { position: "center", imageSrc: ASSETS.profilePortrait },
-      { position: "right", imageSrc: ASSETS.secondaryPortrait }
+      { position: "center", artworkId: "video-peek-center" },
+      { position: "right", imageSrc: ASSETS.profilePortrait }
     ]
   }
 ];

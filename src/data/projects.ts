@@ -1,7 +1,27 @@
 import type { ProjectBlockConfig } from "../types/portfolio";
 import { ASSETS } from "./assets";
 
-export const WEB_UIUX_PROJECTS: ProjectBlockConfig[] = [
+export const UIUX_PROJECTS: ProjectBlockConfig[] = [
+  {
+    id: "tugas-akhir-wireframe",
+    orgKey: "web.p4.org",
+    roleKey: "web.p4.role",
+    year: "2025",
+    tagKey: "web.p4.tag",
+    subKey: "web.p4.sub",
+    descKey: "web.p4.desc",
+    logoArtworkId: "org-logo-sa",
+    externalUrl: "https://www.figma.com/design/CK11OLsWlMf25NynINfsqW/Tugas-Akhir?node-id=0-1&t=ZlXwUlel9LTruLTs-1",
+    externalLabelKey: "web.viewFigma",
+    figmaEmbed: {
+      designEmbedUrl:
+        "https://embed.figma.com/design/CK11OLsWlMf25NynINfsqW/Tugas-Akhir?node-id=0-1&embed-host=share",
+      designUrl:
+        "https://www.figma.com/design/CK11OLsWlMf25NynINfsqW/Tugas-Akhir?node-id=0-1&t=ZlXwUlel9LTruLTs-1",
+      screensSummaryKey: "web.p4.screensSummary"
+    },
+    showcaseType: "strip"
+  },
   {
     id: "ewaste-uiux",
     orgKey: "web.p2.org",
@@ -55,7 +75,10 @@ export const WEB_UIUX_PROJECTS: ProjectBlockConfig[] = [
         ]
       }
     ]
-  },
+  }
+];
+
+export const WEB_DEV_PROJECTS: ProjectBlockConfig[] = [
   {
     id: "meeting-scheduler",
     orgKey: "web.p1.org",
@@ -64,27 +87,60 @@ export const WEB_UIUX_PROJECTS: ProjectBlockConfig[] = [
     tagKey: "web.p1.tag",
     subKey: "web.p1.sub",
     descKey: "web.p1.desc",
+    logoSrc: ASSETS.diskominfoLogo,
+    logoAlt: "Logo Diskominfotik Kab. Bandung Barat",
+    logoContain: true,
+    showcaseType: "single",
+    singleSlide: {
+      id: "web-diskom-1",
+      capKey: "web.p1.l1.cap",
+      descKey: "web.p1.l1.desc",
+      imageSrc: ASSETS.webDiskominfotikRapat,
+      imageAlt: "Dashboard Aplikasi Penjadwalan Rapat dan Inventaris Diskominfotik",
+      imagePosition: "top"
+    }
+  },
+  {
+    id: "salma-laundry",
+    orgKey: "web.p5.org",
+    roleKey: "web.p5.role",
+    year: "2024",
+    tagKey: "web.p5.tag",
+    subKey: "web.p5.sub",
+    descKey: "web.p5.desc",
     logoSrc: ASSETS.laravelLogo,
     logoAlt: "Logo Laravel",
-    showcaseType: "dual",
-    dualPanels: [
-      {
-        labelKey: "web.p1.leftLabel",
-        slides: [
-          { id: "web-l1", capKey: "web.p1.l1.cap", descKey: "web.p1.l1.desc", artworkId: "web-p1-l1" },
-          { id: "web-l2", capKey: "web.p1.l2.cap", descKey: "web.p1.l2.desc", artworkId: "web-p1-l2" },
-          { id: "web-l3", capKey: "web.p1.l3.cap", descKey: "web.p1.l3.desc", artworkId: "web-p1-l3" }
-        ]
-      },
-      {
-        labelKey: "web.p1.rightLabel",
-        slides: [
-          { id: "web-r1", capKey: "web.p1.r1.cap", descKey: "web.p1.r1.desc", artworkId: "web-p1-r1" },
-          { id: "web-r2", capKey: "web.p1.r2.cap", descKey: "web.p1.r2.desc", artworkId: "web-p1-r2" },
-          { id: "web-r3", capKey: "web.p1.r3.cap", descKey: "web.p1.r3.desc", artworkId: "web-p1-r3" }
-        ]
-      }
-    ]
+    logoContain: true,
+    showcaseType: "single",
+    singleSlide: {
+      id: "web-laundry-1",
+      capKey: "web.p5.s1.cap",
+      descKey: "web.p5.s1.desc",
+      imageSrc: ASSETS.webSalmaLaundry,
+      imageAlt: "Dashboard Sistem Manajemen Salma Laundry",
+      imagePosition: "top"
+    }
+  },
+  {
+    id: "tropisianimal-web",
+    orgKey: "web.p3.org",
+    roleKey: "web.p3.role",
+    year: "2021",
+    tagKey: "web.p3.tag",
+    subKey: "web.p3.sub",
+    descKey: "web.p3.desc",
+    logoSrc: ASSETS.cyberlabsLogo,
+    logoAlt: "Logo CyberLabs",
+    logoContain: true,
+    showcaseType: "single",
+    singleSlide: {
+      id: "web-tropis-1",
+      capKey: "web.p3.l1.cap",
+      descKey: "web.p3.l1.desc",
+      imageSrc: ASSETS.webTropisianimal,
+      imageAlt: "Halaman Utama Website Company Profile Tropisianimal",
+      imagePosition: "top"
+    }
   }
 ];
 

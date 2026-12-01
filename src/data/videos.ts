@@ -1,4 +1,4 @@
-import type { VideoCategorySectionData, VideoFilter } from "../types/portfolio";
+import type { SlideItem, VideoCategorySectionData, VideoFilter } from "../types/portfolio";
 import { ASSETS } from "./assets";
 
 export const VIDEO_FILTER_OPTIONS: { id: VideoFilter; labelKey: string }[] = [
@@ -6,7 +6,36 @@ export const VIDEO_FILTER_OPTIONS: { id: VideoFilter; labelKey: string }[] = [
   { id: "music-video", labelKey: "video.filter.mv" },
   { id: "promo", labelKey: "video.filter.promo" },
   { id: "reels", labelKey: "video.filter.reels" },
-  { id: "other", labelKey: "video.filter.other" }
+  { id: "other", labelKey: "video.filter.other" },
+  { id: "design-photo", labelKey: "video.filter.designPhoto" }
+];
+
+export const DESIGN_PHOTO_ITEMS: SlideItem[] = [
+  {
+    id: "dp-1",
+    capKey: "design.p2.s3.cap",
+    descKey: "design.p2.s3.desc",
+    subText: "Desain Grafis · HMTIF UNPAS",
+    imageSrc: ASSETS.posterNatalHmtif,
+    imageAlt: "Poster Ucapan Natal dan Tahun Baru 2026 HMTIF UNPAS",
+    imagePosition: "center"
+  },
+  {
+    id: "dp-2",
+    capKey: "design.p2.s1.cap",
+    descKey: "design.p2.s1.desc",
+    subText: "Fotografi · Tone Editing",
+    imageSrc: ASSETS.profilePortrait,
+    imageAlt: "Potret Wisuda Editorial"
+  },
+  {
+    id: "dp-3",
+    capKey: "design.p2.s2.cap",
+    descKey: "design.p2.s2.desc",
+    subText: "Fotografi · Pencahayaan",
+    imageSrc: ASSETS.secondaryPortrait,
+    imageAlt: "Dokumentasi Foto Wisuda"
+  }
 ];
 
 export const VIDEO_SECTIONS: VideoCategorySectionData[] = [

@@ -102,7 +102,41 @@ export function ProjectShowcaseBlock({
 
       {project.figmaEmbed && <FigmaEmbedViewer embed={project.figmaEmbed} title={orgName} />}
 
-      {project.showcaseType === "dual" && project.dualPanels ? (
+      {project.showcaseType === "single" && project.singleSlide ? (
+        <div className="flex flex-col gap-3">
+          <div
+            className="relative w-full aspect-[16/8.2] rounded-[18px] overflow-hidden border border-[var(--border)] shadow-[var(--shadow-sm)] bg-[var(--bg-surface)] cursor-zoom-in group"
+            role="button"
+            tabIndex={0}
+            aria-label={t(project.singleSlide.capKey)}
+            onClick={(e) => onSelectSlide(project.singleSlide!, e.currentTarget)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                onSelectSlide(project.singleSlide!, e.currentTarget);
+              }
+            }}
+          >
+            {project.singleSlide.imageSrc && (
+              <img
+                src={project.singleSlide.imageSrc}
+                alt={project.singleSlide.imageAlt ?? t(project.singleSlide.capKey)}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full block object-cover object-top transition-transform duration-400 group-hover:scale-[1.015]"
+              />
+            )}
+          </div>
+          <div className="flex flex-col gap-0.5 px-0.5">
+            <span className="text-[0.86rem] font-bold text-[var(--ink)]">
+              <TranslatableText>{t(project.singleSlide.capKey)}</TranslatableText>
+            </span>
+            <span className="text-[0.8rem] text-[var(--text-secondary)]">
+              <TranslatableText>{t(project.singleSlide.descKey)}</TranslatableText>
+            </span>
+          </div>
+        </div>
+      ) : project.showcaseType === "dual" && project.dualPanels ? (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {project.dualPanels.map((panel) => (
             <PanelCarousel key={panel.labelKey} panel={panel} onSelectSlide={onSelectSlide} />

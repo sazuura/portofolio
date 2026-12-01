@@ -123,9 +123,9 @@ export interface PanelShowcaseConfig {
 
 export interface FigmaEmbedConfig {
   designEmbedUrl: string;
-  protoEmbedUrl: string;
+  protoEmbedUrl?: string;
   designUrl: string;
-  protoUrl: string;
+  protoUrl?: string;
   screensSummaryKey: string;
 }
 
@@ -142,18 +142,19 @@ export interface ProjectBlockConfig {
   logoAlt?: string;
   logoContain?: boolean;
   logoArtworkId?: ArtworkId;
-  showcaseType: "dual" | "strip";
+  showcaseType: "dual" | "strip" | "single";
   externalUrl?: string;
   externalLabelKey?: string;
   secondaryExternalUrl?: string;
   secondaryExternalLabelKey?: string;
   figmaEmbed?: FigmaEmbedConfig;
+  singleSlide?: SlideItem;
   dualPanels?: [PanelShowcaseConfig, PanelShowcaseConfig];
   stripSlides?: SlideItem[];
 }
 
 export type VideoCategoryId = "music-video" | "promo" | "reels" | "other";
-export type VideoFilter = "all" | VideoCategoryId;
+export type VideoFilter = "all" | VideoCategoryId | "design-photo";
 
 export interface VideoItem {
   id: string;
